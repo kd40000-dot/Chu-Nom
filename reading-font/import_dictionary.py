@@ -115,8 +115,13 @@ def main():
     (out/"candidates.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
     counts=collections.Counter(x["reason"] for x in audit.values())
     sample="Tôi không bị điên đâu. Tôi đã tìm thấy một con kỳ lân. Để tôi kể từ đầu. Lúc đó đã rất khuya tôi chuẩn bị hết ca trực thì đồn cảnh sát nhận được một cuộc gọi. Người ta phát hiện một phụ nữ bị đâm trong khu rừng gần đường cao tốc địa phương. Họ nói sẽ điều tra nhưng cuối cùng chẳng làm gì cả."
+    # Regression vocabulary observed unconverted on the Alpha 4 device.
+    device_sample="Chào mọi người. Các bạn. Nói đùa. Thật. Phòng cảnh sát. Đàn ông."
+    device_tokens=re.findall(r"[^\W\d_]+",device_sample.lower(),re.UNICODE)
+    device_missing=sorted(set(device_tokens)-rules.keys())
+    assert not device_missing, ("Alpha 4 screenshot vocabulary regression",device_missing)
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
-    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"rime_commit":a.revision}
+    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"rime_commit":a.revision}
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"
