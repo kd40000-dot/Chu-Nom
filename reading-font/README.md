@@ -1,4 +1,4 @@
-# Chu Nom Reading (alpha 1)
+# Chu Nom Reading (Alpha 5)
 
 Standalone font for Smart Book's **book text only**. Select the generated TTF in the reader font setting; do not install it as a system font. The existing Magisk fallback module is independent and unchanged. Keep your regular fonts for translations and the interface.
 
@@ -11,3 +11,7 @@ Use the separate Reading font workflow artifact. It includes the TTF, generated 
 
 ## Device test
 Select the TTF for the book text; test `Tôi là người. Một nhà, trời, nước.` and selection/dictionary/highlights. Verify that translations and UI remain normal. Unknown words should still be legible.
+
+## Alpha 5 — device vocabulary corrections
+
+Alpha 4 device screenshot showed eight visibly unconverted syllables: chào, mọi, các, bạn, đùa, thật, phòng, đàn. The curated defaults now use sense-checked Hán Nôm dictionary choices, documented with source links in `rules.json`. Compound overrides protect common phrases including mọi người, các bạn, nói đùa, đàn ông, and một con. These are modern reading choices, not a fully historical transcription standard. Other senses remain unresolved and need contextual rules (e.g. phòng as prevention). The importer reports and asserts coverage of the screenshot vocabulary; the shaping tests verify all resulting rules and compound substitutions. Foreign names are not given conversion rules; a font alone cannot reliably distinguish homographs across languages. Smart Book Alpha 28 and the system fallback module are unchanged.
