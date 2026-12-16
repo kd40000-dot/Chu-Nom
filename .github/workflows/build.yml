@@ -1,0 +1,84 @@
+name: Build font fallback module
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download pinned upstream fonts and licenses
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p stage/system/fonts stage/licenses downloads/nom downloads/plan
+          cp module/* stage/
+          gh release download v5.20 -R nomfoundation/font -p '*.ttf' -D downloads/nom
+          gh release download V2.9.5795 -R Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project -p 'Plangothic-Static-V2.9.5795.zip' -D downloads/plan
+          unzip -q downloads/plan/*.zip -d downloads/plan/unpacked
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          for name, directory in [('NomNaTong-Regular.ttf','downloads/nom'), ('PlangothicP1-Regular.ttf','downloads/plan'), ('PlangothicP2-Regular.ttf','downloads/plan')]:
+              matches = [p for p in Path(directory).rglob('*.ttf') if p.name.lower().replace('-', '').replace('_','') == name.lower().replace('-', '').replace('_','')]
+              if len(matches) != 1:
+                  raise SystemExit(f'Expected exactly one {name}; found {matches}; candidates: {list(Path(directory).rglob("*.ttf"))}')
+              shutil.copyfile(matches[0], Path('stage/system/fonts') / name)
+          PY
+          gh api 'repos/nomfoundation/font/contents/LICENSE?ref=v5.20' --jq .content | base64 -d > stage/licenses/NomNaTong-MIT.txt
+          gh api 'repos/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project/contents/LICENSE-OFL.txt?ref=V2.9.5795' --jq .content | base64 -d > stage/licenses/Plangothic-OFL.txt
+          test -s stage/licenses/NomNaTong-MIT.txt
+          test -s stage/licenses/Plangothic-OFL.txt
+      - name: Validate glyph coverage and installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install fonttools
+          sh -n stage/customize.sh
+          sh -n stage/patch-fonts.sh
+          python3 - <<'PY'
+          from fontTools.ttLib import TTFont
+          from pathlib import Path
+          import subprocess
+          import tempfile
+          import xml.etree.ElementTree as ET
+          expected = ['NomNaTong-Regular.ttf','PlangothicP1-Regular.ttf','PlangothicP2-Regular.ttf']
+          covered = set()
+          for name in expected:
+              with TTFont(Path('stage/system/fonts') / name) as font:
+                  cmap = font.getBestCmap()
+                  covered.update(cp for cp, glyph in cmap.items() if glyph != '.notdef')
+                  print(name, len(cmap), 'mapped codepoints')
+          samples = '𡨸𠊛𡗶𠬠𠃩𱺵'
+          missing = [f'U+{ord(c):X}' for c in samples if ord(c) not in covered]
+          assert not missing, missing
+          with tempfile.TemporaryDirectory() as tmp:
+              src = Path(tmp)/'fonts.xml'
+              dst = Path(tmp)/'out.xml'
+              src.write_text('<?xml version="1.0"?>\n<familyset version="23">\n    <family name="sans-serif"><font weight="400" style="normal">Roboto.ttf</font></family>\n    <family lang="ja"><font weight="400" style="normal">NotoSansCJK.ttc</font></family>\n</familyset>\n')
+              subprocess.run(['sh','stage/patch-fonts.sh',str(src),str(dst)],check=True)
+              original, patched = ET.parse(src).getroot(), ET.parse(dst).getroot()
+              assert patched.attrib == original.attrib
+              assert [ET.tostring(x) for x in list(patched)[:2]] == [ET.tostring(x) for x in original]
+              assert [x.find('font').text for x in list(patched)[2:]] == expected
+              src.write_text('<bad/>\n')
+              assert subprocess.run(['sh','stage/patch-fonts.sh',str(src),str(dst)]).returncode != 0
+          print('Glyph coverage, XML preservation and malformed input tests passed.')
+          PY
+      - name: Package
+        run: |
+          (cd stage && zip -q -r ../Chu-Nom-Fallback-alpha1.zip .)
+          unzip -t Chu-Nom-Fallback-alpha1.zip
+          sha256sum Chu-Nom-Fallback-alpha1.zip > Chu-Nom-Fallback-alpha1.zip.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Chu-Nom-Fallback-alpha1
+          path: |
+            Chu-Nom-Fallback-alpha1.zip
+            Chu-Nom-Fallback-alpha1.zip.sha256
+          if-no-files-found: error
