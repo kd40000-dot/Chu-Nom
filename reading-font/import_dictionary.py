@@ -1,0 +1,88 @@
+"""Import Unicode readings, rank by exact Rime candidates, report all choices."""
+import argparse, collections, json, re, unicodedata as ud, zipfile
+from pathlib import Path
+from fontTools.ttLib import TTFont
+
+def telex(word):
+    base = []
+    tone = ""
+    tones = {"\u0301":"s","\u0300":"f","\u0309":"r","\u0303":"x","\u0323":"j"}
+    shapes = {"\u0302":None,"\u0306":"w","\u031b":"w"}
+    for c in ud.normalize("NFD",word):
+        if c in tones:
+            if tone: raise ValueError(word)
+            tone=tones[c]
+        elif c in shapes:
+            base.append(base[-1] if shapes[c] is None else shapes[c])
+        elif c=="đ": base.append("dd")
+        elif "a"<=c<="z": base.append(c)
+        else: raise ValueError(word)
+    return "".join(base)+tone
+
+def main():
+    p=argparse.ArgumentParser()
+    for arg in ("font","unihan","rime","curated","out","revision"):
+        p.add_argument(arg)
+    a=p.parse_args()
+    cmap=TTFont(a.font).getBestCmap()
+    candidates=collections.defaultdict(set)
+    unsupported=collections.defaultdict(set)
+    with zipfile.ZipFile(a.unihan) as z:
+        with z.open("Unihan_Readings.txt") as f:
+            for raw in f:
+                line=raw.decode("utf-8").strip()
+                if not line or line.startswith("#"): continue
+                cp,prop,value=line.split("\t",2)
+                if prop!="kVietnamese": continue
+                char=chr(int(cp[2:],16))
+                for reading in value.split():
+                    word=ud.normalize("NFC",reading.lower())
+                    try: code=telex(word)
+                    except (ValueError,IndexError): continue
+                    if not re.fullmatch("[a-z]+",code): continue
+                    if not all(ord(c) in cmap for c in word+word.upper()): continue
+                    (candidates if ord(char) in cmap else unsupported)[word].add(char)
+    by_code=collections.defaultdict(set)
+    for word in candidates: by_code[telex(word)].add(word)
+    weights=collections.defaultdict(dict)
+    for line in Path(a.rime).read_text(encoding="utf-8-sig").splitlines():
+        if line.startswith("#"): continue
+        cols=line.split("\t")
+        if len(cols)<2: continue
+        char,code=cols[:2]
+        if len(char)!=1 or code not in by_code: continue
+        # Exact candidate plus independent Unicode pronunciation; never infer a reading
+        # from a tone-stripped input alias.
+        try: weight=float(cols[2].strip().rstrip("%")) if len(cols)>2 else 1.0
+        except ValueError: continue
+        for word in by_code[code]:
+            if char in candidates[word]:
+                weights[word][char]=max(weight,weights[word].get(char,float("-inf")))
+    curated=json.loads(Path(a.curated).read_text(encoding="utf-8"))["rules"]
+    rules={}
+    audit={}
+    for word,chars in sorted(candidates.items()):
+        ranked=sorted(chars,key=lambda c:(-weights[word].get(c,float("-inf")),ord(c)))
+        if word in curated: choice,reason=curated[word],"manual-alpha1"
+        elif len(chars)==1 and not unsupported[word]: choice,reason=ranked[0],"unique-unihan"
+        elif ranked[0] in weights[word] and (len(ranked)==1 or weights[word][ranked[0]]>weights[word].get(ranked[1],float("-inf"))):
+            choice,reason=ranked[0],"rime-ranked-provisional"
+        else: choice,reason=None,"unresolved"
+        if choice: rules[word]=choice
+        audit[word]={"chosen":choice,"reason":reason,"candidates":ranked,"rank_weights":weights[word],"unsupported":sorted(unsupported[word])}
+    for word,char in curated.items():
+        assert ord(char) in cmap, (word,char)
+        rules[word]=char
+        audit.setdefault(word,{"chosen":char,"reason":"manual-alpha1","candidates":[]})
+    out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
+    (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules},ensure_ascii=False,indent=2)+"\n")
+    (out/"candidates.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
+    counts=collections.Counter(x["reason"] for x in audit.values())
+    sample="Tôi không bị điên đâu. Tôi đã tìm thấy một con kỳ lân. Để tôi kể từ đầu. Lúc đó đã rất khuya tôi chuẩn bị hết ca trực thì đồn cảnh sát nhận được một cuộc gọi. Người ta phát hiện một phụ nữ bị đâm trong khu rừng gần đường cao tốc địa phương. Họ nói sẽ điều tra nhưng cuối cùng chẳng làm gì cả."
+    tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
+    stats={"rules":len(rules),"readings":len(audit),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"rime_commit":a.revision}
+    (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
+    print(json.dumps(stats,ensure_ascii=False))
+    assert len(rules)>100, "Dictionary import unexpectedly small"
+
+if __name__=="__main__": main()
