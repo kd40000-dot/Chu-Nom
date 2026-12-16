@@ -120,8 +120,14 @@ def main():
     device_tokens=re.findall(r"[^\W\d_]+",device_sample.lower(),re.UNICODE)
     device_missing=sorted(set(device_tokens)-rules.keys())
     assert not device_missing, ("Alpha 4 screenshot vocabulary regression",device_missing)
+    # The second chapter exposed further missing syllables. This is a
+    # vocabulary fixture, not a reconstruction of the entire screenshot.
+    chapter2_sample="lục soát vẫn sáng dừng chất lánh máu cách quái trôi án mạng buổi giữa sống khẳng gạt phắt rồi mình cầu cứu đồng lao cạnh những cái bằng ghép thành tỏa chức vực từng"
+    chapter2_tokens=chapter2_sample.split()
+    chapter2_missing=sorted(set(chapter2_tokens)-rules.keys())
+    assert not chapter2_missing, ("Chapter 2 screenshot vocabulary regression",chapter2_missing)
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
-    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"rime_commit":a.revision}
+    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"rime_commit":a.revision}
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"
