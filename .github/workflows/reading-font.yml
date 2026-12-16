@@ -36,7 +36,7 @@ jobs:
           sha256sum upstream/Unihan.zip upstream/rime/nom_viet.dict.yaml > output/SOURCES-SHA256SUMS
       - name: Build and verify ligatures using HarfBuzz
         run: |
-          python -m pip install fonttools==4.69.1 uharfbuzz
+          python -m pip install fonttools==4.69.1 uharfbuzz==0.57.0
           python reading-font/import_dictionary.py upstream/NomNaTong-Regular.ttf upstream/Unihan.zip upstream/rime/nom_viet.dict.yaml reading-font/rules.json output "$(cat output/RIME-REVISION)"
           python reading-font/build.py upstream/NomNaTong-Regular.ttf output/rules.json output/ChuNomReading-Regular.ttf
           cp reading-font/rules.json output/curated-rules.json
@@ -44,6 +44,6 @@ jobs:
           (cd output && sha256sum ChuNomReading-Regular.ttf > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: Chu-Nom-Reading-alpha3
+          name: Chu-Nom-Reading-alpha4
           path: output/
           if-no-files-found: error
