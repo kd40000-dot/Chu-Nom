@@ -24,14 +24,24 @@ jobs:
           gh release download v5.20 -R nomfoundation/font -p '*.ttf' -D upstream
           gh api 'repos/nomfoundation/font/contents/LICENSE?ref=v5.20' --jq .content | base64 -d > output/LICENSE-NomNaTong.txt
           test -s output/LICENSE-NomNaTong.txt
+      - name: Fetch dictionary sources and license notices
+        run: |
+          curl -fL --retry 3 https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip -o upstream/Unihan.zip
+          curl -fL --retry 3 https://www.unicode.org/license.txt -o output/LICENSE-Unicode.txt
+          git clone --depth 1 https://github.com/nomnaviet/rime-nom-viet.git upstream/rime
+          git -C upstream/rime rev-parse HEAD > output/RIME-REVISION
+          cp upstream/rime/LICENSE output/LICENSE-Rime.txt
+          sha256sum upstream/Unihan.zip upstream/rime/nom_viet.dict.yaml > output/SOURCES-SHA256SUMS
       - name: Build and verify ligatures using HarfBuzz
         run: |
           python -m pip install fonttools==4.69.1 uharfbuzz
-          python reading-font/build.py upstream/NomNaTong-Regular.ttf reading-font/rules.json output/ChuNomReading-Regular.ttf
-          cp reading-font/rules.json reading-font/README.md output/
+          python reading-font/import_dictionary.py upstream/NomNaTong-Regular.ttf upstream/Unihan.zip upstream/rime/nom_viet.dict.yaml reading-font/rules.json output "$(cat output/RIME-REVISION)"
+          python reading-font/build.py upstream/NomNaTong-Regular.ttf output/rules.json output/ChuNomReading-Regular.ttf
+          cp reading-font/rules.json output/curated-rules.json
+          cp reading-font/README.md output/
           (cd output && sha256sum ChuNomReading-Regular.ttf > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: Chu-Nom-Reading-alpha1
+          name: Chu-Nom-Reading-alpha2
           path: output/
           if-no-files-found: error
