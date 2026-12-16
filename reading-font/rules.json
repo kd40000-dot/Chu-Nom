@@ -1,5 +1,5 @@
 {
-  "description": "Initial attested readings; defaults are not semantic disambiguation.",
+  "description": "Provisional reading defaults; polysemous words require compound overrides. Alpha 3 adds frequent defaults; coverage is checked against source font.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -26,6 +26,27 @@
     "hoặc": "或",
     "hay": "咍",
     "gái": "𡛔",
-    "dạy": "𠰺"
+    "dạy": "𠰺",
+    "đã": "㐌",
+    "chẳng": "庄",
+    "gì": "之",
+    "đầu": "頭",
+    "hết": "歇",
+    "rằng": "浪",
+    "đường": "塘",
+    "chết": "𣩂",
+    "cũng": "拱",
+    "đến": "旦",
+    "lại": "吏",
+    "tìm": "尋",
+    "cuộc": "局",
+    "cảnh": "警",
+    "sát": "察",
+    "nữ": "女",
+    "trực": "直",
+    "tốc": "速",
+    "điều": "調",
+    "đồn": "屯",
+    "cuối": "𡳳"
   }
 }
