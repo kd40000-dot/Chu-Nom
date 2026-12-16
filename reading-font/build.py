@@ -21,13 +21,14 @@ def build(source, rules_path, output):
     assert "glyf" in font and "COLR" not in font and "CPAL" not in font
     upem = font["head"].unitsPerEm
     dot = max(1, round(upem/48))
-    advance = max(dot+1, round(upem/32))
+    advance = font['hmtx'][original_cmap[0x20]][0]
+    assert advance > dot, 'Normal space must accommodate the faint hyphen outline'
     hyphen, layer = "nomReadingHyphen", "nomReadingHyphenInk"
     assert hyphen not in font.getGlyphOrder() and layer not in font.getGlyphOrder()
     order = font.getGlyphOrder() + [hyphen, layer]
     for glyph in (hyphen, layer):
         pen=TTGlyphPen(None)
-        x=1; y=round(upem*0.28)
+        x=(advance-dot)//2; y=round(upem*0.28)
         pen.moveTo((x,y)); pen.lineTo((x+dot,y)); pen.lineTo((x+dot,y+dot)); pen.lineTo((x,y+dot)); pen.closePath()
         font["glyf"][glyph]=pen.glyph()
         font["hmtx"][glyph]=(advance,x)
@@ -164,7 +165,7 @@ def build(source, rules_path, output):
     for rec in list(name.names):
         if rec.nameID in (1, 2, 3, 4, 6, 16, 17, 21, 22):
             name.removeNames(rec.nameID, rec.platformID, rec.platEncID, rec.langID)
-    for nid, value in [(1,"Chu Nom Reading"),(2,"Regular"),(3,"ChuNomReading-0.4.0"),(4,"Chu Nom Reading Regular"),(6,"ChuNomReading-Regular"),(16,"Chu Nom Reading"),(17,"Regular")]:
+    for nid, value in [(1,"Chu Nom Reading"),(2,"Regular"),(3,"ChuNomReading-0.6.0"),(4,"Chu Nom Reading Regular"),(6,"ChuNomReading-Regular"),(16,"Chu Nom Reading"),(17,"Regular")]:
         for platform, encoding, lang in [(3,1,0x409),(0,3,0)]:
             name.setName(value,nid,platform,encoding,lang)
     output = Path(output)
@@ -174,7 +175,7 @@ def build(source, rules_path, output):
     with TTFont(output) as generated:
         assert generated.getBestCmap() == cmap
         assert generated["glyf"][hyphen].numberOfContours > 0
-        assert generated["hmtx"][hyphen][0] == advance
+        assert generated["hmtx"][hyphen][0] == advance == generated["hmtx"][cmap[0x20]][0]
         assert 0 < generated["CPAL"].palettes[0][0].alpha < 16
         gids = {c: generated.getGlyphID(g) for c,g in ((chr(cp),glyph) for cp,glyph in cmap.items())}
     face = hb.Face(output.read_bytes())
@@ -208,6 +209,13 @@ def build(source, rules_path, output):
             assert shape(form)==shape(form,False), ("restore",form)
     assert shape("phụ-nữ")==[gids[c] for c in "婦-女"]
     assert shape("-")==[gids["-"]]
+    def width(text):
+        buf=hb.Buffer(); buf.add_str(text); buf.guess_segment_properties(); buf.language="vi"
+        hb.shape(hfont,buf,{"liga":True})
+        return sum(p.x_advance for p in buf.glyph_positions)
+    assert width("-")==width(" ")==advance
+    assert width("phụ-nữ")==width("phụ nữ")
+    print(f"PASS: hyphen and space both advance {advance} font units; compound widths equal.")
     print(f"PASS: {len(compounds)} compound mappings with spaces/hyphens, nonempty low-alpha hyphen.")
     print(f"PASS: {len(rules)} rules; NFC/NFD, title/uppercase, boundaries, punctuation, native glyphs, unchanged cmap, liga off.")
     output.with_suffix(".fea").write_text("\n".join(fea)+"\n",encoding="utf-8")
