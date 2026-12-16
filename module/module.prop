@@ -1,0 +1,6 @@
+id=chu_nom_fallback
+name=Chu Nom Font Fallback
+version=0.1.0-alpha1
+versionCode=1
+author=Chu-Nom contributors
+description=Add Han-Nom and extended CJK fallback fonts without replacing existing Android fonts.
