@@ -44,6 +44,6 @@ jobs:
           (cd output && sha256sum ChuNomReading-Regular.ttf > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: Chu-Nom-Reading-alpha4
+          name: Chu-Nom-Reading-alpha5
           path: output/
           if-no-files-found: error
