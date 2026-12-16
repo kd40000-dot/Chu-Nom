@@ -1,0 +1,31 @@
+{
+  "description": "Initial attested readings; defaults are not semantic disambiguation.",
+  "source": "https://chunom.org/pages/",
+  "rules": {
+    "người": "𠊛",
+    "trời": "𡗶",
+    "một": "𠬠",
+    "nhà": "茹",
+    "tôi": "碎",
+    "là": "𱺵",
+    "không": "空",
+    "con": "𡥵",
+    "nước": "渃",
+    "chữ": "𡨸",
+    "của": "𧵑",
+    "và": "吧",
+    "có": "固",
+    "trong": "𥪝",
+    "được": "特",
+    "nói": "呐",
+    "rất": "慄",
+    "biết": "别",
+    "còn": "群",
+    "như": "如",
+    "thấy": "𧡊",
+    "hoặc": "或",
+    "hay": "咍",
+    "gái": "𡛔",
+    "dạy": "𠰺"
+  }
+}
