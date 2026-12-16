@@ -1,5 +1,5 @@
 {
-  "description": "Provisional reading defaults; polysemous words require compound overrides. Alpha 4 adds common defaults and imports all eligible compounds.",
+  "description": "Alpha 5: sense-checked defaults for the remaining Latin syllables in the Alpha 4 reader screenshot; provisional defaults require compound overrides.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -59,7 +59,15 @@
     "chính": "正",
     "truyện": "傳",
     "tích": "跡",
-    "tối": "𣋁"
+    "tối": "𣋁",
+    "chào": "嘲",
+    "mọi": "每",
+    "các": "各",
+    "bạn": "伴",
+    "đùa": "嘟",
+    "thật": "實",
+    "phòng": "房",
+    "đàn": "彈"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -92,7 +100,18 @@
     "cảnh sát bang": "警察邦",
     "cảnh sát trưởng": "警察長",
     "truyện cổ tích": "傳古跡",
-    "đường đất": "塘坦"
+    "đường đất": "塘坦",
+    "chào mọi người": "嘲每𠊛",
+    "mọi người": "每𠊛",
+    "các bạn": "各伴",
+    "nói đùa": "呐嘟",
+    "sự thật": "事實",
+    "văn phòng": "文房",
+    "phòng cảnh sát": "房警察",
+    "đàn ông": "彈翁",
+    "một con": "𠬠𡥵",
+    "một người": "𠬠𠊛",
+    "tôi là": "碎𱺵"
   },
   "references": [
     "https://chunom.org/chunom/shelf/5/",
@@ -100,6 +119,25 @@
     "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A5t",
     "https://hvdic.thivien.net/nom/%E1%BA%A5y",
     "https://hvdic.thivien.net/nom/tr%C6%B0%E1%BB%9Bc",
-    "https://hvdic.thivien.net/nom/t%E1%BB%91i"
-  ]
+    "https://hvdic.thivien.net/nom/t%E1%BB%91i",
+    "https://hvdic.thivien.net/nom/ch%C3%A0o",
+    "https://hvdic.thivien.net/nom/m%E1%BB%8Di",
+    "https://hvdic.thivien.net/nom/c%C3%A1c",
+    "https://hvdic.thivien.net/nom/b%E1%BA%A1n",
+    "https://hvdic.thivien.net/nom/%C4%91%C3%B9a",
+    "https://hvdic.thivien.net/nom/th%E1%BA%ADt",
+    "https://hvdic.thivien.net/nom/ph%C3%B2ng",
+    "https://hvdic.thivien.net/nom/%C4%91%C3%A0n"
+  ],
+  "notes": {
+    "chào": "嘲: greeting, not modern Mandarin meaning; Từ điển Hồ Lê and Tự điển Chữ Nôm dẫn giải.",
+    "mọi": "每: all/every; dictionary attests this sense.",
+    "các": "各: plural determiner, attested in các bạn.",
+    "bạn": "伴: friend/companion; Viện Hán Nôm and historical examples.",
+    "đùa": "嘟: joking/playful sense in Hồ Lê; not the pushing/scooping sense 摳.",
+    "thật": "實: real/true, traditional form.",
+    "phòng": "房: room/office sense; prevention sense must use 防 in appropriate expressions.",
+    "đàn": "彈: traditional variant of 弹, attested in the sense of a class/group in đàn ông; provisional outside compounds.",
+    "compounds": "Explicit combinations of documented readings; not a claim that the full modern phrases occur in historical texts."
+  }
 }
