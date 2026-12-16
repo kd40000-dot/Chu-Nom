@@ -58,7 +58,8 @@ def main():
         for word in by_code[code]:
             if char in candidates[word]:
                 weights[word][char]=max(weight,weights[word].get(char,float("-inf")))
-    curated=json.loads(Path(a.curated).read_text(encoding="utf-8"))["rules"]
+    curated_doc=json.loads(Path(a.curated).read_text(encoding="utf-8"))
+    curated=curated_doc["rules"]
     rules={}
     audit={}
     for word,chars in sorted(candidates.items()):
@@ -74,13 +75,48 @@ def main():
         assert ord(char) in cmap, (word,char)
         rules[word]=char
         audit.setdefault(word,{"chosen":char,"reason":"manual-alpha1","candidates":[]})
+    # Compound entries must have one supported Han ideograph per syllable and
+    # every reading must independently match the Unicode candidates or a manual rule.
+    # Limit this alpha to 600 imported compounds to keep contextual GSUB manageable.
+    compound_options=collections.defaultdict(dict)
+    for line in Path(a.rime).read_text(encoding="utf-8-sig").splitlines():
+        if line.startswith("#"): continue
+        cols=line.split("\t")
+        if len(cols)<2: continue
+        chars,code=cols[:2]
+        codes=code.split()
+        if len(codes) not in (2,3) or len(chars)!=len(codes): continue
+        if not all(ord(c) in cmap and "CJK" in ud.name(c,"") for c in chars): continue
+        readings=[]
+        for ch,part in zip(chars,codes):
+            valid=[w for w in by_code.get(part,()) if ch in candidates[w] or curated.get(w)==ch]
+            if len(valid)!=1: break
+            readings.append(valid[0])
+        if len(readings)!=len(chars): continue
+        word=" ".join(readings)
+        try: weight=float(cols[2].strip().rstrip("%")) if len(cols)>2 else 1.0
+        except ValueError: continue
+        compound_options[word][chars]=max(weight,compound_options[word].get(chars,float("-inf")))
+    ranked_compounds=[]
+    for word,options in compound_options.items():
+        ranked=sorted(options,key=lambda c:(-options[c],c))
+        if len(ranked)==1 or options[ranked[0]]>options[ranked[1]]:
+            ranked_compounds.append((word,ranked[0],options[ranked[0]]))
+    ranked_compounds.sort(key=lambda t:(-t[2],t[0]))
+    compounds={word:chars for word,chars,_ in ranked_compounds[:600]}
+    manual=curated_doc.get("compounds",{})
+    for word,chars in manual.items():
+        assert len(word.split())==len(chars) and all(ord(c) in cmap for c in chars), (word,chars)
+        compounds[word]=chars
     out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
-    (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules},ensure_ascii=False,indent=2)+"\n")
+    (out/"compound-candidates.json").write_text(json.dumps({"selected":compounds,"candidates":compound_options,"manual":manual},ensure_ascii=False,indent=2)+"\n")
+
+    (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules,"compounds":compounds},ensure_ascii=False,indent=2)+"\n")
     (out/"candidates.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
     counts=collections.Counter(x["reason"] for x in audit.values())
     sample="Tôi không bị điên đâu. Tôi đã tìm thấy một con kỳ lân. Để tôi kể từ đầu. Lúc đó đã rất khuya tôi chuẩn bị hết ca trực thì đồn cảnh sát nhận được một cuộc gọi. Người ta phát hiện một phụ nữ bị đâm trong khu rừng gần đường cao tốc địa phương. Họ nói sẽ điều tra nhưng cuối cùng chẳng làm gì cả."
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
-    stats={"rules":len(rules),"readings":len(audit),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"rime_commit":a.revision}
+    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"rime_commit":a.revision}
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"
