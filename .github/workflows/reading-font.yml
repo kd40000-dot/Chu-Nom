@@ -29,6 +29,8 @@ jobs:
           curl -fL --retry 3 https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip -o upstream/Unihan.zip
           curl -fL --retry 3 https://www.unicode.org/license.txt -o output/LICENSE-Unicode.txt
           git clone --depth 1 https://github.com/nomnaviet/rime-nom-viet.git upstream/rime
+          git -C upstream/rime fetch --depth 1 origin b6b073a1f3aa2e1603d84e6472aea92ba9b1a6a6
+          git -C upstream/rime checkout --detach b6b073a1f3aa2e1603d84e6472aea92ba9b1a6a6
           git -C upstream/rime rev-parse HEAD > output/RIME-REVISION
           cp upstream/rime/LICENSE output/LICENSE-Rime.txt
           sha256sum upstream/Unihan.zip upstream/rime/nom_viet.dict.yaml > output/SOURCES-SHA256SUMS
@@ -42,6 +44,6 @@ jobs:
           (cd output && sha256sum ChuNomReading-Regular.ttf > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
-          name: Chu-Nom-Reading-alpha2
+          name: Chu-Nom-Reading-alpha3
           path: output/
           if-no-files-found: error
