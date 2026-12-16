@@ -51,63 +51,110 @@ def build(source, rules_path, output):
     def seq(text):
         return " ".join(cmap[ord(c)] for c in text)
     word_glyphs = sorted({cmap[ord(c)] for c in alphabet})
-    # One direct substitution lookup and one boundary guard per syllable length.
-    # This avoids thousands of independently scanned lookups on every text run.
+    # Tokenize compound participants into temporary unencoded syllable glyphs.
+    # This preserves syllable identity (even for homographs), and reduces
+    # compound matching to short contextual single substitutions.
+    participants = sorted({w for phrase in compounds for w in phrase.split()})
+    tokens = {}
+    defaults = {}
+    restore = {}
+    glyph_order = font.getGlyphOrder()
     by_len = {}
     seen = {}
+    def add_direct(form, dest):
+        glyphs = seq(form)
+        if glyphs in seen and seen[glyphs] != dest:
+            raise ValueError(f"Conflicting glyph sequence: {form}")
+        seen[glyphs] = dest
+        by_len.setdefault(len(form), {})[glyphs] = dest
+    def new_token(word, form, dest):
+        token = f"nomToken{len(glyph_order)}"
+        assert token not in font["glyf"]
+        glyph_order.append(token)
+        font["glyf"][token] = TTGlyphPen(None).glyph()
+        font["hmtx"][token] = (upem, 0)
+        if dest:
+            defaults[token] = dest
+        else:
+            restore[token] = seq(form)
+        return token
+    for word in participants:
+        forms = sorted({word, word.capitalize(), word.upper()})
+        dest = seq(rules[word]) if word in rules else None
+        shared = new_token(word, word, dest) if dest else None
+        tokens[word] = []
+        for form in forms:
+            token = shared or new_token(word, form, None)
+            add_direct(form, token)
+            if token not in tokens[word]:
+                tokens[word].append(token)
     for word, target in rules.items():
         assert ud.normalize("NFC", word) == word and len(target) == 1
-        for form in {word, word.capitalize(), word.upper()}:
-            glyphs = seq(form)
-            if glyphs in seen and seen[glyphs] != seq(target):
-                raise ValueError(f"Conflicting glyph sequence: {form}")
-            seen[glyphs] = seq(target)
-            by_len.setdefault(len(form), {})[glyphs] = seq(target)
+        if word not in tokens:
+            for form in {word, word.capitalize(), word.upper()}:
+                add_direct(form, seq(target))
+    assert len(glyph_order) <= 65535
+    font.setGlyphOrder(glyph_order)
     fea = ["languagesystem DFLT dflt;", "languagesystem latn dflt;", "@Word = [" + " ".join(word_glyphs) + "];"]
+    fea.append("@Separator = ["+seq(" ")+" "+seq("-")+"];")
+    classes = {}
+    for i, (word, glyphs) in enumerate(tokens.items()):
+        classes[word] = f"@Token{i}"
+        fea.append(classes[word]+" = ["+" ".join(glyphs)+"];")
     for n, entries in sorted(by_len.items(), reverse=True):
         fea.append(f"lookup Direct{n} useExtension {{")
         for glyphs, target in sorted(entries.items()):
             fea.append(f"sub {glyphs} by {target};")
         fea.append(f"}} Direct{n};")
-    # Compound rules run before the generic syllable rules. Every syllable is
-    # substituted independently, retaining the intervening space or real hyphen
-    # and its own shaping cluster. Both separators match the same rule.
-    fea.append("@Separator = ["+seq(" ")+" "+seq("-")+"];")
-    compound_lookups = {}
-    patterns = {}
-    for phrase, target in sorted(compounds.items()):
-        words=phrase.split()
-        assert len(words)==len(target)
-        for form in sorted({phrase,phrase.capitalize(),phrase.upper(),phrase.title()}):
-            parts=[]
-            for i,(word,char) in enumerate(zip(form.split(),target)):
-                if i: parts.append("@Separator")
-                gs=seq(word).split()
-                key=(tuple(gs),seq(char))
-                if key not in compound_lookups:
-                    name=f"CWord{len(compound_lookups)}"
-                    compound_lookups[key]=name
-                    fea.append(f"lookup {name} useExtension {{ sub {' '.join(gs)} by {seq(char)}; }} {name};")
-                parts.extend([g+"'" + (f" lookup {compound_lookups[key]}" if j==0 else "") for j,g in enumerate(gs)])
-            marked=" ".join(p if p!="@Separator" else p+"'" for p in parts)
-            plain=" ".join(p.split(" lookup ")[0] for p in marked.split(" @Separator' ")) if False else None
-            guard=" ".join((p.split(" lookup ")[0] if p!="@Separator" else p+"'") for p in parts)
-            patterns.setdefault(len(words),{})[guard]=marked
+    # Group alternative target mappings into a small number of reusable
+    # SingleSubst lookups, instead of creating one lookup per syllable/form.
+    targets = {}
+    for phrase, target in compounds.items():
+        assert len(phrase.split()) == len(target)
+        for word, char in zip(phrase.split(),target):
+            targets.setdefault(word,set()).add(char)
+    choices = {word: sorted(chars) for word, chars in targets.items()}
+    for k in range(max((len(v) for v in choices.values()), default=0)):
+        fea.append(f"lookup Choice{k} useExtension {{")
+        for word, chars in sorted(choices.items()):
+            if k < len(chars):
+                fea.append(f"sub {classes[word]} by {seq(chars[k])};")
+        fea.append(f"}} Choice{k};")
     fea.append("feature liga {")
-    for n, entries in sorted(patterns.items(), reverse=True):
-        fea.append(f"lookup Compound{n} useExtension {{")
-        for guard,marked in sorted(entries.items(),key=lambda kv:(-len(kv[0]),kv[0])):
-            fea.append(f"ignore sub @Word {guard}, {guard} @Word;")
-            fea.append(f"sub {marked};")
-        fea.append(f"}} Compound{n};")
-
     for n in sorted(by_len, reverse=True):
         fea.append(f"lookup Guard{n} useExtension {{")
         fea.append("ignore sub @Word @Word';")
         fea.append("ignore sub " + " ".join(["@Word'"]*n) + " @Word;")
         fea.append(f"sub @Word' lookup Direct{n}" + " @Word'"*(n-1) + ";")
         fea.append(f"}} Guard{n};")
+    # Longest expressions first. Converted tokens cease to participate in
+    # subsequent matches. The actual separator glyph is never substituted.
+    for n in sorted({len(p.split()) for p in compounds},reverse=True):
+        fea.append(f"lookup Compound{n} useExtension {{")
+        for phrase,target in sorted(compounds.items()):
+            if len(phrase.split()) != n: continue
+            marked = " @Separator' ".join(
+                f"{classes[word]}' lookup Choice{choices[word].index(char)}"
+                for word,char in zip(phrase.split(),target))
+            fea.append(f"sub {marked};")
+        fea.append(f"}} Compound{n};")
+    if defaults:
+        fea.append("lookup ResolveDefault useExtension {")
+        for token,target in sorted(defaults.items()):
+            fea.append(f"sub {token} by {target};")
+        fea.append("} ResolveDefault;")
+    # Unknown standalone syllables retain their Latin glyphs, including case.
+    # Split single- and multiple-substitution types into separate lookups.
+    for multi in (False,True):
+        entries = [(t,g) for t,g in sorted(restore.items()) if (" " in g)==multi]
+        if entries:
+            name = "RestoreMultiple" if multi else "RestoreSingle"
+            fea.append(f"lookup {name} useExtension {{")
+            for token,glyphs in entries:
+                fea.append(f"sub {token} by {glyphs};")
+            fea.append(f"}} {name};")
     fea.append("} liga;")
+    print(f"Compound participants: {len(tokens)}; temporary glyphs: {len(defaults)+len(restore)}; alternative lookups: {max((len(v) for v in choices.values()),default=0)}",flush=True)
     # Standalone experiment: replace upstream GSUB, keep cmap, outlines and GPOS.
     # The unmodified upstream font and Magisk fallback remain independent.
     if "GSUB" in font:
@@ -156,6 +203,9 @@ def build(source, rules_path, output):
                 expected=[gids[c] for c in sep.join(target)]
                 assert shape(text)==expected, ("compound",text,shape(text),expected)
         assert shape("qzx"+phrase)==shape("qzx"+phrase,False) or shape("qzx"+phrase)!=[gids[c] for c in " ".join(target)], ("boundary",phrase)
+    for word in set(participants)-rules.keys():
+        for form in (word,word.capitalize(),word.upper()):
+            assert shape(form)==shape(form,False), ("restore",form)
     assert shape("phụ-nữ")==[gids[c] for c in "婦-女"]
     assert shape("-")==[gids["-"]]
     print(f"PASS: {len(compounds)} compound mappings with spaces/hyphens, nonempty low-alpha hyphen.")
