@@ -1,5 +1,5 @@
 {
-  "description": "Provisional reading defaults; polysemous words require compound overrides. Alpha 3 adds frequent defaults; coverage is checked against source font.",
+  "description": "Provisional reading defaults; polysemous words require compound overrides. Alpha 4 adds common defaults and imports all eligible compounds.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -47,7 +47,19 @@
     "tốc": "速",
     "điều": "調",
     "đồn": "屯",
-    "cuối": "𡳃"
+    "cuối": "𡳃",
+    "giống": "𥠭",
+    "giết": "折",
+    "đất": "坦",
+    "ấy": "倚",
+    "trước": "略",
+    "bang": "邦",
+    "vật": "物",
+    "trường": "場",
+    "chính": "正",
+    "truyện": "傳",
+    "tích": "跡",
+    "tối": "𣋁"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -74,6 +86,20 @@
     "phụ trách": "負責",
     "kỳ lân": "麒麟",
     "lập tức": "立即",
-    "chính xác": "正確"
-  }
+    "chính xác": "正確",
+    "trường hợp": "場合",
+    "cổ tích": "古跡",
+    "cảnh sát bang": "警察邦",
+    "cảnh sát trưởng": "警察長",
+    "truyện cổ tích": "傳古跡",
+    "đường đất": "塘坦"
+  },
+  "references": [
+    "https://chunom.org/chunom/shelf/5/",
+    "https://hvdic.thivien.net/nom/gi%E1%BA%BFt",
+    "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A5t",
+    "https://hvdic.thivien.net/nom/%E1%BA%A5y",
+    "https://hvdic.thivien.net/nom/tr%C6%B0%E1%BB%9Bc",
+    "https://hvdic.thivien.net/nom/t%E1%BB%91i"
+  ]
 }
