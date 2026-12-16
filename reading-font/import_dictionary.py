@@ -64,7 +64,7 @@ def main():
     audit={}
     for word,chars in sorted(candidates.items()):
         ranked=sorted(chars,key=lambda c:(-weights[word].get(c,float("-inf")),ord(c)))
-        if word in curated: choice,reason=curated[word],"manual-alpha1"
+        if word in curated: choice,reason=curated[word],"manual-curated"
         elif len(chars)==1 and not unsupported[word]: choice,reason=ranked[0],"unique-unihan"
         elif ranked[0] in weights[word] and (len(ranked)==1 or weights[word][ranked[0]]>weights[word].get(ranked[1],float("-inf"))):
             choice,reason=ranked[0],"rime-ranked-provisional"
@@ -74,10 +74,10 @@ def main():
     for word,char in curated.items():
         assert ord(char) in cmap, (word,char)
         rules[word]=char
-        audit.setdefault(word,{"chosen":char,"reason":"manual-alpha1","candidates":[]})
+        audit.setdefault(word,{"chosen":char,"reason":"manual-curated","candidates":[]})
     # Compound entries must have one supported Han ideograph per syllable and
     # every reading must independently match the Unicode candidates or a manual rule.
-    # Limit this alpha to 600 imported compounds to keep contextual GSUB manageable.
+    # Include every eligible, uniquely ranked compound; retain tied candidates for review.
     compound_options=collections.defaultdict(dict)
     for line in Path(a.rime).read_text(encoding="utf-8-sig").splitlines():
         if line.startswith("#"): continue
@@ -85,7 +85,7 @@ def main():
         if len(cols)<2: continue
         chars,code=cols[:2]
         codes=code.split()
-        if len(codes) not in (2,3) or len(chars)!=len(codes): continue
+        if not 2 <= len(codes) <= 5 or len(chars)!=len(codes): continue
         if not all(ord(c) in cmap and "CJK" in ud.name(c,"") for c in chars): continue
         readings=[]
         for ch,part in zip(chars,codes):
@@ -103,7 +103,7 @@ def main():
         if len(ranked)==1 or options[ranked[0]]>options[ranked[1]]:
             ranked_compounds.append((word,ranked[0],options[ranked[0]]))
     ranked_compounds.sort(key=lambda t:(-t[2],t[0]))
-    compounds={word:chars for word,chars,_ in ranked_compounds[:600]}
+    compounds={word:chars for word,chars,_ in ranked_compounds}
     manual=curated_doc.get("compounds",{})
     for word,chars in manual.items():
         assert len(word.split())==len(chars) and all(ord(c) in cmap for c in chars), (word,chars)
