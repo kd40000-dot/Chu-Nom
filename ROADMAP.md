@@ -2,10 +2,10 @@
 
 ## Current priorities
 
-1. Device validation of Alpha 5 reading font.
-2. Establish a scholarly reference corpus and regression tests for transcription accuracy.
-3. Resolve ambiguous readings using contextual compound rules and documented dictionary evidence.
-4. Improve vocabulary coverage and historical orthographic consistency.
+1. Expand practical vocabulary coverage across multiple chapters and books; one fully rendered page is not sufficient. Alpha 6 addresses the second-page gaps and space-width hyphen.
+2. Collect representative passages and report coverage separately from transcription accuracy; continue device testing.
+3. Establish a scholarly reference corpus and linguistic regression tests.
+4. Resolve ambiguous readings using contextual compound rules and documented dictionary evidence; improve historical orthographic consistency.
 
 ## Possible future extension — traditional vertical reading mode
 
