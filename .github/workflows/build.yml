@@ -64,7 +64,12 @@ jobs:
               subprocess.run(['sh','stage/patch-fonts.sh',str(src),str(dst)],check=True)
               original, patched = ET.parse(src).getroot(), ET.parse(dst).getroot()
               assert patched.attrib == original.attrib
-              assert [ET.tostring(x) for x in list(patched)[:2]] == [ET.tostring(x) for x in original]
+              # ElementTree includes sibling whitespace in serialized elements. Compare
+              # the actual element structure, ignoring only root-level tails.
+              def family_bytes(element):
+                  element.tail = None
+                  return ET.tostring(element)
+              assert [family_bytes(x) for x in list(patched)[:2]] == [family_bytes(x) for x in original], 'Existing families changed'
               assert [x.find('font').text for x in list(patched)[2:]] == expected
               src.write_text('<bad/>\n')
               assert subprocess.run(['sh','stage/patch-fonts.sh',str(src),str(dst)]).returncode != 0
