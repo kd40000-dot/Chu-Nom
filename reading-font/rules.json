@@ -1,5 +1,5 @@
 {
-  "description": "Alpha 6: expand provisional vocabulary from chapter 2 device screenshot; retain earlier mappings and compound rules.",
+  "description": "Alpha 7: coverage of chapter 2/3 device samples and source-checked phrase overrides; distinguish attested compounds from provisional compositions.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -102,7 +102,40 @@
     "tỏa": "鎖",
     "chức": "織",
     "vực": "域",
-    "từng": "層"
+    "từng": "層",
+    "này": "呢",
+    "cần": "勤",
+    "chóng": "𢶢",
+    "nhìn": "𥈱",
+    "khắc": "刻",
+    "vừa": "𣃣",
+    "đáng": "當",
+    "sợ": "怍",
+    "rút": "𢯰",
+    "súng": "銃",
+    "ngắn": "短",
+    "bắn": "𡭉",
+    "đạn": "彈",
+    "dường": "羕",
+    "tảng": "磉",
+    "sừng": "𧤁",
+    "ngực": "臆",
+    "đuổi": "𨘗",
+    "theo": "遶",
+    "lăn": "撛",
+    "lộn": "遁",
+    "luồn": "踚",
+    "bụi": "𦹷",
+    "chạy": "𧼌",
+    "ngờ": "疑",
+    "oai": "威",
+    "đạp": "踏",
+    "đứng": "𥪸",
+    "lặng": "朗",
+    "gầm": "㖗",
+    "gừ": "㖵",
+    "mấy": "某",
+    "ngày": "𣈜"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -161,7 +194,31 @@
     "kì quái": "奇怪",
     "dừng lại": "停吏",
     "ghép thành": "夾成",
-    "đã từng": "㐌曾"
+    "đã từng": "㐌曾",
+    "tấn công": "進攻",
+    "tiến công": "進攻",
+    "tấn táng": "殯葬",
+    "thập niên": "十年",
+    "giải quyết": "解決",
+    "tiếp tục": "接續",
+    "kiểm lâm": "檢林",
+    "nhiệm vụ": "任務",
+    "hy vọng": "希望",
+    "hi vọng": "希望",
+    "công cộng": "公共",
+    "công kích": "攻擊",
+    "quyết định": "決定",
+    "đứng lặng": "𥪸朗",
+    "vi phạm": "違犯",
+    "xâm phạm": "侵犯",
+    "kì lân": "麒麟",
+    "dường như": "羕如",
+    "hoa súng": "花茺",
+    "súng ngắn": "銃短",
+    "bắn súng": "𡭉銃",
+    "gầm gừ": "㖗㖵",
+    "viên đạn": "員彈",
+    "cái sừng": "丐𧤁"
   },
   "references": [
     "https://chunom.org/chunom/shelf/5/",
@@ -217,7 +274,63 @@
     "https://chunom.org/pages/683C/",
     "https://chunom.org/pages/4E10/",
     "https://hvdic.thivien.net/hv/to%E1%BA%A3",
-    "https://www.e-cadao.com/Chunom/vaibimatcuachunom.htm"
+    "https://www.e-cadao.com/Chunom/vaibimatcuachunom.htm",
+    "https://hvdic.thivien.net/nom/n%C3%A0y",
+    "https://hvdic.thivien.net/nom/c%E1%BA%A7n",
+    "https://hvdic.thivien.net/nom/ch%C3%B3ng",
+    "https://hvdic.thivien.net/nom/nh%C3%ACn",
+    "https://hvdic.thivien.net/nom/kh%E1%BA%AFc",
+    "https://hvdic.thivien.net/nom/v%E1%BB%ABa",
+    "https://hvdic.thivien.net/nom/%C4%91%C3%A1ng",
+    "https://hvdic.thivien.net/nom/s%E1%BB%A3",
+    "https://hvdic.thivien.net/nom/r%C3%BAt",
+    "https://hvdic.thivien.net/nom/s%C3%BAng",
+    "https://hvdic.thivien.net/nom/ng%E1%BA%AFn",
+    "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+    "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n",
+    "https://hvdic.thivien.net/nom/d%C6%B0%E1%BB%9Dng",
+    "https://hvdic.thivien.net/nom/t%E1%BA%A3ng",
+    "https://hvdic.thivien.net/nom/s%E1%BB%ABng",
+    "https://hvdic.thivien.net/nom/ng%E1%BB%B1c",
+    "https://hvdic.thivien.net/nom/%C4%91u%E1%BB%95i",
+    "https://hvdic.thivien.net/nom/theo",
+    "https://hvdic.thivien.net/nom/l%C4%83n",
+    "https://hvdic.thivien.net/nom/l%E1%BB%99n",
+    "https://hvdic.thivien.net/nom/lu%E1%BB%93n",
+    "https://hvdic.thivien.net/nom/b%E1%BB%A5i",
+    "https://hvdic.thivien.net/nom/ch%E1%BA%A1y",
+    "https://hvdic.thivien.net/nom/ng%E1%BB%9D",
+    "https://hvdic.thivien.net/nom/oai",
+    "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1p",
+    "https://hvdic.thivien.net/nom/%C4%91%E1%BB%A9ng",
+    "https://hvdic.thivien.net/nom/l%E1%BA%B7ng",
+    "https://hvdic.thivien.net/nom/g%E1%BA%A7m",
+    "https://hvdic.thivien.net/nom/g%E1%BB%AB",
+    "https://hvdic.thivien.net/nom/m%E1%BA%A5y",
+    "https://hvdic.thivien.net/nom/ng%C3%A0y",
+    "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+    "https://www.hanzi.live/hanvi/li%E1%BB%87m",
+    "https://thuvienhactrang.vn/uploads/T%C3%A0i%20li%E1%BB%87u/T%C3%A0i%20li%E1%BB%87u%20kh%C3%A1c/Van%20Uyen%2015-16.pdf#page=81",
+    "https://hvdic.thivien.net/hv/gi%E1%BA%A3i%20quy%E1%BA%BFt",
+    "https://hvdic.thivien.net/hv/ti%E1%BA%BFp%20t%E1%BB%A5c",
+    "https://hvdic.thivien.net/hv/ki%E1%BB%83m%20l%C3%A2m",
+    "https://hvdic.thivien.net/hv/nhi%E1%BB%87m%20v%E1%BB%A5",
+    "https://hvdic.thivien.net/hv/hy%20v%E1%BB%8Dng",
+    "https://hvdic.thivien.net/hv/c%C3%B4ng%20c%E1%BB%99ng",
+    "https://hvdic.thivien.net/hv/c%C3%B4ng%20k%C3%ADch",
+    "https://hvdic.thivien.net/hv/quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh",
+    "https://hvdic.thivien.net/hv/vi%20ph%E1%BA%A1m",
+    "https://hvdic.thivien.net/hv/x%C3%A2m%20ph%E1%BA%A1m",
+    "https://hvdic.thivien.net/whv/%E9%BA%92%E9%BA%9F",
+    "https://hvdic.thivien.net/hv/b%E1%BA%A3o%20t%E1%BB%93n",
+    "https://hvdic.thivien.net/hv/thi%C3%AAn%20nhi%C3%AAn",
+    "https://hvdic.thivien.net/hv/nh%C3%A2n%20vi%C3%AAn",
+    "https://hvdic.thivien.net/hv/%C4%91%E1%BB%99ng%20v%E1%BA%ADt",
+    "https://hvdic.thivien.net/hv/ph%C3%A1t%20hi%E1%BB%87n",
+    "https://hvdic.thivien.net/hv/c%E1%BA%A3nh%20s%C3%A1t",
+    "https://hvdic.thivien.net/nom/nh%C6%B0",
+    "https://hvdic.thivien.net/hv/hoa",
+    "https://hvdic.thivien.net/hv/vi%C3%AAn"
   ],
   "notes": {
     "chào": "嘲: greeting, not modern Mandarin meaning; Từ điển Hồ Lê and Tự điển Chữ Nôm dẫn giải.",
@@ -229,6 +342,367 @@
     "phòng": "房: room/office sense; prevention sense must use 防 in appropriate expressions.",
     "đàn": "彈: traditional variant of 弹, attested in the sense of a class/group in đàn ông; provisional outside compounds.",
     "compounds": "Explicit combinations of documented readings; not a claim that the full modern phrases occur in historical texts.",
-    "alpha6": "Chapter 2 screenshot vocabulary, dictionary-attested or conventional Sino-Vietnamese readings selected as provisional defaults. lục 磟 is attested for lục lọi, soát 刷 for kiểm soát; lục soát is a provisional combination. The historical variant for lao (rushing) is a phonetic borrowing 勞; từng and bằng are ambiguous and their context-specific use needs further review. No claim of full semantic verification or full-page coverage."
+    "alpha6": "Chapter 2 screenshot vocabulary, dictionary-attested or conventional Sino-Vietnamese readings selected as provisional defaults. lục 磟 is attested for lục lọi, soát 刷 for kiểm soát; lục soát is a provisional combination. The historical variant for lao (rushing) is a phonetic borrowing 勞; từng and bằng are ambiguous and their context-specific use needs further review. No claim of full semantic verification or full-page coverage.",
+    "alpha7": "33 sense-checked default mappings from chapter 2/3 screenshots; default homographs can still be ambiguous. Verified compounds cite exact dictionary expressions, historical attestations or explicit textual evidence. Composed compounds are not claims of historical phrase attestation. In particular keep standalone tấn/công defaults unchanged, override tấn công to 進攻 and preserve tấn táng/ công cộng. Context examples are short constructed regression windows, not a reconstruction of the book."
+  },
+  "vocabulary_evidence": {
+    "này": {
+      "target": "呢",
+      "source": "https://hvdic.thivien.net/nom/n%C3%A0y",
+      "sense": "demonstrative, this"
+    },
+    "cần": {
+      "target": "勤",
+      "source": "https://hvdic.thivien.net/nom/c%E1%BA%A7n",
+      "sense": "need; historically attested in Thạch Sanh"
+    },
+    "chóng": {
+      "target": "𢶢",
+      "source": "https://hvdic.thivien.net/nom/ch%C3%B3ng",
+      "sense": "quickly"
+    },
+    "nhìn": {
+      "target": "𥈱",
+      "source": "https://hvdic.thivien.net/nom/nh%C3%ACn",
+      "sense": "look; Tự Đức thánh chế tự học giải nghĩa ca"
+    },
+    "khắc": {
+      "target": "刻",
+      "source": "https://hvdic.thivien.net/nom/kh%E1%BA%AFc",
+      "sense": "moment/time unit"
+    },
+    "vừa": {
+      "target": "𣃣",
+      "source": "https://hvdic.thivien.net/nom/v%E1%BB%ABa",
+      "sense": "just; simultaneous action; attested in vừa bước vừa nhìn"
+    },
+    "đáng": {
+      "target": "當",
+      "source": "https://hvdic.thivien.net/nom/%C4%91%C3%A1ng",
+      "sense": "deserving / worth"
+    },
+    "sợ": {
+      "target": "怍",
+      "source": "https://hvdic.thivien.net/nom/s%E1%BB%A3",
+      "sense": "fear; Kim Vân Kiều tân truyện"
+    },
+    "rút": {
+      "target": "𢯰",
+      "source": "https://hvdic.thivien.net/nom/r%C3%BAt",
+      "sense": "draw out; rút gươm"
+    },
+    "súng": {
+      "target": "銃",
+      "source": "https://hvdic.thivien.net/nom/s%C3%BAng",
+      "sense": "firearm; distinguish flower sense"
+    },
+    "ngắn": {
+      "target": "短",
+      "source": "https://hvdic.thivien.net/nom/ng%E1%BA%AFn",
+      "sense": "short"
+    },
+    "bắn": {
+      "target": "𡭉",
+      "source": "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+      "sense": "shoot; historically attested in đạn đâu bắn sẻ"
+    },
+    "đạn": {
+      "target": "彈",
+      "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n",
+      "sense": "projectile"
+    },
+    "dường": {
+      "target": "羕",
+      "source": "https://hvdic.thivien.net/nom/d%C6%B0%E1%BB%9Dng",
+      "sense": "seeming; dường như"
+    },
+    "tảng": {
+      "target": "磉",
+      "source": "https://hvdic.thivien.net/nom/t%E1%BA%A3ng",
+      "sense": "large stone; đá tảng"
+    },
+    "sừng": {
+      "target": "𧤁",
+      "source": "https://hvdic.thivien.net/nom/s%E1%BB%ABng",
+      "sense": "animal horn"
+    },
+    "ngực": {
+      "target": "臆",
+      "source": "https://hvdic.thivien.net/nom/ng%E1%BB%B1c",
+      "sense": "chest; Nôm semantic reading"
+    },
+    "đuổi": {
+      "target": "𨘗",
+      "source": "https://hvdic.thivien.net/nom/%C4%91u%E1%BB%95i",
+      "sense": "pursue / chase"
+    },
+    "theo": {
+      "target": "遶",
+      "source": "https://hvdic.thivien.net/nom/theo",
+      "sense": "follow"
+    },
+    "lăn": {
+      "target": "撛",
+      "source": "https://hvdic.thivien.net/nom/l%C4%83n",
+      "sense": "roll; lăn lóc"
+    },
+    "lộn": {
+      "target": "遁",
+      "source": "https://hvdic.thivien.net/nom/l%E1%BB%99n",
+      "sense": "turn over / spin; lộn vòng"
+    },
+    "luồn": {
+      "target": "踚",
+      "source": "https://hvdic.thivien.net/nom/lu%E1%BB%93n",
+      "sense": "slip through; historical use for weaving through vegetation"
+    },
+    "bụi": {
+      "target": "𦹷",
+      "source": "https://hvdic.thivien.net/nom/b%E1%BB%A5i",
+      "sense": "bush, thicket; also attested for dust"
+    },
+    "chạy": {
+      "target": "𧼌",
+      "source": "https://hvdic.thivien.net/nom/ch%E1%BA%A1y",
+      "sense": "run; historically attested"
+    },
+    "ngờ": {
+      "target": "疑",
+      "source": "https://hvdic.thivien.net/nom/ng%E1%BB%9D",
+      "sense": "suspect, doubt"
+    },
+    "oai": {
+      "target": "威",
+      "source": "https://hvdic.thivien.net/nom/oai",
+      "sense": "majesty; ra oai"
+    },
+    "đạp": {
+      "target": "踏",
+      "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1p",
+      "sense": "tread, trample"
+    },
+    "đứng": {
+      "target": "𥪸",
+      "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BB%A9ng",
+      "sense": "stand; historical attestation"
+    },
+    "lặng": {
+      "target": "朗",
+      "source": "https://hvdic.thivien.net/nom/l%E1%BA%B7ng",
+      "sense": "silent; historical attestation"
+    },
+    "gầm": {
+      "target": "㖗",
+      "source": "https://hvdic.thivien.net/nom/g%E1%BA%A7m",
+      "sense": "roar"
+    },
+    "gừ": {
+      "target": "㖵",
+      "source": "https://hvdic.thivien.net/nom/g%E1%BB%AB",
+      "sense": "growl; gầm gừ"
+    },
+    "mấy": {
+      "target": "某",
+      "source": "https://hvdic.thivien.net/nom/m%E1%BA%A5y",
+      "sense": "several / how many"
+    },
+    "ngày": {
+      "target": "𣈜",
+      "source": "https://hvdic.thivien.net/nom/ng%C3%A0y",
+      "sense": "day; historical attestation"
+    }
+  },
+  "verified_compounds": {
+    "tấn công": {
+      "target": "進攻",
+      "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+      "sense": "attack; dictionary explicitly records the variant reading tấn công"
+    },
+    "tiến công": {
+      "target": "進攻",
+      "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+      "sense": "attack, advance"
+    },
+    "tấn táng": {
+      "target": "殯葬",
+      "source": "https://www.hanzi.live/hanvi/li%E1%BB%87m",
+      "sense": "funeral/burial sense; preserve contrast with tấn công"
+    },
+    "thập niên": {
+      "target": "十年",
+      "source": "https://thuvienhactrang.vn/uploads/T%C3%A0i%20li%E1%BB%87u/T%C3%A0i%20li%E1%BB%87u%20kh%C3%A1c/Van%20Uyen%2015-16.pdf#page=81",
+      "sense": "decade; explicitly glossed in Huệ Khải, Văn Uyển 15–16"
+    },
+    "giải quyết": {
+      "target": "解決",
+      "source": "https://hvdic.thivien.net/hv/gi%E1%BA%A3i%20quy%E1%BA%BFt",
+      "sense": "resolve"
+    },
+    "tiếp tục": {
+      "target": "接續",
+      "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFp%20t%E1%BB%A5c",
+      "sense": "continue"
+    },
+    "kiểm lâm": {
+      "target": "檢林",
+      "source": "https://hvdic.thivien.net/hv/ki%E1%BB%83m%20l%C3%A2m",
+      "sense": "forest inspection / ranger"
+    },
+    "nhiệm vụ": {
+      "target": "任務",
+      "source": "https://hvdic.thivien.net/hv/nhi%E1%BB%87m%20v%E1%BB%A5",
+      "sense": "duty"
+    },
+    "hy vọng": {
+      "target": "希望",
+      "source": "https://hvdic.thivien.net/hv/hy%20v%E1%BB%8Dng",
+      "sense": "hope"
+    },
+    "hi vọng": {
+      "target": "希望",
+      "source": "https://hvdic.thivien.net/hv/hy%20v%E1%BB%8Dng",
+      "sense": "hope; alternate spelling"
+    },
+    "công cộng": {
+      "target": "公共",
+      "source": "https://hvdic.thivien.net/hv/c%C3%B4ng%20c%E1%BB%99ng",
+      "sense": "public/common; preserve contrast with attack sense"
+    },
+    "công kích": {
+      "target": "攻擊",
+      "source": "https://hvdic.thivien.net/hv/c%C3%B4ng%20k%C3%ADch",
+      "sense": "attack"
+    },
+    "quyết định": {
+      "target": "決定",
+      "source": "https://hvdic.thivien.net/hv/quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh",
+      "sense": "decision"
+    },
+    "đứng lặng": {
+      "target": "𥪸朗",
+      "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BB%A9ng",
+      "sense": "stand silently; exact character sequence attested in Kim Vân Kiều tân truyện"
+    },
+    "vi phạm": {
+      "target": "違犯",
+      "source": "https://hvdic.thivien.net/hv/vi%20ph%E1%BA%A1m",
+      "sense": "violate"
+    },
+    "xâm phạm": {
+      "target": "侵犯",
+      "source": "https://hvdic.thivien.net/hv/x%C3%A2m%20ph%E1%BA%A1m",
+      "sense": "infringe"
+    },
+    "kì lân": {
+      "target": "麒麟",
+      "source": "https://hvdic.thivien.net/whv/%E9%BA%92%E9%BA%9F",
+      "sense": "mythical creature; alternate Quốc Ngữ spelling"
+    },
+    "kỳ lân": {
+      "target": "麒麟",
+      "source": "https://hvdic.thivien.net/whv/%E9%BA%92%E9%BA%9F",
+      "sense": "mythical creature; confirmed existing rule"
+    },
+    "bảo tồn": {
+      "target": "保存",
+      "source": "https://hvdic.thivien.net/hv/b%E1%BA%A3o%20t%E1%BB%93n",
+      "sense": "preserve; confirmed existing rule"
+    },
+    "thiên nhiên": {
+      "target": "天然",
+      "source": "https://hvdic.thivien.net/hv/thi%C3%AAn%20nhi%C3%AAn",
+      "sense": "nature; confirmed existing rule"
+    },
+    "nhân viên": {
+      "target": "人員",
+      "source": "https://hvdic.thivien.net/hv/nh%C3%A2n%20vi%C3%AAn",
+      "sense": "personnel; confirmed existing rule"
+    },
+    "động vật": {
+      "target": "動物",
+      "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BB%99ng%20v%E1%BA%ADt",
+      "sense": "animal; confirmed existing rule"
+    },
+    "phát hiện": {
+      "target": "發現",
+      "source": "https://hvdic.thivien.net/hv/ph%C3%A1t%20hi%E1%BB%87n",
+      "sense": "discover; confirmed existing rule"
+    },
+    "cảnh sát": {
+      "target": "警察",
+      "source": "https://hvdic.thivien.net/hv/c%E1%BA%A3nh%20s%C3%A1t",
+      "sense": "police; confirmed existing rule"
+    }
+  },
+  "composed_compounds": {
+    "dường như": {
+      "target": "羕如",
+      "sources": [
+        "https://hvdic.thivien.net/nom/d%C6%B0%E1%BB%9Dng",
+        "https://hvdic.thivien.net/nom/nh%C6%B0"
+      ],
+      "sense": "seemingly; entry for 羕 explicitly includes dường như"
+    },
+    "hoa súng": {
+      "target": "花茺",
+      "sources": [
+        "https://hvdic.thivien.net/nom/s%C3%BAng",
+        "https://hvdic.thivien.net/hv/hoa"
+      ],
+      "sense": "water lily; protect flower sense against firearm default"
+    },
+    "súng ngắn": {
+      "target": "銃短",
+      "sources": [
+        "https://hvdic.thivien.net/nom/s%C3%BAng",
+        "https://hvdic.thivien.net/nom/ng%E1%BA%AFn"
+      ],
+      "sense": "handgun; modern composition of documented readings"
+    },
+    "bắn súng": {
+      "target": "𡭉銃",
+      "sources": [
+        "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+        "https://hvdic.thivien.net/nom/s%C3%BAng"
+      ],
+      "sense": "shoot; composed from historically supported characters"
+    },
+    "gầm gừ": {
+      "target": "㖗㖵",
+      "sources": [
+        "https://hvdic.thivien.net/nom/g%E1%BA%A7m",
+        "https://hvdic.thivien.net/nom/g%E1%BB%AB"
+      ],
+      "sense": "growl; dictionary example for gừ"
+    },
+    "viên đạn": {
+      "target": "員彈",
+      "sources": [
+        "https://hvdic.thivien.net/hv/vi%C3%AAn",
+        "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n"
+      ],
+      "sense": "bullet; modern composition"
+    },
+    "cái sừng": {
+      "target": "丐𧤁",
+      "sources": [
+        "https://hvdic.thivien.net/nom/s%E1%BB%ABng",
+        "https://hvdic.thivien.net/nom/c%C3%A1i"
+      ],
+      "sense": "horn; dictionary example for sừng"
+    }
+  },
+  "context_examples": {
+    "động vật tấn công": "動物進攻",
+    "con vật tấn công": "𡥵物進攻",
+    "nhân viên kiểm lâm": "人員檢林",
+    "giải quyết nhiệm vụ": "解決任務",
+    "một con kỳ lân": "𠬠𡥵麒麟",
+    "vừa nhìn vừa chạy": "𣃣𥈱𣃣𧼌",
+    "đứng lặng": "𥪸朗",
+    "công cộng": "公共",
+    "tấn táng": "殯葬",
+    "hoa súng": "花茺",
+    "súng ngắn": "銃短"
   }
 }

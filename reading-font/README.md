@@ -1,10 +1,10 @@
-# Chu Nom Reading (Alpha 6)
+# Chu Nom Reading (Alpha 7)
 
 Standalone font for Smart Book's **book text only**. Select the generated TTF in the reader font setting; do not install it as a system font. The existing Magisk fallback module is independent and unchanged. Keep your regular fonts for translations and the interface.
 
 The default OpenType `liga` feature renders matched Quốc Ngữ syllables as Nôm Na Tống ideographs. Text remains Quốc Ngữ for copying, selection, dictionary, translation and export. Unmatched text remains Latin. Spaces and punctuation remain in this version. Rules use full syllable boundaries, support lowercase, title case and uppercase; the CI test checks NFC and NFD shaping.
 
-`rules.json` contains 25 initial attested mappings (not a complete dictionary or semantic converter). See https://chunom.org/pages/ for reference. Contextual homonyms and compound rules will be added after Smart Book rendering is verified. The prototype replaces upstream GSUB in the derivative only; upstream glyphs, cmap and GPOS remain. Native Hán-Nôm fallback retains the original upstream fonts.
+`rules.json` contains curated mappings and compound overrides, distinct from automatically imported phonetic candidates (not a complete dictionary or semantic converter). See https://chunom.org/pages/ for reference. Contextual homonyms and compound rules will be added after Smart Book rendering is verified. The prototype replaces upstream GSUB in the derivative only; upstream glyphs, cmap and GPOS remain. Native Hán-Nôm fallback retains the original upstream fonts.
 
 ## Build
 Use the separate Reading font workflow artifact. It includes the TTF, generated feature source, original license, rules, and checksum. Automated HarfBuzz shaping tests do not establish device/app compatibility.
@@ -19,3 +19,9 @@ Alpha 4 device screenshot showed eight visibly unconverted syllables: chào, m�
 ## Alpha 6 — chapter 2 coverage and spacing
 
 The next page exposed more unconverted Vietnamese syllables. Add 35 provisional defaults and 15 compound entries from observed vocabulary, with dictionary references; regression coverage now includes a separate chapter 2 vocabulary fixture. This is not a full-page transcription or a semantic accuracy certification. The faint U+002D hyphen now has exactly the same horizontal advance as U+0020, retaining its tiny nonempty outline and 3% alpha. HarfBuzz tests check standalone and compound advances. Smart Book and the fallback fonts are unchanged.
+
+## Alpha 7 — contextual vocabulary and compound evidence
+
+The Alpha 6 artifact rendered `tấn công` as 殯公 because the independent phonetic defaults did not distinguish the word's sense. Override with 進攻 (the dictionary entry for tiến công explicitly gives tấn công as an alternate reading); preserve unrelated senses in tấn táng and công cộng. Add dictionary-backed compounds such as 十年, 解決, 接續, 檢林, 任務, 希望, and the historical Nôm sequence 𥪸朗 for đứng lặng. A separate set of modern composed phrases is identified as provisional. Expand coverage by 33 sense-checked defaults from the chapter 2/3 screenshots; unresolved native senses remain Latin or provisional rather than claiming that a rendered glyph proves accuracy.
+
+The artifact includes `linguistic-evidence.json` with source URLs and senses for the new vocabulary, the verified compounds (including rechecked existing entries), and the explicitly composed compounds. Constructed context regression windows test competing senses and ordinary running text with spaces and the faint hyphen, title/uppercase, NFC/NFD, and punctuation. These checks verify glyph selection, not the linguistic accuracy of the entire book. The standalone font retains the Alpha 6 space-width hyphen; Smart Book and the fallback module are unchanged.

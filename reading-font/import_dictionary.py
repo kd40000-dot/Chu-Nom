@@ -108,10 +108,26 @@ def main():
     for word,chars in manual.items():
         assert len(word.split())==len(chars) and all(ord(c) in cmap for c in chars), (word,chars)
         compounds[word]=chars
+    # Curated meanings have explicit provenance. Keep attested compounds
+    # distinct from compositions assembled from attested syllable readings.
+    verified=curated_doc.get("verified_compounds",{})
+    composed=curated_doc.get("composed_compounds",{})
+    assert not (verified.keys() & composed.keys())
+    for word,evidence in verified.items():
+        assert manual.get(word)==evidence["target"] and evidence["source"] and evidence["sense"], (word,evidence)
+    for word,evidence in composed.items():
+        assert manual.get(word)==evidence["target"] and evidence["sources"] and evidence["sense"], (word,evidence)
+    vocab_evidence=curated_doc.get("vocabulary_evidence",{})
+    for word,evidence in vocab_evidence.items():
+        assert rules.get(word)==evidence["target"] and evidence["source"] and evidence["sense"], (word,evidence)
+    context_examples=curated_doc.get("context_examples",{})
+    for phrase,target in context_examples.items():
+        assert len(phrase.split())==len(target) and all(ord(c) in cmap for c in target), (phrase,target)
     out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
+    (out/"linguistic-evidence.json").write_text(json.dumps({"vocabulary":vocab_evidence,"verified_compounds":verified,"composed_compounds":composed,"context_examples":context_examples},ensure_ascii=False,indent=2)+"\n")
     (out/"compound-candidates.json").write_text(json.dumps({"selected":compounds,"candidates":compound_options,"manual":manual},ensure_ascii=False,indent=2)+"\n")
 
-    (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules,"compounds":compounds},ensure_ascii=False,indent=2)+"\n")
+    (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules,"compounds":compounds,"context_examples":context_examples},ensure_ascii=False,indent=2)+"\n")
     (out/"candidates.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n")
     counts=collections.Counter(x["reason"] for x in audit.values())
     sample="Tôi không bị điên đâu. Tôi đã tìm thấy một con kỳ lân. Để tôi kể từ đầu. Lúc đó đã rất khuya tôi chuẩn bị hết ca trực thì đồn cảnh sát nhận được một cuộc gọi. Người ta phát hiện một phụ nữ bị đâm trong khu rừng gần đường cao tốc địa phương. Họ nói sẽ điều tra nhưng cuối cùng chẳng làm gì cả."
@@ -127,7 +143,7 @@ def main():
     chapter2_missing=sorted(set(chapter2_tokens)-rules.keys())
     assert not chapter2_missing, ("Chapter 2 screenshot vocabulary regression",chapter2_missing)
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
-    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"rime_commit":a.revision}
+    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"chapter3_vocabulary_checked":len(vocab_evidence),"verified_compounds":len(verified),"composed_compounds":len(composed),"context_examples":len(context_examples),"rime_commit":a.revision}
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"
