@@ -165,7 +165,7 @@ def build(source, rules_path, output):
     for rec in list(name.names):
         if rec.nameID in (1, 2, 3, 4, 6, 16, 17, 21, 22):
             name.removeNames(rec.nameID, rec.platformID, rec.platEncID, rec.langID)
-    for nid, value in [(1,"Chu Nom Reading"),(2,"Regular"),(3,"ChuNomReading-0.9.0"),(4,"Chu Nom Reading Regular"),(6,"ChuNomReading-Regular"),(16,"Chu Nom Reading"),(17,"Regular")]:
+    for nid, value in [(1,"Chu Nom Reading"),(2,"Regular"),(3,"ChuNomReading-0.10.0"),(4,"Chu Nom Reading Regular"),(6,"ChuNomReading-Regular"),(16,"Chu Nom Reading"),(17,"Regular")]:
         for platform, encoding, lang in [(3,1,0x409),(0,3,0)]:
             name.setName(value,nid,platform,encoding,lang)
     output = Path(output)

@@ -19,7 +19,7 @@
     "được": "特",
     "nói": "呐",
     "rất": "慄",
-    "biết": "别",
+    "biết": "別",
     "còn": "群",
     "như": "如",
     "thấy": "𧡊",
@@ -103,7 +103,7 @@
     "chức": "織",
     "vực": "域",
     "từng": "層",
-    "này": "呢",
+    "này": "尼",
     "cần": "勤",
     "chóng": "𢶢",
     "nhìn": "𥈱",
@@ -238,7 +238,16 @@
     "khoảng": "曠",
     "kiểm": "檢",
     "giới": "界",
-    "đấu": "鬥"
+    "đấu": "鬥",
+    "từ": "自",
+    "xa": "賒",
+    "quốc": "國",
+    "trưởng": "長",
+    "giấy": "紙",
+    "đạo": "道",
+    "hiểu": "曉",
+    "sách": "冊",
+    "thắng": "勝"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -336,7 +345,7 @@
     "suýt chết": "𠲣𣩂",
     "đâm hụt": "𠜭紇",
     "bắn hụt": "𡭉紇",
-    "tránh xa": "另車",
+    "tránh xa": "另賒",
     "sai sót": "差率",
     "bài viết": "排曰",
     "gia đình": "家庭",
@@ -380,7 +389,14 @@
     "đào tạo": "陶造",
     "việt nam": "越南",
     "hoa đào": "花桃",
-    "bán hàng": "𧸝行"
+    "bán hàng": "𧸝行",
+    "làm sao": "𫜵牢",
+    "sao không": "牢空",
+    "từ thiện": "慈善",
+    "từ chức": "辭職",
+    "từ điển": "辭典",
+    "từ bi": "慈悲",
+    "từ ngữ": "詞語"
   },
   "references": [
     "https://chunom.org/chunom/shelf/5/",
@@ -526,9 +542,9 @@
   },
   "vocabulary_evidence": {
     "này": {
-      "target": "呢",
-      "source": "https://hvdic.thivien.net/nom/n%C3%A0y",
-      "sense": "demonstrative, this"
+      "target": "尼",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=vn",
+      "sense": "demonstrative, this; graphic alternate 呢 retained in policy"
     },
     "cần": {
       "target": "勤",
@@ -1111,6 +1127,41 @@
       "target": "越南",
       "source": "https://hvdic.thivien.net/hv/vi%E1%BB%87t%20nam",
       "sense": "Vietnam"
+    },
+    "làm sao": {
+      "target": "𫜵牢",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+      "sense": "how; interrogative"
+    },
+    "sao không": {
+      "target": "牢空",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn",
+      "sense": "why not; interrogative"
+    },
+    "từ thiện": {
+      "target": "慈善",
+      "source": "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84",
+      "sense": "charity, benevolence"
+    },
+    "từ chức": {
+      "target": "辭職",
+      "source": "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7",
+      "sense": "resign from office"
+    },
+    "từ điển": {
+      "target": "辭典",
+      "source": "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n",
+      "sense": "dictionary"
+    },
+    "từ bi": {
+      "target": "慈悲",
+      "source": "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2",
+      "sense": "compassion"
+    },
+    "từ ngữ": {
+      "target": "詞語",
+      "source": "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E",
+      "sense": "words and expressions"
     }
   },
   "composed_compounds": {
@@ -1187,12 +1238,12 @@
       "sense": "miss a shot; assembled from attested component readings"
     },
     "tránh xa": {
-      "target": "另車",
+      "target": "另賒",
       "sources": [
         "https://nomnaviet.com/word/tr%C3%A1nh",
-        "https://hvdic.thivien.net/nom/xa"
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
       ],
-      "sense": "stay away; 車 is attested for xa meaning far, not just vehicle"
+      "sense": "stay away (modern composition; distance sense)"
     },
     "sai sót": {
       "target": "差率",
@@ -1240,11 +1291,11 @@
     "hoa súng": "花茺",
     "súng ngắn": "銃短",
     "thủ phạm là": "首犯𱺵",
-    "tránh xa khu vực": "另車區域",
+    "tránh xa khu vực": "另賒區域",
     "suýt chết": "𠲣𣩂",
     "đâm hụt": "𠜭紇",
     "sai sót nhé": "差率唲",
-    "bài viết này": "排曰呢",
+    "bài viết này": "排曰尼",
     "đại học": "大學",
     "cổ đại": "古代",
     "làm đại": "𫜵大",
@@ -1302,7 +1353,15 @@
     "tiền đề kinh tế": "前提經濟",
     "bán hàng bình thường": "𧸝行平常",
     "một bán đảo": "𠬠半島",
-    "tài chính gia đình": "財政家庭"
+    "tài chính gia đình": "財政家庭",
+    "làm sao": "𫜵牢",
+    "sao không": "牢空",
+    "từ thiện": "慈善",
+    "từ chức": "辭職",
+    "từ điển": "辭典",
+    "từ bi": "慈悲",
+    "từ ngữ": "詞語",
+    "biết điều": "別調"
   },
   "corpus_priority_vocabulary": {
     "nàng": {
@@ -1961,6 +2020,85 @@
       "source": "https://hvdic.thivien.net/whv/%E9%AC%A5",
       "sense": "fight; measure uses 斗",
       "reference_occurrences": 0
+    }
+  },
+  "alpha10_default_evidence": {
+    "biết": {
+      "target": "別",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+      "sense": "know, recognize, understand",
+      "previous": "别",
+      "notes": "Traditional preferred form; 别 remains valid."
+    },
+    "này": {
+      "target": "尼",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=vn",
+      "sense": "proximal demonstrative",
+      "previous": "呢",
+      "notes": "Primary dictionary preference; 呢 remains valid."
+    },
+    "từ": {
+      "target": "自",
+      "source": "https://hvdic.thivien.net/whv/%E8%87%AA",
+      "sense": "preposition, from or since",
+      "previous": "慈",
+      "notes": "慈 is not this sense. Protect distinct lexical compounds."
+    },
+    "xa": {
+      "target": "賒",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn",
+      "sense": "far, distant",
+      "previous": "車",
+      "notes": "車 is a documented older borrowing; prefer 賒 for distinct distance sense. See Institute Hán-Nôm article in variant registry."
+    },
+    "quốc": {
+      "target": "國",
+      "source": "https://hvdic.thivien.net/whv/%E5%9C%8B",
+      "sense": "country, nation",
+      "previous": null,
+      "notes": ""
+    },
+    "trưởng": {
+      "target": "長",
+      "source": "https://hvdic.thivien.net/whv/%E9%95%B7",
+      "sense": "elder, leader, grow",
+      "previous": null,
+      "notes": ""
+    },
+    "giấy": {
+      "target": "紙",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%B4%99&radicalNum=120&strokeCt=4&uiLang=vn",
+      "sense": "paper",
+      "previous": null,
+      "notes": ""
+    },
+    "đạo": {
+      "target": "道",
+      "source": "https://hvdic.thivien.net/whv/%E9%81%93",
+      "sense": "way, teaching, religion",
+      "previous": null,
+      "notes": ""
+    },
+    "hiểu": {
+      "target": "曉",
+      "source": "https://hvdic.thivien.net/whv/%E6%9B%89",
+      "sense": "understand, know clearly",
+      "previous": null,
+      "notes": ""
+    },
+    "sách": {
+      "target": "冊",
+      "source": "https://hvdic.thivien.net/whv/%E5%86%8A",
+      "sense": "book, volume",
+      "previous": null,
+      "notes": ""
+    },
+    "thắng": {
+      "target": "勝",
+      "source": "https://hvdic.thivien.net/whv/%E5%8B%9D",
+      "sense": "win, victory",
+      "previous": null,
+      "notes": ""
     }
   }
 }

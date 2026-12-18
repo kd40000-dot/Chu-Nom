@@ -157,6 +157,10 @@ def inventory(curated, policy):
                         entry.update(status="prior_historical_attestation" if recorded.get("reference_occurrences") else "prior_dictionary_or_source_recorded",
                                      original_evidence=recorded)
                         break
+                reviewed = curated.get("alpha10_default_evidence",{}).get(w)
+                if reviewed:
+                    require(reviewed["target"] == ch and reviewed["source"].startswith("https://"), f"Stale Alpha 10 evidence: {w}")
+                    entry.update(status="alpha10_reviewed_source_recorded",reviewed_evidence=reviewed)
                 if w in curated.get("notes",{}):
                     entry["original_note"] = curated["notes"][w]
                 if w in policy.groups:

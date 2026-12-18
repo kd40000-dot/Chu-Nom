@@ -1,6 +1,6 @@
 {
-  "policy_version": "1.0",
-  "policy_sha256": "ffd7f10bcfb3940b11c11707ffceed698573650019bc7549fbe168e727b4b21b",
+  "policy_version": "1.1",
+  "policy_sha256": "034737664358896f745aad652a98ebaa2378fa21cda677017eb25cf0f385123e",
   "description": "Existing curated map provenance, not a fresh primary-dictionary verification.",
   "defaults": {
     "bang": {
@@ -8,15 +8,22 @@
       "status": "legacy_needs_individual_review"
     },
     "biết": {
-      "target": "别",
-      "status": "legacy_needs_individual_review",
+      "target": "別",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "別",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+        "sense": "know, recognize, understand",
+        "previous": "别",
+        "notes": "Traditional preferred form; 别 remains valid."
+      },
       "policy_decisions": [
         {
           "id": "biet-know",
           "sense": "know, recognize, understand",
           "preferred": "別",
           "current_accepted": true,
-          "current_preferred": false
+          "current_preferred": true
         }
       ]
     },
@@ -463,6 +470,17 @@
         "example_quoc_ngu": "Thì treo giải nhất chi nhường cho ai\"."
       }
     },
+    "giấy": {
+      "target": "紙",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "紙",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%B4%99&radicalNum=120&strokeCt=4&uiLang=vn",
+        "sense": "paper",
+        "previous": null,
+        "notes": ""
+      }
+    },
     "giết": {
       "target": "折",
       "status": "legacy_needs_individual_review"
@@ -518,6 +536,17 @@
     "hay": {
       "target": "咍",
       "status": "legacy_needs_individual_review"
+    },
+    "hiểu": {
+      "target": "曉",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "曉",
+        "source": "https://hvdic.thivien.net/whv/%E6%9B%89",
+        "sense": "understand, know clearly",
+        "previous": null,
+        "notes": ""
+      }
     },
     "hoàn": {
       "target": "完",
@@ -852,7 +881,16 @@
     },
     "mình": {
       "target": "命",
-      "status": "legacy_needs_individual_review"
+      "status": "legacy_needs_individual_review",
+      "policy_decisions": [
+        {
+          "id": "minh-self",
+          "sense": "self, body, personal pronoun",
+          "preferred": "命",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
     },
     "mười": {
       "target": "𨑮",
@@ -927,11 +965,29 @@
         "target": "𣈜",
         "source": "https://hvdic.thivien.net/nom/ng%C3%A0y",
         "sense": "day; historical attestation"
-      }
+      },
+      "policy_decisions": [
+        {
+          "id": "ngay-day",
+          "sense": "day",
+          "preferred": "𣈜",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
     },
     "người": {
       "target": "𠊛",
-      "status": "legacy_needs_individual_review"
+      "status": "legacy_needs_individual_review",
+      "policy_decisions": [
+        {
+          "id": "nguoi-person",
+          "sense": "person, human",
+          "preferred": "𠊛",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
     },
     "ngắn": {
       "target": "短",
@@ -1035,12 +1091,19 @@
       }
     },
     "này": {
-      "target": "呢",
-      "status": "prior_dictionary_or_source_recorded",
+      "target": "尼",
+      "status": "alpha10_reviewed_source_recorded",
       "original_evidence": {
-        "target": "呢",
-        "source": "https://hvdic.thivien.net/nom/n%C3%A0y",
-        "sense": "demonstrative, this"
+        "target": "尼",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=vn",
+        "sense": "demonstrative, this; graphic alternate 呢 retained in policy"
+      },
+      "reviewed_evidence": {
+        "target": "尼",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=vn",
+        "sense": "proximal demonstrative",
+        "previous": "呢",
+        "notes": "Primary dictionary preference; 呢 remains valid."
       },
       "policy_decisions": [
         {
@@ -1048,7 +1111,7 @@
           "sense": "proximal demonstrative",
           "preferred": "尼",
           "current_accepted": true,
-          "current_preferred": false
+          "current_preferred": true
         }
       ]
     },
@@ -1150,6 +1213,17 @@
         "example_quoc_ngu": "Nhẫn từ quán khách lân la"
       }
     },
+    "quốc": {
+      "target": "國",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "國",
+        "source": "https://hvdic.thivien.net/whv/%E5%9C%8B",
+        "sense": "country, nation",
+        "previous": null,
+        "notes": ""
+      }
+    },
     "rút": {
       "target": "𢯰",
       "status": "prior_dictionary_or_source_recorded",
@@ -1182,6 +1256,17 @@
         "target": "𠲣",
         "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
         "sense": "nearly, on the point of an unwanted event; Nguyễn Quang Hồng"
+      }
+    },
+    "sách": {
+      "target": "冊",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "冊",
+        "source": "https://hvdic.thivien.net/whv/%E5%86%8A",
+        "sense": "book, volume",
+        "previous": null,
+        "notes": ""
       }
     },
     "sáng": {
@@ -1309,6 +1394,17 @@
       "status": "legacy_needs_individual_review",
       "original_note": "實: real/true, traditional form."
     },
+    "thắng": {
+      "target": "勝",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "勝",
+        "source": "https://hvdic.thivien.net/whv/%E5%8B%9D",
+        "sense": "win, victory",
+        "previous": null,
+        "notes": ""
+      }
+    },
     "thực": {
       "target": "實",
       "status": "prior_historical_attestation",
@@ -1355,7 +1451,16 @@
     },
     "trong": {
       "target": "𥪝",
-      "status": "legacy_needs_individual_review"
+      "status": "legacy_needs_individual_review",
+      "policy_decisions": [
+        {
+          "id": "trong-inside",
+          "sense": "inside, within",
+          "preferred": "𥪝",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
     },
     "truyện": {
       "target": "傳",
@@ -1392,6 +1497,17 @@
     "trường": {
       "target": "場",
       "status": "legacy_needs_individual_review"
+    },
+    "trưởng": {
+      "target": "長",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "長",
+        "source": "https://hvdic.thivien.net/whv/%E9%95%B7",
+        "sense": "elder, leader, grow",
+        "previous": null,
+        "notes": ""
+      }
     },
     "trần": {
       "target": "塵",
@@ -1521,6 +1637,17 @@
       "target": "𣋁",
       "status": "legacy_needs_individual_review"
     },
+    "từ": {
+      "target": "自",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "自",
+        "source": "https://hvdic.thivien.net/whv/%E8%87%AA",
+        "sense": "preposition, from or since",
+        "previous": "慈",
+        "notes": "慈 is not this sense. Protect distinct lexical compounds."
+      }
+    },
     "từng": {
       "target": "層",
       "status": "legacy_needs_individual_review"
@@ -1602,6 +1729,26 @@
     "vực": {
       "target": "域",
       "status": "legacy_needs_individual_review"
+    },
+    "xa": {
+      "target": "賒",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "賒",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn",
+        "sense": "far, distant",
+        "previous": "車",
+        "notes": "車 is a documented older borrowing; prefer 賒 for distinct distance sense. See Institute Hán-Nôm article in variant registry."
+      },
+      "policy_decisions": [
+        {
+          "id": "xa-distance",
+          "sense": "far, distant",
+          "preferred": "賒",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
     },
     "xuân": {
       "target": "春",
@@ -1777,6 +1924,17 @@
         "target": "彈",
         "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n",
         "sense": "projectile"
+      }
+    },
+    "đạo": {
+      "target": "道",
+      "status": "alpha10_reviewed_source_recorded",
+      "reviewed_evidence": {
+        "target": "道",
+        "source": "https://hvdic.thivien.net/whv/%E9%81%93",
+        "sense": "way, teaching, religion",
+        "previous": null,
+        "notes": ""
       }
     },
     "đạp": {
@@ -2365,6 +2523,15 @@
       "target": "聯絡",
       "status": "legacy_needs_individual_review"
     },
+    "làm sao": {
+      "target": "𫜵牢",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "𫜵牢",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+        "sense": "how; interrogative"
+      }
+    },
     "làm đại": {
       "target": "𫜵大",
       "status": "prior_whole_phrase_evidence_recorded",
@@ -2486,6 +2653,15 @@
           "https://hvdic.thivien.net/nom/s%C3%B3t"
         ],
         "sense": "error or omission, component-based modern composition"
+      }
+    },
+    "sao không": {
+      "target": "牢空",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "牢空",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn",
+        "sense": "why not; interrogative"
       }
     },
     "suýt chết": {
@@ -2653,15 +2829,15 @@
       "status": "legacy_needs_individual_review"
     },
     "tránh xa": {
-      "target": "另車",
+      "target": "另賒",
       "status": "provisional_composition",
       "original_evidence": {
-        "target": "另車",
+        "target": "另賒",
         "sources": [
           "https://nomnaviet.com/word/tr%C3%A1nh",
-          "https://hvdic.thivien.net/nom/xa"
+          "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
         ],
-        "sense": "stay away; 車 is attested for xa meaning far, not just vehicle"
+        "sense": "stay away (modern composition; distance sense)"
       }
     },
     "trình độ": {
@@ -2759,6 +2935,51 @@
         "target": "罪犯",
         "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
         "sense": "offender/crime"
+      }
+    },
+    "từ bi": {
+      "target": "慈悲",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "慈悲",
+        "source": "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2",
+        "sense": "compassion"
+      }
+    },
+    "từ chức": {
+      "target": "辭職",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "辭職",
+        "source": "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7",
+        "sense": "resign from office"
+      }
+    },
+    "từ ngữ": {
+      "target": "詞語",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "詞語",
+        "source": "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E",
+        "sense": "words and expressions"
+      }
+    },
+    "từ thiện": {
+      "target": "慈善",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "慈善",
+        "source": "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84",
+        "sense": "charity, benevolence"
+      }
+    },
+    "từ điển": {
+      "target": "辭典",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "辭典",
+        "source": "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n",
+        "sense": "dictionary"
       }
     },
     "vi phạm": {
@@ -2932,13 +3153,14 @@
   },
   "summary": {
     "defaults": {
-      "legacy_needs_individual_review": 101,
-      "prior_dictionary_or_source_recorded": 49,
+      "alpha10_reviewed_source_recorded": 11,
+      "legacy_needs_individual_review": 100,
+      "prior_dictionary_or_source_recorded": 48,
       "prior_historical_attestation": 87
     },
     "compounds": {
       "legacy_needs_individual_review": 50,
-      "prior_whole_phrase_evidence_recorded": 76,
+      "prior_whole_phrase_evidence_recorded": 83,
       "provisional_composition": 14
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy_version": "1.0",
+  "policy_version": "1.1",
   "primary_reference": "Nguyễn Quang Hồng, Tự điển Chữ Nôm dẫn giải (2014)",
   "primary_reference_url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?uiLang=vn",
   "groups": [
@@ -54,7 +54,7 @@
         "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
         "https://chunom.org/pages/522B/"
       ],
-      "rationale": "Primary entry attests 別 for knowing; supporting sources identify 别 as a graphic alternate. Prefer the primary traditional form; Alpha 9 renders 别.",
+      "rationale": "Primary entry attests 別 for knowing; supporting sources identify 别 as a graphic alternate. Alpha 10 prefers the primary traditional form; Alpha 9 rendered 别.",
       "excluded_contexts": []
     },
     {
@@ -250,6 +250,271 @@
         }
       ],
       "preference_context": "interrogative/exclamatory; stellar preference is 𣋀 (see reviewed context cases)"
+    },
+    {
+      "id": "nguoi-person",
+      "reading": "người",
+      "sense": "person, human",
+      "preferred": "𠊛",
+      "forms": [
+        "𠊛",
+        "㝵"
+      ],
+      "pairs": [
+        [
+          "𠊛",
+          "㝵"
+        ],
+        [
+          "㝵",
+          "𠊛"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%8A%9B&radicalNum=9&strokeCt=8&uiLang=vn",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E3%9D%B5&radicalNum=41&strokeCt=5&uiLang=vn"
+      ],
+      "rationale": "Primary dictionary cross-references both forms in this sense.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "lam-do",
+      "reading": "làm",
+      "sense": "do, make",
+      "preferred": "𫜵",
+      "forms": [
+        "𫜵",
+        "爫"
+      ],
+      "pairs": [
+        [
+          "𫜵",
+          "爫"
+        ],
+        [
+          "爫",
+          "𫜵"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%AB%9C%B5&radicalNum=4&strokeCt=3&uiLang=vn",
+        "https://unicode.org/irg/docs/n2434-Disunify722B.pdf#page=2"
+      ],
+      "rationale": "Separate Nôm encoding preferred; historical legacy encoding is documented.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "ra-out",
+      "reading": "ra",
+      "sense": "go out, emerge",
+      "preferred": "𦋦",
+      "forms": [
+        "𦋦",
+        "𫥨"
+      ],
+      "pairs": [
+        [
+          "𦋦",
+          "𫥨"
+        ],
+        [
+          "𫥨",
+          "𦋦"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%8B%A6&radicalNum=17&strokeCt=9&uiLang=vn",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%AB%A5%A8&radicalNum=17&strokeCt=11&uiLang=vn"
+      ],
+      "rationale": "Both primary entries attest outward motion.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "thoi-stop",
+      "reading": "thôi",
+      "sense": "stop, cease or limiting particle",
+      "preferred": "崔",
+      "forms": [
+        "崔",
+        "催"
+      ],
+      "pairs": [
+        [
+          "崔",
+          "催"
+        ],
+        [
+          "催",
+          "崔"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B4%94&radicalNum=46&strokeCt=8&uiLang=vn",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%82%AC&radicalNum=9&strokeCt=11&uiLang=vn"
+      ],
+      "rationale": "Primary dictionary cross-references these spellings.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "minh-self",
+      "reading": "mình",
+      "sense": "self, body, personal pronoun",
+      "preferred": "命",
+      "forms": [
+        "命",
+        "𠇮"
+      ],
+      "pairs": [
+        [
+          "命",
+          "𠇮"
+        ],
+        [
+          "𠇮",
+          "命"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%91%BD&radicalNum=30&strokeCt=5&uiLang=vn",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%87%AE&radicalNum=9&strokeCt=5&uiLang=vn"
+      ],
+      "rationale": "Primary dictionary cross-references these spellings.",
+      "excluded_contexts": [
+        {
+          "phrase": "quang mình",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "id": "ngay-day",
+      "reading": "ngày",
+      "sense": "day",
+      "preferred": "𣈜",
+      "forms": [
+        "𣈜",
+        "𣈗"
+      ],
+      "pairs": [
+        [
+          "𣈜",
+          "𣈗"
+        ],
+        [
+          "𣈗",
+          "𣈜"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%88%9C&radicalNum=72&strokeCt=8&uiLang=vn",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%88%97&radicalNum=72&strokeCt=8&uiLang=vn"
+      ],
+      "rationale": "Both documented as orthographic forms for day.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "ve-return",
+      "reading": "về",
+      "sense": "return, go back",
+      "preferred": "𡗅",
+      "forms": [
+        "𡗅",
+        "𧗱"
+      ],
+      "pairs": [
+        [
+          "𡗅",
+          "𧗱"
+        ],
+        [
+          "𧗱",
+          "𡗅"
+        ]
+      ],
+      "sources": [
+        "https://chunom.org/pages/275F1/",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+      ],
+      "rationale": "Supporting dictionary cross-reference and primary dictionary examples support the return sense.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "trong-inside",
+      "reading": "trong",
+      "sense": "inside, within",
+      "preferred": "𥪝",
+      "forms": [
+        "𥪝",
+        "𥪞"
+      ],
+      "pairs": [
+        [
+          "𥪝",
+          "𥪞"
+        ],
+        [
+          "𥪞",
+          "𥪝"
+        ]
+      ],
+      "sources": [
+        "https://chunom.org/pages/25A9D/",
+        "https://chunom.org/pages/shelf/21/"
+      ],
+      "rationale": "Supporting dictionary documents graphic alternation for the locative sense; clarity and purity are distinct.",
+      "excluded_contexts": [
+        {
+          "phrase": "nước trong",
+          "index": 1
+        },
+        {
+          "phrase": "sáng trong",
+          "index": 1
+        },
+        {
+          "phrase": "trong suốt",
+          "index": 0
+        },
+        {
+          "phrase": "trong sạch",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "id": "xa-distance",
+      "reading": "xa",
+      "sense": "far, distant",
+      "preferred": "賒",
+      "forms": [
+        "賒",
+        "車"
+      ],
+      "pairs": [
+        [
+          "賒",
+          "車"
+        ],
+        [
+          "車",
+          "賒"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn",
+        "https://hannom.vass.gov.vn/tong-muc-luc/13-tu-nguyen-cua-chu-xe-va-cac-diep-thuc-cua-no-tbhnh-2011-506876"
+      ],
+      "rationale": "Primary form for distance preferred; Institute article documents borrowing 車, not universal equivalence.",
+      "excluded_contexts": [
+        {
+          "phrase": "xa hoa",
+          "index": 0
+        },
+        {
+          "phrase": "xa xỉ",
+          "index": 0
+        }
+      ]
     }
   ],
   "context_cases": [
@@ -490,6 +755,130 @@
       "sources": [
         "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
         "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+      ]
+    },
+    {
+      "id": "from-today",
+      "text": "từ nay",
+      "index": 0,
+      "preferred": "自",
+      "valid_variants": [],
+      "wrong_sense": [
+        "慈"
+      ],
+      "incorrect": [],
+      "sense": "from now on",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E8%87%AA",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+      ]
+    },
+    {
+      "id": "charity",
+      "text": "từ thiện",
+      "index": 0,
+      "preferred": "慈",
+      "valid_variants": [],
+      "wrong_sense": [
+        "自"
+      ],
+      "incorrect": [],
+      "sense": "charity",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84"
+      ]
+    },
+    {
+      "id": "resign",
+      "text": "từ chức",
+      "index": 0,
+      "preferred": "辭",
+      "valid_variants": [],
+      "wrong_sense": [
+        "慈",
+        "自"
+      ],
+      "incorrect": [],
+      "sense": "resign",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7"
+      ]
+    },
+    {
+      "id": "dictionary",
+      "text": "từ điển",
+      "index": 0,
+      "preferred": "辭",
+      "valid_variants": [],
+      "wrong_sense": [
+        "慈",
+        "自"
+      ],
+      "incorrect": [],
+      "sense": "dictionary",
+      "sources": [
+        "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n"
+      ]
+    },
+    {
+      "id": "compassion",
+      "text": "từ bi",
+      "index": 0,
+      "preferred": "慈",
+      "valid_variants": [],
+      "wrong_sense": [
+        "自"
+      ],
+      "incorrect": [],
+      "sense": "compassion",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2"
+      ]
+    },
+    {
+      "id": "words",
+      "text": "từ ngữ",
+      "index": 0,
+      "preferred": "詞",
+      "valid_variants": [],
+      "wrong_sense": [
+        "慈",
+        "自"
+      ],
+      "incorrect": [],
+      "sense": "words, expressions",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E"
+      ]
+    },
+    {
+      "id": "distance",
+      "text": "tránh xa",
+      "index": 1,
+      "preferred": "賒",
+      "valid_variants": [
+        "車"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "distance",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
+      ]
+    },
+    {
+      "id": "why-not",
+      "text": "sao không",
+      "index": 0,
+      "preferred": "牢",
+      "valid_variants": [
+        "𣋀"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "interrogative",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn"
       ]
     }
   ],

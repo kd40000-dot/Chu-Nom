@@ -1,4 +1,4 @@
-# Chu Nom Reading (Alpha 9)
+# Chu Nom Reading (Alpha 10)
 
 Standalone font for Smart Book's **book text only**. Select the generated TTF in the reader font setting; do not install it as a system font. The existing Magisk fallback module is independent and unchanged. Keep your regular fonts for translations and the interface.
 
@@ -34,3 +34,7 @@ Add eight source-checked defaults: hụt, suýt, đại, phạm, tránh, bài, s
 ## Alpha 9 — corpus-priority vocabulary and contextual corrections
 
 Use the Alpha 8 development benchmark (modern news/treebank and three parallel classical Nôm texts) to prioritize 95 previously unresolved syllable defaults. Record reference occurrence counts and example lines for attested spellings or a dictionary source for modern readings without exact occurrences. Keep earlier curated choices intact. Add 40 independently dictionary-supported compound overrides and two provisional compositions, with 53 additional regression windows including ordinary multiword text. The defaults are meaning-limited choices: e.g. tiền 錢 (money) vs 前 in tiền đề, tài 才 (talent) vs 財 in tài chính, bán 𧸝 (sell) vs 半 in bán đảo, and bảo 𠶓 (tell) vs 保 in bảo vệ. Historical variant forms are not treated as identical to errors. The same font shaping benchmark is rerun for development comparison, not a held-out accuracy estimate. Unmapped and foreign words can still remain Latin; a font does not perform general semantic disambiguation. No changes to the Smart Book module, fallback font, or hyphen advance.
+
+## Alpha 10 — reviewed orthography and contextual readings
+
+Apply the evidence registry under orthographic policy v1.0 (registry revision 1.1). Prefer 別 for biết, 尼 for này, 賒 for xa (distance) and 自 for từ (from), and retain explicitly documented alternatives in the audit. Protect context-specific readings including từ bi, từ thiện, từ chức, từ điển, từ ngữ and interrogative làm sao, sao không. Add seven dictionary-backed vocabulary defaults. Registry entries are meaning-scoped, not transitive and not a general semantic disambiguator. The space-width hyphen, Smart Book and independent fallback remain unchanged.
