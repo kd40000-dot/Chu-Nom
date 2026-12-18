@@ -1,0 +1,2068 @@
+{
+  "corpora": {
+    "alpha9": {
+      "input_sha256": {
+        "chinh-phu-ngam.jsonl": "14b61ca91d209d705efb23bb641a6b220cb6681bd29b403930dd797f57efb9c7",
+        "kieu-1872.jsonl": "badbbee7916b64131a147044243ce1fa6d1d36a821a07a4a1ed7ede96b924974",
+        "kieu-1902.jsonl": "199a5a8c3232631fc30399d951c6b7022b69d821186193d188ffef691d16b171",
+        "tuecl-test.txt": "c8018d4cfe37bdc5d383116b0fe70f6126a61e4a2e30526169ad585949c11e76",
+        "vtb-dev.txt": "f1467153ca2adfb65a84e855a2b20ff69eec6940f3895e1d07803d29a896cee1",
+        "vtb-test.txt": "fa5542d8666ff761ad306d9e2a05b15f3a58a594267c691fc1dc54f7addacd4e",
+        "vtb-train.txt": "a60cf5ab1a1ba2f3c6c3c54ac8669c3b7d980de3a74ca9738a70a87c4c6fdbee"
+      },
+      "font": "ChuNomReading-0.9.0",
+      "font_sha256": "2fefcaa0e2a706a9d134370d4e8eadc5169fd3a90ae1a0fea08c0447efe7e1ef",
+      "harfbuzz": "10.2.0",
+      "modern": {
+        "tuecl-test": {
+          "counts": {
+            "sentences": 100,
+            "tokens": 2047,
+            "rendered": 1782,
+            "unrendered": 265,
+            "nfd_checked": 10,
+            "context_changed": 23,
+            "compound_only": 5,
+            "types": 715,
+            "types_rendered_at_least_once": 514
+          }
+        },
+        "vtb-dev": {
+          "counts": {
+            "sentences": 1123,
+            "tokens": 28045,
+            "rendered": 23441,
+            "unrendered": 4604,
+            "context_changed": 401,
+            "duplicate_sentences_across_inputs": 2,
+            "nfd_checked": 112,
+            "compound_only": 66,
+            "types": 2600,
+            "types_rendered_at_least_once": 1494
+          }
+        },
+        "vtb-test": {
+          "counts": {
+            "sentences": 800,
+            "tokens": 12035,
+            "rendered": 10525,
+            "unrendered": 1510,
+            "compound_only": 31,
+            "context_changed": 195,
+            "nfd_checked": 80,
+            "duplicate_sentences_across_inputs": 6,
+            "types": 1707,
+            "types_rendered_at_least_once": 1108
+          }
+        },
+        "vtb-train": {
+          "counts": {
+            "sentences": 1400,
+            "tokens": 21740,
+            "rendered": 18684,
+            "unrendered": 3056,
+            "compound_only": 75,
+            "nfd_checked": 140,
+            "duplicate_sentences_across_inputs": 15,
+            "context_changed": 377,
+            "types": 2222,
+            "types_rendered_at_least_once": 1366
+          }
+        }
+      },
+      "historical": {
+        "chinh-phu-ngam": {
+          "counts": {
+            "rows": 412,
+            "aligned_rows": 407,
+            "aligned_tokens": 2852,
+            "rendered": 2291,
+            "scored": 2552,
+            "converted_but_disagree": 703,
+            "exact": 1347,
+            "exact_or_other_edition": 1347,
+            "isolated_default_exact": 1336,
+            "reference_opaque_unscored": 300,
+            "unrendered": 561,
+            "unrendered_scored": 502,
+            "context_changed": 13,
+            "context_change_neither_exact": 1,
+            "context_change_improved": 11,
+            "entire_line_exact": 4,
+            "context_change_harmed": 1,
+            "policy_exact_reference": 1347,
+            "policy_documented_variant": 61,
+            "policy_other_edition_only": 0,
+            "policy_unresolved_disagreement": 642,
+            "policy_unconverted": 502,
+            "policy_exact_or_documented_variant": 1408
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 4,
+            "unequal syllable and ideograph counts": 1
+          }
+        },
+        "kieu-1872": {
+          "counts": {
+            "rows": 3258,
+            "aligned_rows": 3236,
+            "aligned_tokens": 22644,
+            "rendered": 19147,
+            "scored": 21144,
+            "exact": 11213,
+            "exact_or_other_edition": 12612,
+            "isolated_default_exact": 11181,
+            "entire_line_exact": 39,
+            "converted_but_disagree": 6706,
+            "unrendered": 3497,
+            "unrendered_scored": 3225,
+            "reference_opaque_unscored": 1500,
+            "other_edition_only": 1399,
+            "context_changed": 206,
+            "context_change_improved": 71,
+            "context_change_harmed": 52,
+            "context_change_neither_exact": 83,
+            "policy_exact_reference": 11213,
+            "policy_documented_variant": 1028,
+            "policy_other_edition_only": 1191,
+            "policy_unresolved_disagreement": 4487,
+            "policy_unconverted": 3225,
+            "policy_exact_or_documented_variant": 12241
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 2,
+            "unequal syllable and ideograph counts": 20
+          }
+        },
+        "kieu-1902": {
+          "counts": {
+            "rows": 3252,
+            "aligned_rows": 3250,
+            "aligned_tokens": 22750,
+            "rendered": 19228,
+            "scored": 21716,
+            "exact": 12547,
+            "exact_or_other_edition": 13225,
+            "isolated_default_exact": 12487,
+            "other_edition_only": 678,
+            "converted_but_disagree": 5765,
+            "unrendered": 3522,
+            "unrendered_scored": 3404,
+            "reference_opaque_unscored": 1034,
+            "entire_line_exact": 68,
+            "context_changed": 222,
+            "context_change_improved": 113,
+            "context_change_neither_exact": 44,
+            "context_change_harmed": 65,
+            "policy_exact_reference": 12547,
+            "policy_documented_variant": 1117,
+            "policy_other_edition_only": 478,
+            "policy_unresolved_disagreement": 4170,
+            "policy_unconverted": 3404,
+            "policy_exact_or_documented_variant": 13664
+          },
+          "skip_reasons": {
+            "unequal syllable and ideograph counts": 2
+          }
+        }
+      },
+      "orthography": {
+        "version": "1.1",
+        "sha256": "034737664358896f745aad652a98ebaa2378fa21cda677017eb25cf0f385123e",
+        "context_review": {
+          "counts": {
+            "preferred": 15,
+            "valid_variant": 5,
+            "wrong_sense": 3,
+            "incorrect": 0,
+            "unconverted": 0,
+            "unresolved": 0
+          },
+          "cases": [
+            {
+              "id": "compound-1",
+              "text": "tiền đề",
+              "index": 0,
+              "reading": "tiền",
+              "preferred": "前",
+              "rendered": [
+                "前"
+              ],
+              "sense": "premise",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-2",
+              "text": "tài chính",
+              "index": 0,
+              "reading": "tài",
+              "preferred": "財",
+              "rendered": [
+                "財"
+              ],
+              "sense": "finance",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-3",
+              "text": "bán đảo",
+              "index": 0,
+              "reading": "bán",
+              "preferred": "半",
+              "rendered": [
+                "半"
+              ],
+              "sense": "peninsula",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+                "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D"
+              ]
+            },
+            {
+              "id": "compound-4",
+              "text": "bảo vệ",
+              "index": 0,
+              "reading": "bảo",
+              "preferred": "保",
+              "rendered": [
+                "保"
+              ],
+              "sense": "protect",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-5",
+              "text": "đào tạo",
+              "index": 0,
+              "reading": "đào",
+              "preferred": "陶",
+              "rendered": [
+                "陶"
+              ],
+              "sense": "educate",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-6",
+              "text": "tấn công",
+              "index": 0,
+              "reading": "tấn",
+              "preferred": "進",
+              "rendered": [
+                "進"
+              ],
+              "sense": "attack",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+                "https://www.hanzi.live/hanvi/li%E1%BB%87m"
+              ]
+            },
+            {
+              "id": "ben-context",
+              "text": "bên suối",
+              "index": 0,
+              "reading": "bên",
+              "preferred": "邊",
+              "rendered": [
+                "邊"
+              ],
+              "sense": "beside a stream",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+              ]
+            },
+            {
+              "id": "biet-context",
+              "text": "biết điều",
+              "index": 0,
+              "reading": "biết",
+              "preferred": "別",
+              "rendered": [
+                "别"
+              ],
+              "sense": "know/understand",
+              "label": "valid_variant",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+                "https://chunom.org/pages/522B/"
+              ]
+            },
+            {
+              "id": "vi-context",
+              "text": "vì ai",
+              "index": 0,
+              "reading": "vì",
+              "preferred": "爲",
+              "rendered": [
+                "爲"
+              ],
+              "sense": "because of whom",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/nom/t/v%C3%AC"
+              ]
+            },
+            {
+              "id": "bay-context",
+              "text": "bấy nhiêu",
+              "index": 0,
+              "reading": "bấy",
+              "preferred": "閉",
+              "rendered": [
+                "閉"
+              ],
+              "sense": "that much",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+              ]
+            },
+            {
+              "id": "ma-context",
+              "text": "nhưng mà",
+              "index": 1,
+              "reading": "mà",
+              "preferred": "𦓡",
+              "rendered": [
+                "𦓡"
+              ],
+              "sense": "conjunction",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+              ]
+            },
+            {
+              "id": "hung-context",
+              "text": "anh hùng",
+              "index": 1,
+              "reading": "hùng",
+              "preferred": "雄",
+              "rendered": [
+                "雄"
+              ],
+              "sense": "hero",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/wnom/%E9%9B%84"
+              ]
+            },
+            {
+              "id": "nay-context",
+              "text": "thân này",
+              "index": 1,
+              "reading": "này",
+              "preferred": "尼",
+              "rendered": [
+                "呢"
+              ],
+              "sense": "this body",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+                "https://hvdic.thivien.net/nom/n%C3%A0y"
+              ]
+            },
+            {
+              "id": "sao-question",
+              "text": "làm sao",
+              "index": 1,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "how/why",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "sao-star",
+              "text": "sao giữa trời",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "𣋀",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "star",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "from-today",
+              "text": "từ nay",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "自",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "from now on",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%87%AA",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+              ]
+            },
+            {
+              "id": "charity",
+              "text": "từ thiện",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "charity",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84"
+              ]
+            },
+            {
+              "id": "resign",
+              "text": "từ chức",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "resign",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7"
+              ]
+            },
+            {
+              "id": "dictionary",
+              "text": "từ điển",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "dictionary",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n"
+              ]
+            },
+            {
+              "id": "compassion",
+              "text": "từ bi",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "compassion",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2"
+              ]
+            },
+            {
+              "id": "words",
+              "text": "từ ngữ",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "詞",
+              "rendered": [
+                "詞"
+              ],
+              "sense": "words, expressions",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E"
+              ]
+            },
+            {
+              "id": "distance",
+              "text": "tránh xa",
+              "index": 1,
+              "reading": "xa",
+              "preferred": "賒",
+              "rendered": [
+                "車"
+              ],
+              "sense": "distance",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
+              ]
+            },
+            {
+              "id": "why-not",
+              "text": "sao không",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "interrogative",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn"
+              ]
+            }
+          ]
+        }
+      },
+      "modern_total": {
+        "counts": {
+          "sentences": 3423,
+          "tokens": 63867,
+          "rendered": 54432,
+          "unrendered": 9435,
+          "nfd_checked": 342,
+          "context_changed": 996,
+          "compound_only": 177,
+          "duplicate_sentences_across_inputs": 23
+        }
+      },
+      "historical_total": {
+        "counts": {
+          "rows": 6922,
+          "aligned_rows": 6893,
+          "aligned_tokens": 48246,
+          "rendered": 40666,
+          "scored": 45412,
+          "converted_but_disagree": 13174,
+          "exact": 25107,
+          "exact_or_other_edition": 27184,
+          "isolated_default_exact": 25004,
+          "reference_opaque_unscored": 2834,
+          "unrendered": 7580,
+          "unrendered_scored": 7131,
+          "context_changed": 441,
+          "context_change_neither_exact": 128,
+          "context_change_improved": 195,
+          "entire_line_exact": 111,
+          "context_change_harmed": 118,
+          "policy_exact_reference": 25107,
+          "policy_documented_variant": 2206,
+          "policy_other_edition_only": 1669,
+          "policy_unresolved_disagreement": 9299,
+          "policy_unconverted": 7131,
+          "policy_exact_or_documented_variant": 27313,
+          "other_edition_only": 2077
+        }
+      }
+    },
+    "alpha10": {
+      "input_sha256": {
+        "chinh-phu-ngam.jsonl": "14b61ca91d209d705efb23bb641a6b220cb6681bd29b403930dd797f57efb9c7",
+        "kieu-1872.jsonl": "badbbee7916b64131a147044243ce1fa6d1d36a821a07a4a1ed7ede96b924974",
+        "kieu-1902.jsonl": "199a5a8c3232631fc30399d951c6b7022b69d821186193d188ffef691d16b171",
+        "tuecl-test.txt": "c8018d4cfe37bdc5d383116b0fe70f6126a61e4a2e30526169ad585949c11e76",
+        "vtb-dev.txt": "f1467153ca2adfb65a84e855a2b20ff69eec6940f3895e1d07803d29a896cee1",
+        "vtb-test.txt": "fa5542d8666ff761ad306d9e2a05b15f3a58a594267c691fc1dc54f7addacd4e",
+        "vtb-train.txt": "a60cf5ab1a1ba2f3c6c3c54ac8669c3b7d980de3a74ca9738a70a87c4c6fdbee"
+      },
+      "font": "ChuNomReading-0.10.0",
+      "font_sha256": "46d2b5e7472f330d53d8fe6d2462ae279cc9b5080afedf4eecaee577a639df6b",
+      "harfbuzz": "10.2.0",
+      "modern": {
+        "tuecl-test": {
+          "counts": {
+            "sentences": 100,
+            "tokens": 2047,
+            "rendered": 1787,
+            "unrendered": 260,
+            "nfd_checked": 10,
+            "context_changed": 25,
+            "compound_only": 5,
+            "types": 715,
+            "types_rendered_at_least_once": 518
+          }
+        },
+        "vtb-dev": {
+          "counts": {
+            "sentences": 1123,
+            "tokens": 28045,
+            "rendered": 23524,
+            "unrendered": 4521,
+            "context_changed": 411,
+            "duplicate_sentences_across_inputs": 2,
+            "nfd_checked": 112,
+            "compound_only": 60,
+            "types": 2600,
+            "types_rendered_at_least_once": 1500
+          }
+        },
+        "vtb-test": {
+          "counts": {
+            "sentences": 800,
+            "tokens": 12035,
+            "rendered": 10579,
+            "unrendered": 1456,
+            "compound_only": 31,
+            "context_changed": 199,
+            "nfd_checked": 80,
+            "duplicate_sentences_across_inputs": 6,
+            "types": 1707,
+            "types_rendered_at_least_once": 1115
+          }
+        },
+        "vtb-train": {
+          "counts": {
+            "sentences": 1400,
+            "tokens": 21740,
+            "rendered": 18823,
+            "unrendered": 2917,
+            "compound_only": 75,
+            "nfd_checked": 140,
+            "duplicate_sentences_across_inputs": 15,
+            "context_changed": 383,
+            "types": 2222,
+            "types_rendered_at_least_once": 1373
+          }
+        }
+      },
+      "historical": {
+        "chinh-phu-ngam": {
+          "counts": {
+            "rows": 412,
+            "aligned_rows": 407,
+            "aligned_tokens": 2852,
+            "rendered": 2293,
+            "scored": 2552,
+            "converted_but_disagree": 677,
+            "exact": 1375,
+            "exact_or_other_edition": 1375,
+            "isolated_default_exact": 1364,
+            "reference_opaque_unscored": 300,
+            "unrendered": 559,
+            "unrendered_scored": 500,
+            "context_changed": 13,
+            "context_change_neither_exact": 1,
+            "context_change_improved": 11,
+            "entire_line_exact": 4,
+            "context_change_harmed": 1,
+            "policy_exact_reference": 1375,
+            "policy_documented_variant": 39,
+            "policy_other_edition_only": 0,
+            "policy_unresolved_disagreement": 638,
+            "policy_unconverted": 500,
+            "policy_exact_or_documented_variant": 1414
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 4,
+            "unequal syllable and ideograph counts": 1
+          }
+        },
+        "kieu-1872": {
+          "counts": {
+            "rows": 3258,
+            "aligned_rows": 3236,
+            "aligned_tokens": 22644,
+            "rendered": 19170,
+            "scored": 21144,
+            "exact": 11507,
+            "exact_or_other_edition": 12931,
+            "isolated_default_exact": 11460,
+            "entire_line_exact": 49,
+            "converted_but_disagree": 6433,
+            "unrendered": 3474,
+            "unrendered_scored": 3204,
+            "reference_opaque_unscored": 1500,
+            "other_edition_only": 1424,
+            "context_changed": 223,
+            "context_change_improved": 87,
+            "context_change_harmed": 53,
+            "context_change_neither_exact": 83,
+            "policy_exact_reference": 11507,
+            "policy_documented_variant": 783,
+            "policy_other_edition_only": 1199,
+            "policy_unresolved_disagreement": 4451,
+            "policy_unconverted": 3204,
+            "policy_exact_or_documented_variant": 12290
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 2,
+            "unequal syllable and ideograph counts": 20
+          }
+        },
+        "kieu-1902": {
+          "counts": {
+            "rows": 3252,
+            "aligned_rows": 3250,
+            "aligned_tokens": 22750,
+            "rendered": 19254,
+            "scored": 21716,
+            "exact": 12903,
+            "exact_or_other_edition": 13564,
+            "isolated_default_exact": 12830,
+            "other_edition_only": 661,
+            "converted_but_disagree": 5435,
+            "unrendered": 3496,
+            "unrendered_scored": 3378,
+            "reference_opaque_unscored": 1034,
+            "entire_line_exact": 86,
+            "context_changed": 238,
+            "context_change_improved": 128,
+            "context_change_neither_exact": 44,
+            "context_change_harmed": 66,
+            "policy_exact_reference": 12903,
+            "policy_documented_variant": 821,
+            "policy_other_edition_only": 478,
+            "policy_unresolved_disagreement": 4136,
+            "policy_unconverted": 3378,
+            "policy_exact_or_documented_variant": 13724
+          },
+          "skip_reasons": {
+            "unequal syllable and ideograph counts": 2
+          }
+        }
+      },
+      "orthography": {
+        "version": "1.1",
+        "sha256": "034737664358896f745aad652a98ebaa2378fa21cda677017eb25cf0f385123e",
+        "context_review": {
+          "counts": {
+            "preferred": 23,
+            "valid_variant": 0,
+            "wrong_sense": 0,
+            "incorrect": 0,
+            "unconverted": 0,
+            "unresolved": 0
+          },
+          "cases": [
+            {
+              "id": "compound-1",
+              "text": "tiền đề",
+              "index": 0,
+              "reading": "tiền",
+              "preferred": "前",
+              "rendered": [
+                "前"
+              ],
+              "sense": "premise",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-2",
+              "text": "tài chính",
+              "index": 0,
+              "reading": "tài",
+              "preferred": "財",
+              "rendered": [
+                "財"
+              ],
+              "sense": "finance",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-3",
+              "text": "bán đảo",
+              "index": 0,
+              "reading": "bán",
+              "preferred": "半",
+              "rendered": [
+                "半"
+              ],
+              "sense": "peninsula",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+                "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D"
+              ]
+            },
+            {
+              "id": "compound-4",
+              "text": "bảo vệ",
+              "index": 0,
+              "reading": "bảo",
+              "preferred": "保",
+              "rendered": [
+                "保"
+              ],
+              "sense": "protect",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-5",
+              "text": "đào tạo",
+              "index": 0,
+              "reading": "đào",
+              "preferred": "陶",
+              "rendered": [
+                "陶"
+              ],
+              "sense": "educate",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-6",
+              "text": "tấn công",
+              "index": 0,
+              "reading": "tấn",
+              "preferred": "進",
+              "rendered": [
+                "進"
+              ],
+              "sense": "attack",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+                "https://www.hanzi.live/hanvi/li%E1%BB%87m"
+              ]
+            },
+            {
+              "id": "ben-context",
+              "text": "bên suối",
+              "index": 0,
+              "reading": "bên",
+              "preferred": "邊",
+              "rendered": [
+                "邊"
+              ],
+              "sense": "beside a stream",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+              ]
+            },
+            {
+              "id": "biet-context",
+              "text": "biết điều",
+              "index": 0,
+              "reading": "biết",
+              "preferred": "別",
+              "rendered": [
+                "別"
+              ],
+              "sense": "know/understand",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+                "https://chunom.org/pages/522B/"
+              ]
+            },
+            {
+              "id": "vi-context",
+              "text": "vì ai",
+              "index": 0,
+              "reading": "vì",
+              "preferred": "爲",
+              "rendered": [
+                "爲"
+              ],
+              "sense": "because of whom",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/nom/t/v%C3%AC"
+              ]
+            },
+            {
+              "id": "bay-context",
+              "text": "bấy nhiêu",
+              "index": 0,
+              "reading": "bấy",
+              "preferred": "閉",
+              "rendered": [
+                "閉"
+              ],
+              "sense": "that much",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+              ]
+            },
+            {
+              "id": "ma-context",
+              "text": "nhưng mà",
+              "index": 1,
+              "reading": "mà",
+              "preferred": "𦓡",
+              "rendered": [
+                "𦓡"
+              ],
+              "sense": "conjunction",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+              ]
+            },
+            {
+              "id": "hung-context",
+              "text": "anh hùng",
+              "index": 1,
+              "reading": "hùng",
+              "preferred": "雄",
+              "rendered": [
+                "雄"
+              ],
+              "sense": "hero",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/wnom/%E9%9B%84"
+              ]
+            },
+            {
+              "id": "nay-context",
+              "text": "thân này",
+              "index": 1,
+              "reading": "này",
+              "preferred": "尼",
+              "rendered": [
+                "尼"
+              ],
+              "sense": "this body",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+                "https://hvdic.thivien.net/nom/n%C3%A0y"
+              ]
+            },
+            {
+              "id": "sao-question",
+              "text": "làm sao",
+              "index": 1,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "牢"
+              ],
+              "sense": "how/why",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "sao-star",
+              "text": "sao giữa trời",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "𣋀",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "star",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "from-today",
+              "text": "từ nay",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "自",
+              "rendered": [
+                "自"
+              ],
+              "sense": "from now on",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%87%AA",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+              ]
+            },
+            {
+              "id": "charity",
+              "text": "từ thiện",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "charity",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84"
+              ]
+            },
+            {
+              "id": "resign",
+              "text": "từ chức",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "辭"
+              ],
+              "sense": "resign",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7"
+              ]
+            },
+            {
+              "id": "dictionary",
+              "text": "từ điển",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "辭"
+              ],
+              "sense": "dictionary",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n"
+              ]
+            },
+            {
+              "id": "compassion",
+              "text": "từ bi",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "compassion",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2"
+              ]
+            },
+            {
+              "id": "words",
+              "text": "từ ngữ",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "詞",
+              "rendered": [
+                "詞"
+              ],
+              "sense": "words, expressions",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E"
+              ]
+            },
+            {
+              "id": "distance",
+              "text": "tránh xa",
+              "index": 1,
+              "reading": "xa",
+              "preferred": "賒",
+              "rendered": [
+                "賒"
+              ],
+              "sense": "distance",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
+              ]
+            },
+            {
+              "id": "why-not",
+              "text": "sao không",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "牢"
+              ],
+              "sense": "interrogative",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn"
+              ]
+            }
+          ]
+        }
+      },
+      "modern_total": {
+        "counts": {
+          "sentences": 3423,
+          "tokens": 63867,
+          "rendered": 54713,
+          "unrendered": 9154,
+          "nfd_checked": 342,
+          "context_changed": 1018,
+          "compound_only": 171,
+          "duplicate_sentences_across_inputs": 23
+        }
+      },
+      "historical_total": {
+        "counts": {
+          "rows": 6922,
+          "aligned_rows": 6893,
+          "aligned_tokens": 48246,
+          "rendered": 40717,
+          "scored": 45412,
+          "converted_but_disagree": 12545,
+          "exact": 25785,
+          "exact_or_other_edition": 27870,
+          "isolated_default_exact": 25654,
+          "reference_opaque_unscored": 2834,
+          "unrendered": 7529,
+          "unrendered_scored": 7082,
+          "context_changed": 474,
+          "context_change_neither_exact": 128,
+          "context_change_improved": 226,
+          "entire_line_exact": 139,
+          "context_change_harmed": 120,
+          "policy_exact_reference": 25785,
+          "policy_documented_variant": 1643,
+          "policy_other_edition_only": 1677,
+          "policy_unresolved_disagreement": 9225,
+          "policy_unconverted": 7082,
+          "policy_exact_or_documented_variant": 27428,
+          "other_edition_only": 2085
+        }
+      }
+    }
+  },
+  "holdout": {
+    "alpha9": {
+      "input_sha256": {
+        "luc-van-tien-1916.jsonl": "8c39febb10075195abaa9e7af95cdeda23ddade24a9cdc757d762e0df88c4d1c"
+      },
+      "font": "ChuNomReading-0.9.0",
+      "font_sha256": "2fefcaa0e2a706a9d134370d4e8eadc5169fd3a90ae1a0fea08c0447efe7e1ef",
+      "harfbuzz": "10.2.0",
+      "modern": {},
+      "historical": {
+        "luc-van-tien-1916": {
+          "counts": {
+            "rows": 384,
+            "aligned_rows": 382,
+            "aligned_tokens": 2672,
+            "rendered": 2329,
+            "scored": 2458,
+            "converted_but_disagree": 812,
+            "exact": 1329,
+            "exact_or_other_edition": 1329,
+            "isolated_default_exact": 1323,
+            "unrendered": 343,
+            "unrendered_scored": 317,
+            "context_changed": 23,
+            "context_change_harmed": 6,
+            "context_change_neither_exact": 7,
+            "reference_opaque_unscored": 214,
+            "context_change_improved": 10,
+            "entire_line_exact": 3,
+            "policy_exact_reference": 1329,
+            "policy_documented_variant": 60,
+            "policy_other_edition_only": 0,
+            "policy_unresolved_disagreement": 752,
+            "policy_unconverted": 317,
+            "policy_exact_or_documented_variant": 1389
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 1,
+            "unequal syllable and ideograph counts": 1
+          }
+        }
+      },
+      "orthography": {
+        "version": "1.1",
+        "sha256": "034737664358896f745aad652a98ebaa2378fa21cda677017eb25cf0f385123e",
+        "context_review": {
+          "counts": {
+            "preferred": 15,
+            "valid_variant": 5,
+            "wrong_sense": 3,
+            "incorrect": 0,
+            "unconverted": 0,
+            "unresolved": 0
+          },
+          "cases": [
+            {
+              "id": "compound-1",
+              "text": "tiền đề",
+              "index": 0,
+              "reading": "tiền",
+              "preferred": "前",
+              "rendered": [
+                "前"
+              ],
+              "sense": "premise",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-2",
+              "text": "tài chính",
+              "index": 0,
+              "reading": "tài",
+              "preferred": "財",
+              "rendered": [
+                "財"
+              ],
+              "sense": "finance",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-3",
+              "text": "bán đảo",
+              "index": 0,
+              "reading": "bán",
+              "preferred": "半",
+              "rendered": [
+                "半"
+              ],
+              "sense": "peninsula",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+                "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D"
+              ]
+            },
+            {
+              "id": "compound-4",
+              "text": "bảo vệ",
+              "index": 0,
+              "reading": "bảo",
+              "preferred": "保",
+              "rendered": [
+                "保"
+              ],
+              "sense": "protect",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-5",
+              "text": "đào tạo",
+              "index": 0,
+              "reading": "đào",
+              "preferred": "陶",
+              "rendered": [
+                "陶"
+              ],
+              "sense": "educate",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-6",
+              "text": "tấn công",
+              "index": 0,
+              "reading": "tấn",
+              "preferred": "進",
+              "rendered": [
+                "進"
+              ],
+              "sense": "attack",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+                "https://www.hanzi.live/hanvi/li%E1%BB%87m"
+              ]
+            },
+            {
+              "id": "ben-context",
+              "text": "bên suối",
+              "index": 0,
+              "reading": "bên",
+              "preferred": "邊",
+              "rendered": [
+                "邊"
+              ],
+              "sense": "beside a stream",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+              ]
+            },
+            {
+              "id": "biet-context",
+              "text": "biết điều",
+              "index": 0,
+              "reading": "biết",
+              "preferred": "別",
+              "rendered": [
+                "别"
+              ],
+              "sense": "know/understand",
+              "label": "valid_variant",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+                "https://chunom.org/pages/522B/"
+              ]
+            },
+            {
+              "id": "vi-context",
+              "text": "vì ai",
+              "index": 0,
+              "reading": "vì",
+              "preferred": "爲",
+              "rendered": [
+                "爲"
+              ],
+              "sense": "because of whom",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/nom/t/v%C3%AC"
+              ]
+            },
+            {
+              "id": "bay-context",
+              "text": "bấy nhiêu",
+              "index": 0,
+              "reading": "bấy",
+              "preferred": "閉",
+              "rendered": [
+                "閉"
+              ],
+              "sense": "that much",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+              ]
+            },
+            {
+              "id": "ma-context",
+              "text": "nhưng mà",
+              "index": 1,
+              "reading": "mà",
+              "preferred": "𦓡",
+              "rendered": [
+                "𦓡"
+              ],
+              "sense": "conjunction",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+              ]
+            },
+            {
+              "id": "hung-context",
+              "text": "anh hùng",
+              "index": 1,
+              "reading": "hùng",
+              "preferred": "雄",
+              "rendered": [
+                "雄"
+              ],
+              "sense": "hero",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/wnom/%E9%9B%84"
+              ]
+            },
+            {
+              "id": "nay-context",
+              "text": "thân này",
+              "index": 1,
+              "reading": "này",
+              "preferred": "尼",
+              "rendered": [
+                "呢"
+              ],
+              "sense": "this body",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+                "https://hvdic.thivien.net/nom/n%C3%A0y"
+              ]
+            },
+            {
+              "id": "sao-question",
+              "text": "làm sao",
+              "index": 1,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "how/why",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "sao-star",
+              "text": "sao giữa trời",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "𣋀",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "star",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "from-today",
+              "text": "từ nay",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "自",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "from now on",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%87%AA",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+              ]
+            },
+            {
+              "id": "charity",
+              "text": "từ thiện",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "charity",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84"
+              ]
+            },
+            {
+              "id": "resign",
+              "text": "từ chức",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "resign",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7"
+              ]
+            },
+            {
+              "id": "dictionary",
+              "text": "từ điển",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "dictionary",
+              "label": "wrong_sense",
+              "sources": [
+                "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n"
+              ]
+            },
+            {
+              "id": "compassion",
+              "text": "từ bi",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "compassion",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2"
+              ]
+            },
+            {
+              "id": "words",
+              "text": "từ ngữ",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "詞",
+              "rendered": [
+                "詞"
+              ],
+              "sense": "words, expressions",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E"
+              ]
+            },
+            {
+              "id": "distance",
+              "text": "tránh xa",
+              "index": 1,
+              "reading": "xa",
+              "preferred": "賒",
+              "rendered": [
+                "車"
+              ],
+              "sense": "distance",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
+              ]
+            },
+            {
+              "id": "why-not",
+              "text": "sao không",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "interrogative",
+              "label": "valid_variant",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn"
+              ]
+            }
+          ]
+        }
+      },
+      "modern_total": {
+        "counts": {}
+      },
+      "historical_total": {
+        "counts": {
+          "rows": 384,
+          "aligned_rows": 382,
+          "aligned_tokens": 2672,
+          "rendered": 2329,
+          "scored": 2458,
+          "converted_but_disagree": 812,
+          "exact": 1329,
+          "exact_or_other_edition": 1329,
+          "isolated_default_exact": 1323,
+          "unrendered": 343,
+          "unrendered_scored": 317,
+          "context_changed": 23,
+          "context_change_harmed": 6,
+          "context_change_neither_exact": 7,
+          "reference_opaque_unscored": 214,
+          "context_change_improved": 10,
+          "entire_line_exact": 3,
+          "policy_exact_reference": 1329,
+          "policy_documented_variant": 60,
+          "policy_other_edition_only": 0,
+          "policy_unresolved_disagreement": 752,
+          "policy_unconverted": 317,
+          "policy_exact_or_documented_variant": 1389
+        }
+      }
+    },
+    "alpha10": {
+      "input_sha256": {
+        "luc-van-tien-1916.jsonl": "8c39febb10075195abaa9e7af95cdeda23ddade24a9cdc757d762e0df88c4d1c"
+      },
+      "font": "ChuNomReading-0.10.0",
+      "font_sha256": "46d2b5e7472f330d53d8fe6d2462ae279cc9b5080afedf4eecaee577a639df6b",
+      "harfbuzz": "10.2.0",
+      "modern": {},
+      "historical": {
+        "luc-van-tien-1916": {
+          "counts": {
+            "rows": 384,
+            "aligned_rows": 382,
+            "aligned_tokens": 2672,
+            "rendered": 2331,
+            "scored": 2458,
+            "converted_but_disagree": 789,
+            "exact": 1354,
+            "exact_or_other_edition": 1354,
+            "isolated_default_exact": 1346,
+            "unrendered": 341,
+            "unrendered_scored": 315,
+            "context_changed": 27,
+            "context_change_harmed": 7,
+            "context_change_neither_exact": 7,
+            "reference_opaque_unscored": 214,
+            "context_change_improved": 13,
+            "entire_line_exact": 5,
+            "policy_exact_reference": 1354,
+            "policy_documented_variant": 40,
+            "policy_other_edition_only": 0,
+            "policy_unresolved_disagreement": 749,
+            "policy_unconverted": 315,
+            "policy_exact_or_documented_variant": 1394
+          },
+          "skip_reasons": {
+            "non-Han transcription/placeholder row": 1,
+            "unequal syllable and ideograph counts": 1
+          }
+        }
+      },
+      "orthography": {
+        "version": "1.1",
+        "sha256": "034737664358896f745aad652a98ebaa2378fa21cda677017eb25cf0f385123e",
+        "context_review": {
+          "counts": {
+            "preferred": 23,
+            "valid_variant": 0,
+            "wrong_sense": 0,
+            "incorrect": 0,
+            "unconverted": 0,
+            "unresolved": 0
+          },
+          "cases": [
+            {
+              "id": "compound-1",
+              "text": "tiền đề",
+              "index": 0,
+              "reading": "tiền",
+              "preferred": "前",
+              "rendered": [
+                "前"
+              ],
+              "sense": "premise",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-2",
+              "text": "tài chính",
+              "index": 0,
+              "reading": "tài",
+              "preferred": "財",
+              "rendered": [
+                "財"
+              ],
+              "sense": "finance",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-3",
+              "text": "bán đảo",
+              "index": 0,
+              "reading": "bán",
+              "preferred": "半",
+              "rendered": [
+                "半"
+              ],
+              "sense": "peninsula",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+                "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D"
+              ]
+            },
+            {
+              "id": "compound-4",
+              "text": "bảo vệ",
+              "index": 0,
+              "reading": "bảo",
+              "preferred": "保",
+              "rendered": [
+                "保"
+              ],
+              "sense": "protect",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-5",
+              "text": "đào tạo",
+              "index": 0,
+              "reading": "đào",
+              "preferred": "陶",
+              "rendered": [
+                "陶"
+              ],
+              "sense": "educate",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+                "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+              ]
+            },
+            {
+              "id": "compound-6",
+              "text": "tấn công",
+              "index": 0,
+              "reading": "tấn",
+              "preferred": "進",
+              "rendered": [
+                "進"
+              ],
+              "sense": "attack",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+                "https://www.hanzi.live/hanvi/li%E1%BB%87m"
+              ]
+            },
+            {
+              "id": "ben-context",
+              "text": "bên suối",
+              "index": 0,
+              "reading": "bên",
+              "preferred": "邊",
+              "rendered": [
+                "邊"
+              ],
+              "sense": "beside a stream",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+              ]
+            },
+            {
+              "id": "biet-context",
+              "text": "biết điều",
+              "index": 0,
+              "reading": "biết",
+              "preferred": "別",
+              "rendered": [
+                "別"
+              ],
+              "sense": "know/understand",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+                "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+                "https://chunom.org/pages/522B/"
+              ]
+            },
+            {
+              "id": "vi-context",
+              "text": "vì ai",
+              "index": 0,
+              "reading": "vì",
+              "preferred": "爲",
+              "rendered": [
+                "爲"
+              ],
+              "sense": "because of whom",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/nom/t/v%C3%AC"
+              ]
+            },
+            {
+              "id": "bay-context",
+              "text": "bấy nhiêu",
+              "index": 0,
+              "reading": "bấy",
+              "preferred": "閉",
+              "rendered": [
+                "閉"
+              ],
+              "sense": "that much",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+              ]
+            },
+            {
+              "id": "ma-context",
+              "text": "nhưng mà",
+              "index": 1,
+              "reading": "mà",
+              "preferred": "𦓡",
+              "rendered": [
+                "𦓡"
+              ],
+              "sense": "conjunction",
+              "label": "preferred",
+              "sources": [
+                "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+              ]
+            },
+            {
+              "id": "hung-context",
+              "text": "anh hùng",
+              "index": 1,
+              "reading": "hùng",
+              "preferred": "雄",
+              "rendered": [
+                "雄"
+              ],
+              "sense": "hero",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/wnom/%E9%9B%84"
+              ]
+            },
+            {
+              "id": "nay-context",
+              "text": "thân này",
+              "index": 1,
+              "reading": "này",
+              "preferred": "尼",
+              "rendered": [
+                "尼"
+              ],
+              "sense": "this body",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+                "https://hvdic.thivien.net/nom/n%C3%A0y"
+              ]
+            },
+            {
+              "id": "sao-question",
+              "text": "làm sao",
+              "index": 1,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "牢"
+              ],
+              "sense": "how/why",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "sao-star",
+              "text": "sao giữa trời",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "𣋀",
+              "rendered": [
+                "𣋀"
+              ],
+              "sense": "star",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+              ]
+            },
+            {
+              "id": "from-today",
+              "text": "từ nay",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "自",
+              "rendered": [
+                "自"
+              ],
+              "sense": "from now on",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%87%AA",
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A7%97%B1&radicalNum=144&strokeCt=6&uiLang=vn"
+              ]
+            },
+            {
+              "id": "charity",
+              "text": "từ thiện",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "charity",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E5%96%84"
+              ]
+            },
+            {
+              "id": "resign",
+              "text": "từ chức",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "辭"
+              ],
+              "sense": "resign",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%BE%AD%E8%81%B7"
+              ]
+            },
+            {
+              "id": "dictionary",
+              "text": "từ điển",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "辭",
+              "rendered": [
+                "辭"
+              ],
+              "sense": "dictionary",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/hv/t%E1%BB%AB%20%C4%91i%E1%BB%83n"
+              ]
+            },
+            {
+              "id": "compassion",
+              "text": "từ bi",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "慈",
+              "rendered": [
+                "慈"
+              ],
+              "sense": "compassion",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E6%85%88%E6%82%B2"
+              ]
+            },
+            {
+              "id": "words",
+              "text": "từ ngữ",
+              "index": 0,
+              "reading": "từ",
+              "preferred": "詞",
+              "rendered": [
+                "詞"
+              ],
+              "sense": "words, expressions",
+              "label": "preferred",
+              "sources": [
+                "https://hvdic.thivien.net/whv/%E8%A9%9E%E8%AA%9E"
+              ]
+            },
+            {
+              "id": "distance",
+              "text": "tránh xa",
+              "index": 1,
+              "reading": "xa",
+              "preferred": "賒",
+              "rendered": [
+                "賒"
+              ],
+              "sense": "distance",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%B3%92&radicalNum=154&strokeCt=7&uiLang=vn"
+              ]
+            },
+            {
+              "id": "why-not",
+              "text": "sao không",
+              "index": 0,
+              "reading": "sao",
+              "preferred": "牢",
+              "rendered": [
+                "牢"
+              ],
+              "sense": "interrogative",
+              "label": "preferred",
+              "sources": [
+                "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=vn"
+              ]
+            }
+          ]
+        }
+      },
+      "modern_total": {
+        "counts": {}
+      },
+      "historical_total": {
+        "counts": {
+          "rows": 384,
+          "aligned_rows": 382,
+          "aligned_tokens": 2672,
+          "rendered": 2331,
+          "scored": 2458,
+          "converted_but_disagree": 789,
+          "exact": 1354,
+          "exact_or_other_edition": 1354,
+          "isolated_default_exact": 1346,
+          "unrendered": 341,
+          "unrendered_scored": 315,
+          "context_changed": 27,
+          "context_change_harmed": 7,
+          "context_change_neither_exact": 7,
+          "reference_opaque_unscored": 214,
+          "context_change_improved": 13,
+          "entire_line_exact": 5,
+          "policy_exact_reference": 1354,
+          "policy_documented_variant": 40,
+          "policy_other_edition_only": 0,
+          "policy_unresolved_disagreement": 749,
+          "policy_unconverted": 315,
+          "policy_exact_or_documented_variant": 1394
+        }
+      }
+    }
+  }
+}

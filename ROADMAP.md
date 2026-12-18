@@ -2,7 +2,7 @@
 
 ## Current priorities
 
-**Orthographic policy v1.0 adopted:** [ORTHOGRAPHY.md](ORTHOGRAPHY.md) defines the primary dictionary, evidence hierarchy, preferred/alternate spelling rules, and variant-aware versus semantic scoring. The Alpha 9 font is frozen. Alpha 10 applies the first reviewed preferences and context-specific fixes and expands the explicit variant registry; legacy mappings still need ongoing source review. Compare exact and policy-scoped metrics on common input corpora and an independent holdout.
+**Orthographic policy v1.0 adopted:** [ORTHOGRAPHY.md](ORTHOGRAPHY.md) defines the primary dictionary, evidence hierarchy, preferred/alternate spelling rules, and variant-aware versus semantic scoring. The Alpha 9 font is frozen. Alpha 10 applies the first reviewed preferences and context-specific fixes and expands the explicit variant registry; legacy mappings still need ongoing source review. [Alpha 10 paired audit](benchmarks/alpha10-report.md) completed on 112,113 development occurrences and 2,672 holdout occurrences. Preserve these inputs for paired benchmarking; acquire a fresh independent holdout for future tuning. Next prioritize modern contextual accuracy and remaining legacy evidence review.
 
 1. Expand practical vocabulary coverage across multiple chapters and books; one fully rendered page is not sufficient. Alpha 9 uses the Alpha 8 corpus benchmark to prioritize 95 unresolved syllables and 42 sense-specific compounds, preserves earlier curated mappings, and expands contextual regression windows; retain the Alpha 6 space-width hyphen.
 2. Rerun the development corpus for every release, report coverage separately from reference agreement, and reserve an independent held-out corpus for the next evaluation; continue device testing.
