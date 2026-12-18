@@ -1,5 +1,5 @@
 {
-  "description": "Alpha 7: coverage of chapter 2/3 device samples and source-checked phrase overrides; distinguish attested compounds from provisional compositions.",
+  "description": "Alpha 8: remaining Chapter 3 sample vocabulary and sense-specific compound overrides; distinguish attested or standardized phrases from provisional compositions.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -135,7 +135,15 @@
     "gầm": "㖗",
     "gừ": "㖵",
     "mấy": "某",
-    "ngày": "𣈜"
+    "ngày": "𣈜",
+    "hụt": "紇",
+    "suýt": "𠲣",
+    "đại": "大",
+    "phạm": "犯",
+    "tránh": "另",
+    "bài": "排",
+    "sót": "率",
+    "nhé": "唲"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -218,7 +226,24 @@
     "bắn súng": "𡭉銃",
     "gầm gừ": "㖗㖵",
     "viên đạn": "員彈",
-    "cái sừng": "丐𧤁"
+    "cái sừng": "丐𧤁",
+    "thủ phạm": "首犯",
+    "cổ đại": "古代",
+    "đại diện": "代面",
+    "đại học": "大學",
+    "đại khái": "大概",
+    "làm đại": "𫜵大",
+    "tội phạm": "罪犯",
+    "phạm vi": "範圍",
+    "bài vị": "牌位",
+    "đề bài": "題排",
+    "suýt nữa": "𠲣女",
+    "suýt chết": "𠲣𣩂",
+    "đâm hụt": "𠜭紇",
+    "bắn hụt": "𡭉紇",
+    "tránh xa": "另車",
+    "sai sót": "差率",
+    "bài viết": "排曰"
   },
   "references": [
     "https://chunom.org/chunom/shelf/5/",
@@ -330,7 +355,23 @@
     "https://hvdic.thivien.net/hv/c%E1%BA%A3nh%20s%C3%A1t",
     "https://hvdic.thivien.net/nom/nh%C6%B0",
     "https://hvdic.thivien.net/hv/hoa",
-    "https://hvdic.thivien.net/hv/vi%C3%AAn"
+    "https://hvdic.thivien.net/hv/vi%C3%AAn",
+    "https://nomnaviet.com/word/h%E1%BB%A5t",
+    "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+    "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+    "https://nomnaviet.com/word/ph%E1%BA%A1m",
+    "https://nomnaviet.com/word/tr%C3%A1nh",
+    "https://hvdic.thivien.net/nom/b%C3%A0i",
+    "https://hvdic.thivien.net/nom/s%C3%B3t",
+    "https://nomnaviet.com/word/nh%C3%A9",
+    "https://hvdic.thivien.net/hv/th%E1%BB%A7%20ph%E1%BA%A1m",
+    "https://hvdic.thivien.net/hv/c%E1%BB%95%20%C4%91%E1%BA%A1i",
+    "https://hvdic.thivien.net/hv/%C4%91%E1%BA%A1i%20di%E1%BB%87n",
+    "https://hvdic.thivien.net/hv/b%C3%A0i%20v%E1%BB%8B",
+    "https://hvdic.thivien.net/nom/%C4%91%C3%A2m",
+    "https://hvdic.thivien.net/nom/xa",
+    "https://hvdic.thivien.net/nom/sai",
+    "https://hvdic.thivien.net/nom/vi%E1%BA%BFt"
   ],
   "notes": {
     "chào": "嘲: greeting, not modern Mandarin meaning; Từ điển Hồ Lê and Tự điển Chữ Nôm dẫn giải.",
@@ -343,7 +384,8 @@
     "đàn": "彈: traditional variant of 弹, attested in the sense of a class/group in đàn ông; provisional outside compounds.",
     "compounds": "Explicit combinations of documented readings; not a claim that the full modern phrases occur in historical texts.",
     "alpha6": "Chapter 2 screenshot vocabulary, dictionary-attested or conventional Sino-Vietnamese readings selected as provisional defaults. lục 磟 is attested for lục lọi, soát 刷 for kiểm soát; lục soát is a provisional combination. The historical variant for lao (rushing) is a phonetic borrowing 勞; từng and bằng are ambiguous and their context-specific use needs further review. No claim of full semantic verification or full-page coverage.",
-    "alpha7": "33 sense-checked default mappings from chapter 2/3 screenshots; default homographs can still be ambiguous. Verified compounds cite exact dictionary expressions, historical attestations or explicit textual evidence. Composed compounds are not claims of historical phrase attestation. In particular keep standalone tấn/công defaults unchanged, override tấn công to 進攻 and preserve tấn táng/ công cộng. Context examples are short constructed regression windows, not a reconstruction of the book."
+    "alpha7": "33 sense-checked default mappings from chapter 2/3 screenshots; default homographs can still be ambiguous. Verified compounds cite exact dictionary expressions, historical attestations or explicit textual evidence. Composed compounds are not claims of historical phrase attestation. In particular keep standalone tấn/công defaults unchanged, override tấn công to 進攻 and preserve tấn táng/ công cộng. Context examples are short constructed regression windows, not a reconstruction of the book.",
+    "alpha8": "Eight remaining Vietnamese syllables in the Alpha 7 Chapter 3 device screenshot, with sense-checked sources. Protect the culprit sense with 首犯, distinguish era and scope readings, distinguish written text from memorial tablet. Modern compositions are explicitly provisional; Latin names remain untouched. Existing Alpha 7 rules retained."
   },
   "vocabulary_evidence": {
     "này": {
@@ -510,6 +552,46 @@
       "target": "𣈜",
       "source": "https://hvdic.thivien.net/nom/ng%C3%A0y",
       "sense": "day; historical attestation"
+    },
+    "hụt": {
+      "target": "紇",
+      "source": "https://nomnaviet.com/word/h%E1%BB%A5t",
+      "sense": "miss or fall short; Trần Văn Kiệm records bắn hụt"
+    },
+    "suýt": {
+      "target": "𠲣",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+      "sense": "nearly, on the point of an unwanted event; Nguyễn Quang Hồng"
+    },
+    "đại": {
+      "target": "大",
+      "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+      "sense": "large; also the adverbial reading in làm đại in CHNC; distinguish 代 for era/substitution"
+    },
+    "phạm": {
+      "target": "犯",
+      "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+      "sense": "violate or offend; offender sense; distinguish 範 for scope/model"
+    },
+    "tránh": {
+      "target": "另",
+      "source": "https://nomnaviet.com/word/tr%C3%A1nh",
+      "sense": "avoid, evade"
+    },
+    "bài": {
+      "target": "排",
+      "source": "https://hvdic.thivien.net/nom/b%C3%A0i",
+      "sense": "written text, composition or exercise; historical đề bài; distinguish 牌 for cards/tablets"
+    },
+    "sót": {
+      "target": "率",
+      "source": "https://hvdic.thivien.net/nom/s%C3%B3t",
+      "sense": "omit, leave out; historically attested"
+    },
+    "nhé": {
+      "target": "唲",
+      "source": "https://nomnaviet.com/word/nh%C3%A9",
+      "sense": "sentence-final urging or softening particle; Trần Văn Kiệm"
     }
   },
   "verified_compounds": {
@@ -632,6 +714,66 @@
       "target": "警察",
       "source": "https://hvdic.thivien.net/hv/c%E1%BA%A3nh%20s%C3%A1t",
       "sense": "police; confirmed existing rule"
+    },
+    "thủ phạm": {
+      "target": "首犯",
+      "source": "https://hvdic.thivien.net/hv/th%E1%BB%A7%20ph%E1%BA%A1m",
+      "sense": "culprit, principal offender"
+    },
+    "cổ đại": {
+      "target": "古代",
+      "source": "https://hvdic.thivien.net/hv/c%E1%BB%95%20%C4%91%E1%BA%A1i",
+      "sense": "ancient times; 代 era"
+    },
+    "đại diện": {
+      "target": "代面",
+      "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BA%A1i%20di%E1%BB%87n",
+      "sense": "represent, act on behalf of"
+    },
+    "đại học": {
+      "target": "大學",
+      "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+      "sense": "university; CHNC standardized compound"
+    },
+    "đại khái": {
+      "target": "大概",
+      "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+      "sense": "roughly, in general; CHNC standardized compound"
+    },
+    "làm đại": {
+      "target": "𫜵大",
+      "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+      "sense": "do casually or without care; CHNC standardized compound"
+    },
+    "tội phạm": {
+      "target": "罪犯",
+      "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+      "sense": "offender/crime"
+    },
+    "phạm vi": {
+      "target": "範圍",
+      "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+      "sense": "extent or scope; not 犯"
+    },
+    "bài vị": {
+      "target": "牌位",
+      "source": "https://hvdic.thivien.net/hv/b%C3%A0i%20v%E1%BB%8B",
+      "sense": "ancestral or memorial tablet; not 排"
+    },
+    "đề bài": {
+      "target": "題排",
+      "source": "https://hvdic.thivien.net/nom/b%C3%A0i",
+      "sense": "topic of a composition/exercise; cited historical usage"
+    },
+    "suýt nữa": {
+      "target": "𠲣女",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+      "sense": "almost; historical dictionary example"
+    },
+    "suýt chết": {
+      "target": "𠲣𣩂",
+      "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+      "sense": "nearly die; historical dictionary example"
     }
   },
   "composed_compounds": {
@@ -690,6 +832,46 @@
         "https://hvdic.thivien.net/nom/c%C3%A1i"
       ],
       "sense": "horn; dictionary example for sừng"
+    },
+    "đâm hụt": {
+      "target": "𠜭紇",
+      "sources": [
+        "https://hvdic.thivien.net/nom/%C4%91%C3%A2m",
+        "https://nomnaviet.com/word/h%E1%BB%A5t"
+      ],
+      "sense": "miss while stabbing or thrusting; composed from documented readings"
+    },
+    "bắn hụt": {
+      "target": "𡭉紇",
+      "sources": [
+        "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+        "https://nomnaviet.com/word/h%E1%BB%A5t"
+      ],
+      "sense": "miss a shot; assembled from attested component readings"
+    },
+    "tránh xa": {
+      "target": "另車",
+      "sources": [
+        "https://nomnaviet.com/word/tr%C3%A1nh",
+        "https://hvdic.thivien.net/nom/xa"
+      ],
+      "sense": "stay away; 車 is attested for xa meaning far, not just vehicle"
+    },
+    "sai sót": {
+      "target": "差率",
+      "sources": [
+        "https://hvdic.thivien.net/nom/sai",
+        "https://hvdic.thivien.net/nom/s%C3%B3t"
+      ],
+      "sense": "error or omission, component-based modern composition"
+    },
+    "bài viết": {
+      "target": "排曰",
+      "sources": [
+        "https://hvdic.thivien.net/nom/b%C3%A0i",
+        "https://hvdic.thivien.net/nom/vi%E1%BA%BFt"
+      ],
+      "sense": "written article; component-based modern composition"
     }
   },
   "context_examples": {
@@ -703,6 +885,17 @@
     "công cộng": "公共",
     "tấn táng": "殯葬",
     "hoa súng": "花茺",
-    "súng ngắn": "銃短"
+    "súng ngắn": "銃短",
+    "thủ phạm là": "首犯𱺵",
+    "tránh xa khu vực": "另車區域",
+    "suýt chết": "𠲣𣩂",
+    "đâm hụt": "𠜭紇",
+    "sai sót nhé": "差率唲",
+    "bài viết này": "排曰呢",
+    "đại học": "大學",
+    "cổ đại": "古代",
+    "làm đại": "𫜵大",
+    "phạm vi": "範圍",
+    "bài vị": "牌位"
   }
 }

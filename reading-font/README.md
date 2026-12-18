@@ -1,4 +1,4 @@
-# Chu Nom Reading (Alpha 7)
+# Chu Nom Reading (Alpha 8)
 
 Standalone font for Smart Book's **book text only**. Select the generated TTF in the reader font setting; do not install it as a system font. The existing Magisk fallback module is independent and unchanged. Keep your regular fonts for translations and the interface.
 
@@ -25,3 +25,8 @@ The next page exposed more unconverted Vietnamese syllables. Add 35 provisional 
 The Alpha 6 artifact rendered `tấn công` as 殯公 because the independent phonetic defaults did not distinguish the word's sense. Override with 進攻 (the dictionary entry for tiến công explicitly gives tấn công as an alternate reading); preserve unrelated senses in tấn táng and công cộng. Add dictionary-backed compounds such as 十年, 解決, 接續, 檢林, 任務, 希望, and the historical Nôm sequence 𥪸朗 for đứng lặng. A separate set of modern composed phrases is identified as provisional. Expand coverage by 33 sense-checked defaults from the chapter 2/3 screenshots; unresolved native senses remain Latin or provisional rather than claiming that a rendered glyph proves accuracy.
 
 The artifact includes `linguistic-evidence.json` with source URLs and senses for the new vocabulary, the verified compounds (including rechecked existing entries), and the explicitly composed compounds. Constructed context regression windows test competing senses and ordinary running text with spaces and the faint hyphen, title/uppercase, NFC/NFD, and punctuation. These checks verify glyph selection, not the linguistic accuracy of the entire book. The standalone font retains the Alpha 6 space-width hyphen; Smart Book and the fallback module are unchanged.
+
+
+## Alpha 8 — remaining Chapter 3 sample vocabulary
+
+Add eight source-checked defaults: hụt, suýt, đại, phạm, tránh, bài, sót, nhé. Protect contextual readings with 12 attested or standardized compounds (including 首犯 for thủ phạm, 古代 for cổ đại, 範圍 for phạm vi, and 牌位 for bài vị) and five explicitly provisional modern compositions, including tránh xa and bài viết. The previous rendering of xa as 車 is retained because it is attested for the sense of distance. Add 11 running-text regression windows and assert the sample foreign name Cedar Grove stays Latin. The eight-syllable fixture is checked independently of cumulative evidence counts. All previous curated rules and context tests are retained. The space-width hyphen, Smart Book and independent system fallback are unchanged. This improves the selected screenshot vocabulary, not a full historical transcription of the chapter.

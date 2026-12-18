@@ -142,8 +142,11 @@ def main():
     chapter2_tokens=chapter2_sample.split()
     chapter2_missing=sorted(set(chapter2_tokens)-rules.keys())
     assert not chapter2_missing, ("Chapter 2 screenshot vocabulary regression",chapter2_missing)
+    chapter3_remaining="hụt suýt đại phạm tránh bài sót nhé".split()
+    chapter3_remaining_missing=sorted(set(chapter3_remaining)-rules.keys())
+    assert not chapter3_remaining_missing, ("Alpha 8 screenshot vocabulary regression",chapter3_remaining_missing)
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
-    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"chapter3_vocabulary_checked":len(vocab_evidence),"verified_compounds":len(verified),"composed_compounds":len(composed),"context_examples":len(context_examples),"rime_commit":a.revision}
+    stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"chapter3_vocabulary_checked":len(vocab_evidence),"chapter3_remaining_tokens":len(chapter3_remaining),"chapter3_remaining_mapped":sum(w in rules for w in chapter3_remaining),"chapter3_remaining_unmapped":chapter3_remaining_missing,"verified_compounds":len(verified),"composed_compounds":len(composed),"context_examples":len(context_examples),"rime_commit":a.revision}
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"
