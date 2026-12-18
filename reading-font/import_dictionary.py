@@ -120,11 +120,20 @@ def main():
     vocab_evidence=curated_doc.get("vocabulary_evidence",{})
     for word,evidence in vocab_evidence.items():
         assert rules.get(word)==evidence["target"] and evidence["source"] and evidence["sense"], (word,evidence)
+    corpus_priority=curated_doc.get("corpus_priority_vocabulary",{})
+    assert not (corpus_priority.keys() & vocab_evidence.keys())
+    assert len(corpus_priority)==95, "Alpha 9 corpus vocabulary fixture incomplete"
+    for word,evidence in corpus_priority.items():
+        assert curated.get(word)==rules.get(word)==evidence["target"] and evidence["source"] and evidence["sense"], (word,evidence)
+        assert ord(evidence["target"]) in cmap
+        assert evidence["reference_occurrences"] >= 0
+        if evidence["reference_occurrences"]:
+            assert evidence["example_quoc_ngu"]
     context_examples=curated_doc.get("context_examples",{})
     for phrase,target in context_examples.items():
         assert len(phrase.split())==len(target) and all(ord(c) in cmap for c in target), (phrase,target)
     out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
-    (out/"linguistic-evidence.json").write_text(json.dumps({"vocabulary":vocab_evidence,"verified_compounds":verified,"composed_compounds":composed,"context_examples":context_examples},ensure_ascii=False,indent=2)+"\n")
+    (out/"linguistic-evidence.json").write_text(json.dumps({"vocabulary":vocab_evidence,"corpus_priority_vocabulary":corpus_priority,"verified_compounds":verified,"composed_compounds":composed,"context_examples":context_examples},ensure_ascii=False,indent=2)+"\n")
     (out/"compound-candidates.json").write_text(json.dumps({"selected":compounds,"candidates":compound_options,"manual":manual},ensure_ascii=False,indent=2)+"\n")
 
     (out/"rules.json").write_text(json.dumps({"source":"Unicode Unihan 17.0.0 + Nôm Na Việt Rime "+a.revision,"rules":rules,"compounds":compounds,"context_examples":context_examples},ensure_ascii=False,indent=2)+"\n")
@@ -147,6 +156,7 @@ def main():
     assert not chapter3_remaining_missing, ("Alpha 8 screenshot vocabulary regression",chapter3_remaining_missing)
     tokens=re.findall(r"[^\W\d_]+",sample.lower(),re.UNICODE)
     stats={"rules":len(rules),"readings":len(audit),"compounds":len(compounds),"compound_candidates":len(compound_options),"decision_counts":dict(counts),"sample_tokens":len(tokens),"sample_mapped":sum(w in rules for w in tokens),"sample_unmapped":sorted(set(tokens)-rules.keys()),"device_sample_tokens":len(device_tokens),"device_sample_mapped":sum(w in rules for w in device_tokens),"device_sample_unmapped":device_missing,"chapter2_tokens":len(chapter2_tokens),"chapter2_mapped":sum(w in rules for w in chapter2_tokens),"chapter2_unmapped":chapter2_missing,"chapter3_vocabulary_checked":len(vocab_evidence),"chapter3_remaining_tokens":len(chapter3_remaining),"chapter3_remaining_mapped":sum(w in rules for w in chapter3_remaining),"chapter3_remaining_unmapped":chapter3_remaining_missing,"verified_compounds":len(verified),"composed_compounds":len(composed),"context_examples":len(context_examples),"rime_commit":a.revision}
+    stats["corpus_priority_vocabulary_checked"]=len(corpus_priority)
     (out/"coverage.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
     assert len(rules)>100, "Dictionary import unexpectedly small"

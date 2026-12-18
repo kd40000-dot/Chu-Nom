@@ -2,9 +2,9 @@
 
 ## Current priorities
 
-1. Expand practical vocabulary coverage across multiple chapters and books; one fully rendered page is not sufficient. Alpha 8 addresses remaining Chapter 3 screenshot vocabulary, preserves earlier mappings, and expands contextual compound overrides and regression windows; retain the Alpha 6 space-width hyphen.
-2. Collect representative passages and report coverage separately from transcription accuracy; continue device testing.
-3. Establish a scholarly reference corpus and linguistic regression tests.
+1. Expand practical vocabulary coverage across multiple chapters and books; one fully rendered page is not sufficient. Alpha 9 uses the Alpha 8 corpus benchmark to prioritize 95 unresolved syllables and 42 sense-specific compounds, preserves earlier curated mappings, and expands contextual regression windows; retain the Alpha 6 space-width hyphen.
+2. Rerun the development corpus for every release, report coverage separately from reference agreement, and reserve an independent held-out corpus for the next evaluation; continue device testing.
+3. Extend the aligned reference corpus beyond Truyện Kiều and Chinh phụ ngâm; add linguistic regression tests with independently reviewed sense-specific examples.
 4. Resolve ambiguous readings using contextual compound rules and documented dictionary evidence; improve historical orthographic consistency. Track exact attestation separately from modern compositions and provisional automatic defaults; test short contextual windows, then compare against aligned Quốc Ngữ/Nôm passages.
 
 ## Possible future extension — traditional vertical reading mode

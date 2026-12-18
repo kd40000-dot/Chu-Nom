@@ -1,5 +1,5 @@
 {
-  "description": "Alpha 8: remaining Chapter 3 sample vocabulary and sense-specific compound overrides; distinguish attested or standardized phrases from provisional compositions.",
+  "description": "Alpha 9: corpus-priority vocabulary defaults and sense-specific compound overrides; historical attestations and modern dictionary evidence recorded separately from rendering coverage.",
   "source": "https://chunom.org/pages/",
   "rules": {
     "người": "𠊛",
@@ -143,7 +143,102 @@
     "tránh": "另",
     "bài": "排",
     "sót": "率",
-    "nhé": "唲"
+    "nhé": "唲",
+    "nàng": "娘",
+    "lời": "𠳒",
+    "mới": "買",
+    "hàng": "行",
+    "nhiều": "𡗉",
+    "vì": "爲",
+    "chàng": "払",
+    "tiếng": "㗂",
+    "lần": "吝",
+    "việc": "役",
+    "ngoài": "外",
+    "bên": "邊",
+    "hỏi": "𠳨",
+    "tiền": "錢",
+    "bình": "平",
+    "đình": "庭",
+    "hơn": "欣",
+    "xuân": "春",
+    "bán": "𧸝",
+    "hồng": "紅",
+    "hùng": "雄",
+    "tuổi": "歲",
+    "nhất": "一",
+    "tài": "才",
+    "thường": "常",
+    "xuống": "𫴋",
+    "đào": "桃",
+    "lý": "理",
+    "chồng": "𫯳",
+    "cửa": "𫔳",
+    "dưới": "𤲂",
+    "bảo": "𠶓",
+    "máy": "𣛠",
+    "bóng": "𩃳",
+    "toàn": "全",
+    "phận": "分",
+    "phần": "分",
+    "chút": "𡭧",
+    "tính": "性",
+    "lớn": "𢀲",
+    "hội": "會",
+    "kinh": "經",
+    "muốn": "悶",
+    "bạc": "泊",
+    "ngồi": "𡎢",
+    "bấy": "閉",
+    "giá": "價",
+    "dài": "𨱽",
+    "đoạn": "段",
+    "đều": "調",
+    "đổi": "𢬭",
+    "tỉnh": "醒",
+    "đà": "它",
+    "cấp": "給",
+    "trình": "程",
+    "hành": "行",
+    "thiếp": "妾",
+    "cầm": "扲",
+    "xót": "㤕",
+    "giải": "解",
+    "việt": "越",
+    "thực": "實",
+    "hình": "形",
+    "trần": "塵",
+    "tường": "墻",
+    "đành": "仃",
+    "nửa": "姅",
+    "sầu": "愁",
+    "bản": "本",
+    "đứa": "𠀲",
+    "điểm": "點",
+    "tan": "散",
+    "mười": "𨑮",
+    "quán": "館",
+    "cành": "梗",
+    "mất": "𠅎",
+    "hoàn": "完",
+    "cáo": "告",
+    "dặm": "𨤵",
+    "dám": "敢",
+    "liễu": "柳",
+    "liều": "料",
+    "viện": "院",
+    "đòi": "𠾕",
+    "tập": "習",
+    "sẵn": "産",
+    "quyền": "權",
+    "đầy": "𣹓",
+    "tác": "作",
+    "hóa": "化",
+    "bề": "皮",
+    "khoảng": "曠",
+    "kiểm": "檢",
+    "giới": "界",
+    "đấu": "鬥"
   },
   "compounds": {
     "phụ nữ": "婦女",
@@ -243,7 +338,49 @@
     "bắn hụt": "𡭉紇",
     "tránh xa": "另車",
     "sai sót": "差率",
-    "bài viết": "排曰"
+    "bài viết": "排曰",
+    "gia đình": "家庭",
+    "bình thường": "平常",
+    "bảo vệ": "保衛",
+    "bảo hiểm": "保險",
+    "bảo hộ": "保護",
+    "bảo vật": "寶物",
+    "tiền đề": "前提",
+    "tiền bối": "前輩",
+    "tiền sử": "前史",
+    "tiền nhân": "前人",
+    "tài chính": "財政",
+    "tài sản": "財產",
+    "bình luận": "評論",
+    "bình đẳng": "平等",
+    "bình phong": "屏風",
+    "tính chất": "性質",
+    "tính tình": "性情",
+    "tỉnh thành": "省城",
+    "giai đoạn": "階段",
+    "đoạn trường": "斷腸",
+    "cung cấp": "供給",
+    "chương trình": "章程",
+    "công trình": "工程",
+    "quá trình": "過程",
+    "trình độ": "程度",
+    "kinh tế": "經濟",
+    "kinh nghiệm": "經驗",
+    "kinh doanh": "經營",
+    "thực hiện": "實現",
+    "thực tế": "實際",
+    "thực phẩm": "食品",
+    "hình thức": "形式",
+    "thái độ": "態度",
+    "thái bình": "太平",
+    "anh hùng": "英雄",
+    "đầu hàng": "投降",
+    "bán đảo": "半島",
+    "bán kính": "半徑",
+    "đào tạo": "陶造",
+    "việt nam": "越南",
+    "hoa đào": "花桃",
+    "bán hàng": "𧸝行"
   },
   "references": [
     "https://chunom.org/chunom/shelf/5/",
@@ -774,6 +911,206 @@
       "target": "𠲣𣩂",
       "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
       "sense": "nearly die; historical dictionary example"
+    },
+    "gia đình": {
+      "target": "家庭",
+      "source": "https://hvdic.thivien.net/hv/gia%20%C4%91%C3%ACnh",
+      "sense": "family"
+    },
+    "bình thường": {
+      "target": "平常",
+      "source": "https://hvdic.thivien.net/hv/b%C3%ACnh%20th%C6%B0%E1%BB%9Dng",
+      "sense": "normal, ordinary"
+    },
+    "bảo vệ": {
+      "target": "保衛",
+      "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+      "sense": "protect, defend"
+    },
+    "bảo hiểm": {
+      "target": "保險",
+      "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E9%9A%AA",
+      "sense": "insurance"
+    },
+    "bảo hộ": {
+      "target": "保護",
+      "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%AD%B7",
+      "sense": "protect"
+    },
+    "bảo vật": {
+      "target": "寶物",
+      "source": "https://hvdic.thivien.net/hv/b%E1%BA%A3o%20v%E1%BA%ADt",
+      "sense": "treasure"
+    },
+    "tiền đề": {
+      "target": "前提",
+      "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+      "sense": "premise"
+    },
+    "tiền bối": {
+      "target": "前輩",
+      "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E8%BC%A9",
+      "sense": "senior or predecessor"
+    },
+    "tiền sử": {
+      "target": "前史",
+      "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E5%8F%B2",
+      "sense": "prehistory"
+    },
+    "tiền nhân": {
+      "target": "前人",
+      "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E4%BA%BA",
+      "sense": "predecessor"
+    },
+    "tài chính": {
+      "target": "財政",
+      "source": "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+      "sense": "finance"
+    },
+    "tài sản": {
+      "target": "財產",
+      "source": "https://hvdic.thivien.net/whv/%E8%B2%A1%E7%94%A2",
+      "sense": "assets"
+    },
+    "bình luận": {
+      "target": "評論",
+      "source": "https://hvdic.thivien.net/whv/%E8%A9%95%E8%AB%96",
+      "sense": "commentary"
+    },
+    "bình đẳng": {
+      "target": "平等",
+      "source": "https://hvdic.thivien.net/hv/b%C3%ACnh%20%C4%91%E1%BA%B3ng",
+      "sense": "equality"
+    },
+    "bình phong": {
+      "target": "屏風",
+      "source": "https://hvdic.thivien.net/whv/%E5%B1%8F%E9%A2%A8",
+      "sense": "folding screen"
+    },
+    "tính chất": {
+      "target": "性質",
+      "source": "https://hvdic.thivien.net/whv/%E6%80%A7%E8%B3%AA",
+      "sense": "property, nature"
+    },
+    "tính tình": {
+      "target": "性情",
+      "source": "https://hvdic.thivien.net/hv/t%C3%ADnh%20t%C3%ACnh",
+      "sense": "temperament"
+    },
+    "tỉnh thành": {
+      "target": "省城",
+      "source": "https://hvdic.thivien.net/whv/%E7%9C%81%E5%9F%8E",
+      "sense": "provincial city"
+    },
+    "giai đoạn": {
+      "target": "階段",
+      "source": "https://hvdic.thivien.net/whv/%E9%9A%8E%E6%AE%B5",
+      "sense": "stage, phase"
+    },
+    "đoạn trường": {
+      "target": "斷腸",
+      "source": "https://hvdic.thivien.net/hv/%C4%91o%E1%BA%A1n%20tr%C6%B0%E1%BB%9Dng",
+      "sense": "heart-rending grief"
+    },
+    "cung cấp": {
+      "target": "供給",
+      "source": "https://hvdic.thivien.net/whv/%E4%BE%9B%E7%B5%A6",
+      "sense": "supply"
+    },
+    "chương trình": {
+      "target": "章程",
+      "source": "https://hvdic.thivien.net/whv/%E7%AB%A0%E7%A8%8B",
+      "sense": "program, plan"
+    },
+    "công trình": {
+      "target": "工程",
+      "source": "https://hvdic.thivien.net/whv/%E5%B7%A5%E7%A8%8B",
+      "sense": "construction, work"
+    },
+    "quá trình": {
+      "target": "過程",
+      "source": "https://hvdic.thivien.net/whv/%E9%81%8E%E7%A8%8B",
+      "sense": "process"
+    },
+    "trình độ": {
+      "target": "程度",
+      "source": "https://hvdic.thivien.net/hv/tr%C3%ACnh%20%C4%91%E1%BB%99",
+      "sense": "level, degree"
+    },
+    "kinh tế": {
+      "target": "經濟",
+      "source": "https://hvdic.thivien.net/wpy/%E7%B6%93%E6%BF%9F",
+      "sense": "economy"
+    },
+    "kinh nghiệm": {
+      "target": "經驗",
+      "source": "https://hvdic.thivien.net/whv/%E7%B6%93%E9%A9%97",
+      "sense": "experience"
+    },
+    "kinh doanh": {
+      "target": "經營",
+      "source": "https://hvdic.thivien.net/hv/kinh%20doanh",
+      "sense": "business activity"
+    },
+    "thực hiện": {
+      "target": "實現",
+      "source": "https://hvdic.thivien.net/whv/%E5%AF%A6%E7%8F%BE",
+      "sense": "implement"
+    },
+    "thực tế": {
+      "target": "實際",
+      "source": "https://hvdic.thivien.net/hv/th%E1%BB%B1c%20t%E1%BA%BF",
+      "sense": "reality"
+    },
+    "thực phẩm": {
+      "target": "食品",
+      "source": "https://hvdic.thivien.net/whv/%E9%A3%9F%E5%93%81",
+      "sense": "food products"
+    },
+    "hình thức": {
+      "target": "形式",
+      "source": "https://hvdic.thivien.net/whv/%E5%BD%A2%E5%BC%8F",
+      "sense": "form"
+    },
+    "thái độ": {
+      "target": "態度",
+      "source": "https://hvdic.thivien.net/whv/%E6%85%8B%E5%BA%A6",
+      "sense": "attitude"
+    },
+    "thái bình": {
+      "target": "太平",
+      "source": "https://hvdic.thivien.net/whv/%E5%A4%AA%E5%B9%B3",
+      "sense": "peace"
+    },
+    "anh hùng": {
+      "target": "英雄",
+      "source": "https://hvdic.thivien.net/whv/%E8%8B%B1%E9%9B%84",
+      "sense": "hero"
+    },
+    "đầu hàng": {
+      "target": "投降",
+      "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BA%A7u%20h%C3%A0ng",
+      "sense": "surrender"
+    },
+    "bán đảo": {
+      "target": "半島",
+      "source": "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+      "sense": "peninsula"
+    },
+    "bán kính": {
+      "target": "半徑",
+      "source": "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%BE%91",
+      "sense": "radius"
+    },
+    "đào tạo": {
+      "target": "陶造",
+      "source": "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+      "sense": "train, educate"
+    },
+    "việt nam": {
+      "target": "越南",
+      "source": "https://hvdic.thivien.net/hv/vi%E1%BB%87t%20nam",
+      "sense": "Vietnam"
     }
   },
   "composed_compounds": {
@@ -872,6 +1209,22 @@
         "https://hvdic.thivien.net/nom/vi%E1%BA%BFt"
       ],
       "sense": "written article; component-based modern composition"
+    },
+    "hoa đào": {
+      "target": "花桃",
+      "sources": [
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "https://hvdic.thivien.net/whv/%E8%8A%B1"
+      ],
+      "sense": "peach blossom"
+    },
+    "bán hàng": {
+      "target": "𧸝行",
+      "sources": [
+        "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D",
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)"
+      ],
+      "sense": "sell goods"
     }
   },
   "context_examples": {
@@ -896,6 +1249,718 @@
     "cổ đại": "古代",
     "làm đại": "𫜵大",
     "phạm vi": "範圍",
-    "bài vị": "牌位"
+    "bài vị": "牌位",
+    "gia đình": "家庭",
+    "bình thường": "平常",
+    "bảo vệ": "保衛",
+    "bảo hiểm": "保險",
+    "bảo hộ": "保護",
+    "bảo vật": "寶物",
+    "tiền đề": "前提",
+    "tiền bối": "前輩",
+    "tiền sử": "前史",
+    "tiền nhân": "前人",
+    "tài chính": "財政",
+    "tài sản": "財產",
+    "bình luận": "評論",
+    "bình đẳng": "平等",
+    "bình phong": "屏風",
+    "tính chất": "性質",
+    "tính tình": "性情",
+    "tỉnh thành": "省城",
+    "giai đoạn": "階段",
+    "đoạn trường": "斷腸",
+    "cung cấp": "供給",
+    "chương trình": "章程",
+    "công trình": "工程",
+    "quá trình": "過程",
+    "trình độ": "程度",
+    "kinh tế": "經濟",
+    "kinh nghiệm": "經驗",
+    "kinh doanh": "經營",
+    "thực hiện": "實現",
+    "thực tế": "實際",
+    "thực phẩm": "食品",
+    "hình thức": "形式",
+    "thái độ": "態度",
+    "thái bình": "太平",
+    "anh hùng": "英雄",
+    "đầu hàng": "投降",
+    "bán đảo": "半島",
+    "bán kính": "半徑",
+    "đào tạo": "陶造",
+    "việt nam": "越南",
+    "hoa đào": "花桃",
+    "bán hàng": "𧸝行",
+    "một gia đình": "𠬠家庭",
+    "bảo vệ tài sản": "保衛財產",
+    "đào tạo nhân viên": "陶造人員",
+    "kinh tế phát triển": "經濟發展",
+    "một giai đoạn": "𠬠階段",
+    "thực hiện nhiệm vụ": "實現任務",
+    "nhiều tài sản": "𡗉財產",
+    "tiền đề kinh tế": "前提經濟",
+    "bán hàng bình thường": "𧸝行平常",
+    "một bán đảo": "𠬠半島",
+    "tài chính gia đình": "財政家庭"
+  },
+  "corpus_priority_vocabulary": {
+    "nàng": {
+      "target": "娘",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "woman; she, especially in literary text",
+      "reference_occurrences": 401,
+      "example_quoc_ngu": "Đạm Tiên nàng ấy xưa là ca nhi"
+    },
+    "lời": {
+      "target": "𠳒",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "words, utterance",
+      "reference_occurrences": 326,
+      "example_quoc_ngu": "Lời rằng bạc mệnh cũng là lời chung"
+    },
+    "mới": {
+      "target": "買",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "new; recently",
+      "reference_occurrences": 235,
+      "example_quoc_ngu": "Vương Quan mới dẫn gần xa"
+    },
+    "hàng": {
+      "target": "行",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "row; merchandise or trade; not surrender",
+      "reference_occurrences": 24,
+      "example_quoc_ngu": "Một lời trân trọng châu sa mấy hàng"
+    },
+    "nhiều": {
+      "target": "𡗉",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "many, much",
+      "reference_occurrences": 44,
+      "example_quoc_ngu": "Ở trong dường có hương bay ít nhiều"
+    },
+    "vì": {
+      "target": "爲",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "because; for",
+      "reference_occurrences": 55,
+      "example_quoc_ngu": "Vì hoa nên phải đánh đường tìm hoa"
+    },
+    "chàng": {
+      "target": "払",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "young man; male beloved",
+      "reference_occurrences": 198,
+      "example_quoc_ngu": "Chàng Vương quen mặt ra chào"
+    },
+    "tiếng": {
+      "target": "㗂",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "sound, voice, language",
+      "reference_occurrences": 121,
+      "example_quoc_ngu": "Xa nghe cũng nức tiếng nàng tìm chơi"
+    },
+    "lần": {
+      "target": "吝",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "occasion, time or occurrence",
+      "reference_occurrences": 83,
+      "example_quoc_ngu": "Cảo thơm lần giở trước đèn"
+    },
+    "việc": {
+      "target": "役",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "work, task",
+      "reference_occurrences": 10,
+      "example_quoc_ngu": "Từ rằng việc ấy để cho mặc nàng"
+    },
+    "ngoài": {
+      "target": "外",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "outside",
+      "reference_occurrences": 95,
+      "example_quoc_ngu": "Thiều quang chín chục đã ngoài sáu mươi"
+    },
+    "bên": {
+      "target": "邊",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "side; choose traditional form over attested 边",
+      "reference_occurrences": 1,
+      "example_quoc_ngu": "“Hai bên gặp gỡ một lời kết giao."
+    },
+    "hỏi": {
+      "target": "𠳨",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "ask",
+      "reference_occurrences": 87,
+      "example_quoc_ngu": "Rước mừng đón hỏi dò la"
+    },
+    "tiền": {
+      "target": "錢",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "money; temporal prefix uses 前",
+      "reference_occurrences": 15,
+      "example_quoc_ngu": "Thoi vàng vó rắc tro tiền giấy bay"
+    },
+    "bình": {
+      "target": "平",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "level, calm; not vessel, screen, critique",
+      "reference_occurrences": 18,
+      "example_quoc_ngu": "Bình khang nấn ná bấy lâu"
+    },
+    "đình": {
+      "target": "庭",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "family, courtyard; not pavilion 亭 or court 廷",
+      "reference_occurrences": 13,
+      "example_quoc_ngu": "Dâu con trong đạo gia đình"
+    },
+    "hơn": {
+      "target": "欣",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "more than",
+      "reference_occurrences": 26,
+      "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+    },
+    "xuân": {
+      "target": "春",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "spring",
+      "reference_occurrences": 111,
+      "example_quoc_ngu": "Làn thu thuỷ, nét xuân sơn"
+    },
+    "bán": {
+      "target": "𧸝",
+      "source": "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D",
+      "sense": "sell; half uses 半 (also historically borrowed for bán)",
+      "reference_occurrences": 0
+    },
+    "hồng": {
+      "target": "紅",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "red, pink",
+      "reference_occurrences": 112,
+      "example_quoc_ngu": "Trời xanh quen với má hồng đánh ghen"
+    },
+    "hùng": {
+      "target": "雄",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "heroic, male; 䧺 is attested variant",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Dặm rừng bước thấp bước cao hãi hùng"
+    },
+    "tuổi": {
+      "target": "歲",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "age, years",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Từ phen đá biết tuổi vàng"
+    },
+    "nhất": {
+      "target": "一",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "one, first, most",
+      "reference_occurrences": 5,
+      "example_quoc_ngu": "Thì treo giải nhất chi nhường cho ai\"."
+    },
+    "tài": {
+      "target": "才",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "talent; wealth uses 財",
+      "reference_occurrences": 68,
+      "example_quoc_ngu": "Chữ tài chữ mệnh khéo là ghét nhau"
+    },
+    "thường": {
+      "target": "常",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "ordinary, frequent",
+      "reference_occurrences": 44,
+      "example_quoc_ngu": "Gia tư nghỉ cũng thường thường bậc trung"
+    },
+    "xuống": {
+      "target": "𫴋",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "descend, down",
+      "reference_occurrences": 39,
+      "example_quoc_ngu": "Khéo thay thác xuống làm ma không chồng"
+    },
+    "đào": {
+      "target": "桃",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "peach; training uses 陶, digging 掏",
+      "reference_occurrences": 67,
+      "example_quoc_ngu": "Đào nguyên lạc lối đâu mà đến đây"
+    },
+    "lý": {
+      "target": "理",
+      "source": "https://hvdic.thivien.net/whv/%E7%90%86",
+      "sense": "reason, principle, management; not surname or distance",
+      "reference_occurrences": 0
+    },
+    "chồng": {
+      "target": "𫯳",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "husband; not pile up",
+      "reference_occurrences": 25,
+      "example_quoc_ngu": "Khéo thay thác xuống làm ma không chồng"
+    },
+    "cửa": {
+      "target": "𫔳",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "door",
+      "reference_occurrences": 26,
+      "example_quoc_ngu": "Sán quanh ngoài cửa kém gì yến anh."
+    },
+    "dưới": {
+      "target": "𤲂",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "below",
+      "reference_occurrences": 31,
+      "example_quoc_ngu": "Hoạ là người dưới suối vàng biết cho"
+    },
+    "bảo": {
+      "target": "𠶓",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "tell, instruct; protection 保, treasure 寶",
+      "reference_occurrences": 3,
+      "example_quoc_ngu": "Bảo rằng đi dạo lấy người"
+    },
+    "máy": {
+      "target": "𣛠",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "machine",
+      "reference_occurrences": 1,
+      "example_quoc_ngu": "“Phải cung rày đã sợ bàn máy cung."
+    },
+    "bóng": {
+      "target": "𩃳",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "shadow; not necessarily ball",
+      "reference_occurrences": 58,
+      "example_quoc_ngu": "Tà tà bóng ngả về tây"
+    },
+    "toàn": {
+      "target": "全",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "whole",
+      "reference_occurrences": 1,
+      "example_quoc_ngu": "Bể sâu sóng cả có toàn được vay"
+    },
+    "phận": {
+      "target": "分",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "lot, status, portion",
+      "reference_occurrences": 94,
+      "example_quoc_ngu": "Đau đớn thay phận đàn bà"
+    },
+    "phần": {
+      "target": "分",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "part, portion",
+      "reference_occurrences": 26,
+      "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+    },
+    "chút": {
+      "target": "𡭧",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "a little",
+      "reference_occurrences": 63,
+      "example_quoc_ngu": "Thời chi chút đích gọi là duyên sau"
+    },
+    "tính": {
+      "target": "性",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "nature, disposition; arithmetic and intention unresolved",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Văn chương nết đất, thông minh tính trời"
+    },
+    "lớn": {
+      "target": "𢀲",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "large, grow",
+      "reference_occurrences": 9,
+      "example_quoc_ngu": "Ăn chi cao lớn đẫy đà làm sao"
+    },
+    "hội": {
+      "target": "會",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "association, meeting",
+      "reference_occurrences": 13,
+      "example_quoc_ngu": "Lễ là Tảo mộ, hội là Đạp thanh"
+    },
+    "kinh": {
+      "target": "經",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "classic, through; 驚 fright and 京 capital differ",
+      "reference_occurrences": 10,
+      "example_quoc_ngu": "Cho nàng ra đó giữ chùa chép kinh”."
+    },
+    "muốn": {
+      "target": "悶",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "want",
+      "reference_occurrences": 8,
+      "example_quoc_ngu": "Tiếng oan đã muốn vạch trời kêu lên"
+    },
+    "bạc": {
+      "target": "泊",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "white, faded or unfaithful; money sense unresolved",
+      "reference_occurrences": 37,
+      "example_quoc_ngu": "Bạc phau cầu giá đen rầm ngàn mây"
+    },
+    "ngồi": {
+      "target": "𡎢",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "sit",
+      "reference_occurrences": 21,
+      "example_quoc_ngu": "Sụp ngồi và cáo trước mồ bước ra."
+    },
+    "bấy": {
+      "target": "閉",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "that much or then; alternate 闭 attested",
+      "reference_occurrences": 19,
+      "example_quoc_ngu": "Kể đà thiểu não lòng người bấy nay"
+    },
+    "giá": {
+      "target": "價",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "price, value",
+      "reference_occurrences": 23,
+      "example_quoc_ngu": "Giá đành tú khẩu cẩm tâm khác thường"
+    },
+    "dài": {
+      "target": "𨱽",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "long",
+      "reference_occurrences": 44,
+      "example_quoc_ngu": "Sầu tuôn đứt nối, châu sa vắn dài"
+    },
+    "đoạn": {
+      "target": "段",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "section; sever uses 斷",
+      "reference_occurrences": 6,
+      "example_quoc_ngu": "Ôm lòng đòi đoạn xa gần"
+    },
+    "đều": {
+      "target": "調",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "all, evenly",
+      "reference_occurrences": 11,
+      "example_quoc_ngu": "Mặt nhìn ai nấy đều kinh"
+    },
+    "đổi": {
+      "target": "𢬭",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "change, exchange",
+      "reference_occurrences": 20,
+      "example_quoc_ngu": "Với cành thoa ấy tức thì đổi trao"
+    },
+    "tỉnh": {
+      "target": "醒",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "awake; province uses 省",
+      "reference_occurrences": 34,
+      "example_quoc_ngu": "Chập chờn cơn tỉnh cơn mê"
+    },
+    "đà": {
+      "target": "它",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "archaic aspect particle; not surname or place",
+      "reference_occurrences": 60,
+      "example_quoc_ngu": "Khách đà xuống ngựa tới nơi tự tình"
+    },
+    "cấp": {
+      "target": "給",
+      "source": "https://hvdic.thivien.net/hv/cung%20c%E1%BA%A5p",
+      "sense": "provide; grade 級 and urgent 急 differ",
+      "reference_occurrences": 0
+    },
+    "trình": {
+      "target": "程",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "course, process; submit uses 呈",
+      "reference_occurrences": 4,
+      "example_quoc_ngu": "Công trình kể biết mấy mươi"
+    },
+    "hành": {
+      "target": "行",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "act, go; not onion",
+      "reference_occurrences": 17,
+      "example_quoc_ngu": "Chị em sắm sửa bộ hành chơi xuân"
+    },
+    "thiếp": {
+      "target": "妾",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "literary first-person address; not card",
+      "reference_occurrences": 52,
+      "example_quoc_ngu": "Hãy cho để thiếp bán mình chuộc cha"
+    },
+    "cầm": {
+      "target": "扲",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "hold; not musical instrument",
+      "reference_occurrences": 34,
+      "example_quoc_ngu": "Nàng còn cầm lại một hai tự tình"
+    },
+    "xót": {
+      "target": "㤕",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "pity, feel pain",
+      "reference_occurrences": 61,
+      "example_quoc_ngu": "Nặng lòng xót liễu vì hoa"
+    },
+    "giải": {
+      "target": "解",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "untie, solve, explain",
+      "reference_occurrences": 13,
+      "example_quoc_ngu": "Thì treo giải nhất chi nhường cho ai\"."
+    },
+    "việt": {
+      "target": "越",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "Vietnam, surpass",
+      "reference_occurrences": 12,
+      "example_quoc_ngu": "Là nhà Ngô Việt thương gia"
+    },
+    "thực": {
+      "target": "實",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "real, actual; food uses 食",
+      "reference_occurrences": 1,
+      "example_quoc_ngu": "Giác Duyên thực ý lo lường,"
+    },
+    "hình": {
+      "target": "形",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "shape, form; penalty uses 刑",
+      "reference_occurrences": 13,
+      "example_quoc_ngu": "Ngắm ra cho kỹ như hình con buôn"
+    },
+    "trần": {
+      "target": "塵",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "dust, mortal world; surname 陳",
+      "reference_occurrences": 39,
+      "example_quoc_ngu": "Trong trần mấy mặt làng chơi"
+    },
+    "tường": {
+      "target": "墻",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "wall; know in detail uses 詳",
+      "reference_occurrences": 39,
+      "example_quoc_ngu": "Tường đông ong bướm đi về mặc ai"
+    },
+    "đành": {
+      "target": "仃",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "resign oneself",
+      "reference_occurrences": 28,
+      "example_quoc_ngu": "Sắc đành đòi một, tài đành hoạ hai"
+    },
+    "nửa": {
+      "target": "姅",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "half",
+      "reference_occurrences": 61,
+      "example_quoc_ngu": "Dầu dầu ngọn cỏ nửa vàng nửa xanh"
+    },
+    "sầu": {
+      "target": "愁",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "sorrow",
+      "reference_occurrences": 60,
+      "example_quoc_ngu": "Sầu tuôn đứt nối, châu sa vắn dài"
+    },
+    "bản": {
+      "target": "本",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "root; copy",
+      "reference_occurrences": 2,
+      "example_quoc_ngu": "Bản sư rồi cũng đến sau"
+    },
+    "đứa": {
+      "target": "𠀲",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "child, person classifier",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Vẫn là một đứa phong tình đã quen"
+    },
+    "điểm": {
+      "target": "點",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "point",
+      "reference_occurrences": 17,
+      "example_quoc_ngu": "Cành lê trắng điểm một vài bông hoa"
+    },
+    "tan": {
+      "target": "散",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "disperse",
+      "reference_occurrences": 57,
+      "example_quoc_ngu": "Tan sương đã thấy bóng người"
+    },
+    "mười": {
+      "target": "𨑮",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "ten",
+      "reference_occurrences": 54,
+      "example_quoc_ngu": "Một người một vẻ, mười phân vẹn mười"
+    },
+    "quán": {
+      "target": "館",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "establishment",
+      "reference_occurrences": 2,
+      "example_quoc_ngu": "Nhẫn từ quán khách lân la"
+    },
+    "cành": {
+      "target": "梗",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "branch",
+      "reference_occurrences": 54,
+      "example_quoc_ngu": "Cành lê trắng điểm một vài bông hoa"
+    },
+    "mất": {
+      "target": "𠅎",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "lose",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Rằng: “Quen mất nết đi rồi"
+    },
+    "hoàn": {
+      "target": "完",
+      "source": "https://hvdic.thivien.net/whv/%E5%AE%8C",
+      "sense": "complete; return uses 還",
+      "reference_occurrences": 0
+    },
+    "cáo": {
+      "target": "告",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "report, announce",
+      "reference_occurrences": 3,
+      "example_quoc_ngu": "Cáo say chàng đã dạm bài lảng ra"
+    },
+    "dặm": {
+      "target": "𨤵",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "distance, mile",
+      "reference_occurrences": 25,
+      "example_quoc_ngu": "Bóng chiều đã ngả, dặm về còn xa\"."
+    },
+    "dám": {
+      "target": "敢",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+      "sense": "dare",
+      "reference_occurrences": 26,
+      "example_quoc_ngu": "“Trẻ con đã biết đâu mà dám thưa!”"
+    },
+    "liễu": {
+      "target": "柳",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "willow",
+      "reference_occurrences": 49,
+      "example_quoc_ngu": "Hoa ghen thua thắm, liễu hờn kém xanh"
+    },
+    "liều": {
+      "target": "料",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "risk, venture",
+      "reference_occurrences": 50,
+      "example_quoc_ngu": "Trần trần một phận ấp cây đã liều"
+    },
+    "viện": {
+      "target": "院",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "institution",
+      "reference_occurrences": 10,
+      "example_quoc_ngu": "Chàng về viện sách nàng dời lầu trang"
+    },
+    "đòi": {
+      "target": "𠾕",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "demand",
+      "reference_occurrences": 22,
+      "example_quoc_ngu": "Sắc đành đòi một, tài đành hoạ hai"
+    },
+    "tập": {
+      "target": "習",
+      "source": "https://hvdic.thivien.net/whv/%E7%BF%92",
+      "sense": "practice; collection uses 集",
+      "reference_occurrences": 0
+    },
+    "sẵn": {
+      "target": "産",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "ready, available",
+      "reference_occurrences": 49,
+      "example_quoc_ngu": "Thông minh vốn sẵn tư trời"
+    },
+    "quyền": {
+      "target": "權",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "right, authority",
+      "reference_occurrences": 7,
+      "example_quoc_ngu": "Trong khi ngộ biến tòng quyền biết sao"
+    },
+    "đầy": {
+      "target": "𣹓",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "full",
+      "reference_occurrences": 25,
+      "example_quoc_ngu": "Khuôn trăng đầy đặn, nét ngài nở nang"
+    },
+    "tác": {
+      "target": "作",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "make, act",
+      "reference_occurrences": 6,
+      "example_quoc_ngu": "Giờ sao tan tác như hoa giữa đường"
+    },
+    "hóa": {
+      "target": "化",
+      "source": "https://vi.wikisource.org/w/index.php?title=Chinh_phụ_ngâm_(Đoàn_Thị_Điểm_dịch)&oldid=206698",
+      "sense": "transform",
+      "reference_occurrences": 1,
+      "example_quoc_ngu": "Lòng này hóa đá cũng nên,"
+    },
+    "bề": {
+      "target": "皮",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "side, surface",
+      "reference_occurrences": 47,
+      "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+    },
+    "khoảng": {
+      "target": "曠",
+      "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+      "sense": "interval, range",
+      "reference_occurrences": 5,
+      "example_quoc_ngu": "Khoảng trên dừng bút thảo và bốn câu"
+    },
+    "kiểm": {
+      "target": "檢",
+      "source": "https://hvdic.thivien.net/hv/ki%E1%BB%83m%20l%C3%A2m",
+      "sense": "inspect, check",
+      "reference_occurrences": 0
+    },
+    "giới": {
+      "target": "界",
+      "source": "https://hvdic.thivien.net/whv/%E7%95%8C",
+      "sense": "boundary, realm",
+      "reference_occurrences": 0
+    },
+    "đấu": {
+      "target": "鬥",
+      "source": "https://hvdic.thivien.net/whv/%E9%AC%A5",
+      "sense": "fight; measure uses 斗",
+      "reference_occurrences": 0
+    }
   }
 }

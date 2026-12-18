@@ -1,4 +1,4 @@
-# Chu Nom Reading (Alpha 8)
+# Chu Nom Reading (Alpha 9)
 
 Standalone font for Smart Book's **book text only**. Select the generated TTF in the reader font setting; do not install it as a system font. The existing Magisk fallback module is independent and unchanged. Keep your regular fonts for translations and the interface.
 
@@ -30,3 +30,7 @@ The artifact includes `linguistic-evidence.json` with source URLs and senses for
 ## Alpha 8 — remaining Chapter 3 sample vocabulary
 
 Add eight source-checked defaults: hụt, suýt, đại, phạm, tránh, bài, sót, nhé. Protect contextual readings with 12 attested or standardized compounds (including 首犯 for thủ phạm, 古代 for cổ đại, 範圍 for phạm vi, and 牌位 for bài vị) and five explicitly provisional modern compositions, including tránh xa and bài viết. The previous rendering of xa as 車 is retained because it is attested for the sense of distance. Add 11 running-text regression windows and assert the sample foreign name Cedar Grove stays Latin. The eight-syllable fixture is checked independently of cumulative evidence counts. All previous curated rules and context tests are retained. The space-width hyphen, Smart Book and independent system fallback are unchanged. This improves the selected screenshot vocabulary, not a full historical transcription of the chapter.
+
+## Alpha 9 — corpus-priority vocabulary and contextual corrections
+
+Use the Alpha 8 development benchmark (modern news/treebank and three parallel classical Nôm texts) to prioritize 95 previously unresolved syllable defaults. Record reference occurrence counts and example lines for attested spellings or a dictionary source for modern readings without exact occurrences. Keep earlier curated choices intact. Add 40 independently dictionary-supported compound overrides and two provisional compositions, with 53 additional regression windows including ordinary multiword text. The defaults are meaning-limited choices: e.g. tiền 錢 (money) vs 前 in tiền đề, tài 才 (talent) vs 財 in tài chính, bán 𧸝 (sell) vs 半 in bán đảo, and bảo 𠶓 (tell) vs 保 in bảo vệ. Historical variant forms are not treated as identical to errors. The same font shaping benchmark is rerun for development comparison, not a held-out accuracy estimate. Unmapped and foreign words can still remain Latin; a font does not perform general semantic disambiguation. No changes to the Smart Book module, fallback font, or hyphen advance.
