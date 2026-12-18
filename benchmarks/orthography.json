@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "policy_version": "1.0",
+  "primary_reference": "Nguyễn Quang Hồng, Tự điển Chữ Nôm dẫn giải (2014)",
+  "primary_reference_url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?uiLang=vn",
+  "groups": [
+    {
+      "id": "ben-side",
+      "reading": "bên",
+      "sense": "side, adjacent position",
+      "preferred": "邊",
+      "forms": [
+        "邊",
+        "边"
+      ],
+      "pairs": [
+        [
+          "邊",
+          "边"
+        ],
+        [
+          "边",
+          "邊"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+        "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+      ],
+      "rationale": "The primary dictionary entry reproduced by Thi Viện explicitly cross-references 边 from 邊 for this meaning. Preserve existing traditional form.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "biet-know",
+      "reading": "biết",
+      "sense": "know, recognize, understand",
+      "preferred": "別",
+      "forms": [
+        "別",
+        "别"
+      ],
+      "pairs": [
+        [
+          "別",
+          "别"
+        ],
+        [
+          "别",
+          "別"
+        ]
+      ],
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+        "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+        "https://chunom.org/pages/522B/"
+      ],
+      "rationale": "Primary entry attests 別 for knowing; supporting sources identify 别 as a graphic alternate. Prefer the primary traditional form; Alpha 9 renders 别.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "vi-because",
+      "reading": "vì",
+      "sense": "cause, reason, purpose",
+      "preferred": "爲",
+      "forms": [
+        "爲",
+        "為"
+      ],
+      "pairs": [
+        [
+          "爲",
+          "為"
+        ],
+        [
+          "為",
+          "爲"
+        ]
+      ],
+      "sources": [
+        "https://hvdic.thivien.net/nom/t/v%C3%AC"
+      ],
+      "rationale": "The named primary dictionary entries cross-reference 為 and 爲 for causal use. Preserve existing traditional form.",
+      "excluded_contexts": [
+        {
+          "phrase": "trị vì",
+          "index": 1
+        },
+        {
+          "phrase": "nể vì",
+          "index": 1
+        },
+        {
+          "phrase": "ba vì",
+          "index": 1
+        },
+        {
+          "phrase": "vì vụt",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "id": "bay-that",
+      "reading": "bấy",
+      "sense": "deictic quantity or time",
+      "preferred": "閉",
+      "forms": [
+        "閉",
+        "闭"
+      ],
+      "pairs": [
+        [
+          "閉",
+          "闭"
+        ],
+        [
+          "闭",
+          "閉"
+        ]
+      ],
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+      ],
+      "rationale": "Primary dictionary records both with deictic examples. Preserve existing traditional form.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "ma-particle",
+      "reading": "mà",
+      "sense": "grammatical particle (linking, purpose, emphasis)",
+      "preferred": "𦓡",
+      "forms": [
+        "𦓡",
+        "麻"
+      ],
+      "pairs": [
+        [
+          "𦓡",
+          "麻"
+        ],
+        [
+          "麻",
+          "𦓡"
+        ]
+      ],
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+      ],
+      "rationale": "Both primary entries give the same grammatical function. Retain the distinct Nôm form currently rendered; lexical uses of 麻 are not automatically equivalent.",
+      "excluded_contexts": [
+        {
+          "phrase": "mặn mà",
+          "index": 1
+        },
+        {
+          "phrase": "mà cả",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "id": "hung-heroic",
+      "reading": "hùng",
+      "sense": "heroic, powerful, male",
+      "preferred": "雄",
+      "forms": [
+        "雄",
+        "䧺"
+      ],
+      "pairs": [
+        [
+          "雄",
+          "䧺"
+        ],
+        [
+          "䧺",
+          "雄"
+        ]
+      ],
+      "sources": [
+        "https://hvdic.thivien.net/wnom/%E9%9B%84"
+      ],
+      "rationale": "Supporting Institute of Hán-Nôm entry lists 䧺 as a graphic variant of 雄 and attests the heroic sense; retain existing output. Primary entry review still pending.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "nay-this",
+      "reading": "này",
+      "sense": "proximal demonstrative",
+      "preferred": "尼",
+      "forms": [
+        "尼",
+        "呢"
+      ],
+      "pairs": [
+        [
+          "尼",
+          "呢"
+        ],
+        [
+          "呢",
+          "尼"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+        "https://hvdic.thivien.net/nom/n%C3%A0y"
+      ],
+      "rationale": "Primary entry attests 尼 for the present demonstrative; Trần Văn Kiệm gives 呢 for the same reading and this-object sense. Prefer primary form, retain 呢 as accepted alternate.",
+      "excluded_contexts": []
+    },
+    {
+      "id": "sao-interrogative-star",
+      "reading": "sao",
+      "sense": "interrogative/exclamatory or stellar use (both forms documented)",
+      "preferred": "牢",
+      "forms": [
+        "牢",
+        "𣋀"
+      ],
+      "pairs": [
+        [
+          "牢",
+          "𣋀"
+        ],
+        [
+          "𣋀",
+          "牢"
+        ]
+      ],
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+      ],
+      "rationale": "Both primary entries attest questions/exclamations and stars; 牢 is preferred for interrogative uses, but the existing 𣋀 remains valid for these documented uses. Stellar context retains its own preference in review cases. Do not generalize to copying or transcription.",
+      "excluded_contexts": [
+        {
+          "phrase": "sao chép",
+          "index": 0
+        },
+        {
+          "phrase": "sao lục",
+          "index": 0
+        },
+        {
+          "phrase": "bản sao",
+          "index": 1
+        }
+      ],
+      "preference_context": "interrogative/exclamatory; stellar preference is 𣋀 (see reviewed context cases)"
+    }
+  ],
+  "context_cases": [
+    {
+      "id": "compound-1",
+      "text": "tiền đề",
+      "index": 0,
+      "preferred": "前",
+      "valid_variants": [],
+      "wrong_sense": [
+        "錢"
+      ],
+      "incorrect": [],
+      "sense": "premise",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+      ]
+    },
+    {
+      "id": "compound-2",
+      "text": "tài chính",
+      "index": 0,
+      "preferred": "財",
+      "valid_variants": [],
+      "wrong_sense": [
+        "才"
+      ],
+      "incorrect": [],
+      "sense": "finance",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+      ]
+    },
+    {
+      "id": "compound-3",
+      "text": "bán đảo",
+      "index": 0,
+      "preferred": "半",
+      "valid_variants": [],
+      "wrong_sense": [
+        "𧸝"
+      ],
+      "incorrect": [],
+      "sense": "peninsula",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+        "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D"
+      ]
+    },
+    {
+      "id": "compound-4",
+      "text": "bảo vệ",
+      "index": 0,
+      "preferred": "保",
+      "valid_variants": [],
+      "wrong_sense": [
+        "𠶓"
+      ],
+      "incorrect": [],
+      "sense": "protect",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+      ]
+    },
+    {
+      "id": "compound-5",
+      "text": "đào tạo",
+      "index": 0,
+      "preferred": "陶",
+      "valid_variants": [],
+      "wrong_sense": [
+        "桃"
+      ],
+      "incorrect": [],
+      "sense": "educate",
+      "sources": [
+        "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+        "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)"
+      ]
+    },
+    {
+      "id": "compound-6",
+      "text": "tấn công",
+      "index": 0,
+      "preferred": "進",
+      "valid_variants": [],
+      "wrong_sense": [
+        "殯"
+      ],
+      "incorrect": [],
+      "sense": "attack",
+      "sources": [
+        "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+        "https://www.hanzi.live/hanvi/li%E1%BB%87m"
+      ]
+    },
+    {
+      "id": "ben-context",
+      "text": "bên suối",
+      "index": 0,
+      "preferred": "邊",
+      "valid_variants": [
+        "边"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "beside a stream",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E8%BE%B9&radicalNum=162&strokeCt=2&uiLang=vn",
+        "https://hvdic.thivien.net/nom/t/b%C3%AAn"
+      ]
+    },
+    {
+      "id": "biet-context",
+      "text": "biết điều",
+      "index": 0,
+      "preferred": "別",
+      "valid_variants": [
+        "别"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "know/understand",
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%88%A5&radicalNum=18&strokeCt=5&uiLang=vn",
+        "https://hvdic.thivien.net/nom/t/bi%E1%BA%BFt",
+        "https://chunom.org/pages/522B/"
+      ]
+    },
+    {
+      "id": "vi-context",
+      "text": "vì ai",
+      "index": 0,
+      "preferred": "爲",
+      "valid_variants": [
+        "為"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "because of whom",
+      "sources": [
+        "https://hvdic.thivien.net/nom/t/v%C3%AC"
+      ]
+    },
+    {
+      "id": "bay-context",
+      "text": "bấy nhiêu",
+      "index": 0,
+      "preferred": "閉",
+      "valid_variants": [
+        "闭"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "that much",
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%96%89&radicalNum=169&strokeCt=3&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%97%AD&radicalNum=169&strokeCt=3&uiLang=vn"
+      ]
+    },
+    {
+      "id": "ma-context",
+      "text": "nhưng mà",
+      "index": 1,
+      "preferred": "𦓡",
+      "valid_variants": [
+        "麻"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "conjunction",
+      "sources": [
+        "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A6%93%A1&radicalNum=126&strokeCt=11&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E9%BA%BB&radicalNum=200&strokeCt=0&uiLang=vn"
+      ]
+    },
+    {
+      "id": "hung-context",
+      "text": "anh hùng",
+      "index": 1,
+      "preferred": "雄",
+      "valid_variants": [
+        "䧺"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "hero",
+      "sources": [
+        "https://hvdic.thivien.net/wnom/%E9%9B%84"
+      ]
+    },
+    {
+      "id": "nay-context",
+      "text": "thân này",
+      "index": 1,
+      "preferred": "尼",
+      "valid_variants": [
+        "呢"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "this body",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%B0%BC&radicalNum=44&strokeCt=2&uiLang=en",
+        "https://hvdic.thivien.net/nom/n%C3%A0y"
+      ]
+    },
+    {
+      "id": "sao-question",
+      "text": "làm sao",
+      "index": 1,
+      "preferred": "牢",
+      "valid_variants": [
+        "𣋀"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "how/why",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+      ]
+    },
+    {
+      "id": "sao-star",
+      "text": "sao giữa trời",
+      "index": 0,
+      "preferred": "𣋀",
+      "valid_variants": [
+        "牢"
+      ],
+      "wrong_sense": [],
+      "incorrect": [],
+      "sense": "star",
+      "sources": [
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E7%89%A2&radicalNum=40&strokeCt=3&uiLang=en",
+        "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A3%8B%80&radicalNum=72&strokeCt=12&uiLang=vn"
+      ]
+    }
+  ],
+  "notes": [
+    "These are approved evidence-scoped equivalences, not every possible character with the same reading.",
+    "The reviewed contextual examples are short selected expressions, not independent holdout evidence.",
+    "Preferred forms are editorial choices, not a claim of national standardization."
+  ]
+}

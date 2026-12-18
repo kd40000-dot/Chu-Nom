@@ -1,0 +1,29 @@
+name: Check orthography policy
+on:
+  push:
+    paths:
+      - 'ORTHOGRAPHY.md'
+      - 'reading-font/rules.json'
+      - 'benchmarks/**'
+      - '.github/workflows/orthography-checks.yml'
+  pull_request:
+    paths:
+      - 'ORTHOGRAPHY.md'
+      - 'reading-font/rules.json'
+      - 'benchmarks/**'
+      - '.github/workflows/orthography-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  policy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate orthographic policy and source inventory
+        run: |
+          python -m unittest discover -s benchmarks -p 'test_orthography.py'
+          python benchmarks/orthography.py --curated reading-font/rules.json --inventory benchmarks/evidence-inventory.json --check

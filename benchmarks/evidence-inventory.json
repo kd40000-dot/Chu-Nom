@@ -1,0 +1,2945 @@
+{
+  "policy_version": "1.0",
+  "policy_sha256": "ffd7f10bcfb3940b11c11707ffceed698573650019bc7549fbe168e727b4b21b",
+  "description": "Existing curated map provenance, not a fresh primary-dictionary verification.",
+  "defaults": {
+    "bang": {
+      "target": "邦",
+      "status": "legacy_needs_individual_review"
+    },
+    "biết": {
+      "target": "别",
+      "status": "legacy_needs_individual_review",
+      "policy_decisions": [
+        {
+          "id": "biet-know",
+          "sense": "know, recognize, understand",
+          "preferred": "別",
+          "current_accepted": true,
+          "current_preferred": false
+        }
+      ]
+    },
+    "buổi": {
+      "target": "𣇜",
+      "status": "legacy_needs_individual_review"
+    },
+    "bài": {
+      "target": "排",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "排",
+        "source": "https://hvdic.thivien.net/nom/b%C3%A0i",
+        "sense": "written text, composition or exercise; historical đề bài; distinguish 牌 for cards/tablets"
+      }
+    },
+    "bán": {
+      "target": "𧸝",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𧸝",
+        "source": "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D",
+        "sense": "sell; half uses 半 (also historically borrowed for bán)",
+        "reference_occurrences": 0
+      }
+    },
+    "bên": {
+      "target": "邊",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "邊",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "side; choose traditional form over attested 边",
+        "reference_occurrences": 1,
+        "example_quoc_ngu": "“Hai bên gặp gỡ một lời kết giao."
+      },
+      "policy_decisions": [
+        {
+          "id": "ben-side",
+          "sense": "side, adjacent position",
+          "preferred": "邊",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
+    },
+    "bình": {
+      "target": "平",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "平",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "level, calm; not vessel, screen, critique",
+        "reference_occurrences": 18,
+        "example_quoc_ngu": "Bình khang nấn ná bấy lâu"
+      }
+    },
+    "bóng": {
+      "target": "𩃳",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𩃳",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "shadow; not necessarily ball",
+        "reference_occurrences": 58,
+        "example_quoc_ngu": "Tà tà bóng ngả về tây"
+      }
+    },
+    "bạc": {
+      "target": "泊",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "泊",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "white, faded or unfaithful; money sense unresolved",
+        "reference_occurrences": 37,
+        "example_quoc_ngu": "Bạc phau cầu giá đen rầm ngàn mây"
+      }
+    },
+    "bạn": {
+      "target": "伴",
+      "status": "legacy_needs_individual_review",
+      "original_note": "伴: friend/companion; Viện Hán Nôm and historical examples."
+    },
+    "bản": {
+      "target": "本",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "本",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "root; copy",
+        "reference_occurrences": 2,
+        "example_quoc_ngu": "Bản sư rồi cũng đến sau"
+      }
+    },
+    "bảo": {
+      "target": "𠶓",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠶓",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "tell, instruct; protection 保, treasure 寶",
+        "reference_occurrences": 3,
+        "example_quoc_ngu": "Bảo rằng đi dạo lấy người"
+      }
+    },
+    "bấy": {
+      "target": "閉",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "閉",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "that much or then; alternate 闭 attested",
+        "reference_occurrences": 19,
+        "example_quoc_ngu": "Kể đà thiểu não lòng người bấy nay"
+      },
+      "policy_decisions": [
+        {
+          "id": "bay-that",
+          "sense": "deictic quantity or time",
+          "preferred": "閉",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
+    },
+    "bắn": {
+      "target": "𡭉",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𡭉",
+        "source": "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+        "sense": "shoot; historically attested in đạn đâu bắn sẻ"
+      }
+    },
+    "bằng": {
+      "target": "朋",
+      "status": "legacy_needs_individual_review"
+    },
+    "bề": {
+      "target": "皮",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "皮",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "side, surface",
+        "reference_occurrences": 47,
+        "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+      }
+    },
+    "bụi": {
+      "target": "𦹷",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𦹷",
+        "source": "https://hvdic.thivien.net/nom/b%E1%BB%A5i",
+        "sense": "bush, thicket; also attested for dust"
+      }
+    },
+    "chàng": {
+      "target": "払",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "払",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "young man; male beloved",
+        "reference_occurrences": 198,
+        "example_quoc_ngu": "Chàng Vương quen mặt ra chào"
+      }
+    },
+    "chào": {
+      "target": "嘲",
+      "status": "legacy_needs_individual_review",
+      "original_note": "嘲: greeting, not modern Mandarin meaning; Từ điển Hồ Lê and Tự điển Chữ Nôm dẫn giải."
+    },
+    "chính": {
+      "target": "正",
+      "status": "legacy_needs_individual_review"
+    },
+    "chóng": {
+      "target": "𢶢",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𢶢",
+        "source": "https://hvdic.thivien.net/nom/ch%C3%B3ng",
+        "sense": "quickly"
+      }
+    },
+    "chút": {
+      "target": "𡭧",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𡭧",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "a little",
+        "reference_occurrences": 63,
+        "example_quoc_ngu": "Thời chi chút đích gọi là duyên sau"
+      }
+    },
+    "chạy": {
+      "target": "𧼌",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𧼌",
+        "source": "https://hvdic.thivien.net/nom/ch%E1%BA%A1y",
+        "sense": "run; historically attested"
+      }
+    },
+    "chất": {
+      "target": "質",
+      "status": "legacy_needs_individual_review"
+    },
+    "chẳng": {
+      "target": "庄",
+      "status": "legacy_needs_individual_review"
+    },
+    "chết": {
+      "target": "𣩂",
+      "status": "legacy_needs_individual_review"
+    },
+    "chồng": {
+      "target": "𫯳",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𫯳",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "husband; not pile up",
+        "reference_occurrences": 25,
+        "example_quoc_ngu": "Khéo thay thác xuống làm ma không chồng"
+      }
+    },
+    "chức": {
+      "target": "織",
+      "status": "legacy_needs_individual_review"
+    },
+    "chữ": {
+      "target": "𡨸",
+      "status": "legacy_needs_individual_review"
+    },
+    "con": {
+      "target": "𡥵",
+      "status": "legacy_needs_individual_review"
+    },
+    "cuối": {
+      "target": "𡳃",
+      "status": "legacy_needs_individual_review"
+    },
+    "cuộc": {
+      "target": "局",
+      "status": "legacy_needs_individual_review"
+    },
+    "cành": {
+      "target": "梗",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "梗",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "branch",
+        "reference_occurrences": 54,
+        "example_quoc_ngu": "Cành lê trắng điểm một vài bông hoa"
+      }
+    },
+    "các": {
+      "target": "各",
+      "status": "legacy_needs_individual_review",
+      "original_note": "各: plural determiner, attested in các bạn."
+    },
+    "cách": {
+      "target": "格",
+      "status": "legacy_needs_individual_review"
+    },
+    "cái": {
+      "target": "丐",
+      "status": "legacy_needs_individual_review"
+    },
+    "cáo": {
+      "target": "告",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "告",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "report, announce",
+        "reference_occurrences": 3,
+        "example_quoc_ngu": "Cáo say chàng đã dạm bài lảng ra"
+      }
+    },
+    "còn": {
+      "target": "群",
+      "status": "legacy_needs_individual_review"
+    },
+    "có": {
+      "target": "固",
+      "status": "legacy_needs_individual_review"
+    },
+    "cũng": {
+      "target": "拱",
+      "status": "legacy_needs_individual_review"
+    },
+    "cạnh": {
+      "target": "兢",
+      "status": "legacy_needs_individual_review"
+    },
+    "cảnh": {
+      "target": "警",
+      "status": "legacy_needs_individual_review"
+    },
+    "cấp": {
+      "target": "給",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "給",
+        "source": "https://hvdic.thivien.net/hv/cung%20c%E1%BA%A5p",
+        "sense": "provide; grade 級 and urgent 急 differ",
+        "reference_occurrences": 0
+      }
+    },
+    "cầm": {
+      "target": "扲",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "扲",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "hold; not musical instrument",
+        "reference_occurrences": 34,
+        "example_quoc_ngu": "Nàng còn cầm lại một hai tự tình"
+      }
+    },
+    "cần": {
+      "target": "勤",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "勤",
+        "source": "https://hvdic.thivien.net/nom/c%E1%BA%A7n",
+        "sense": "need; historically attested in Thạch Sanh"
+      }
+    },
+    "cầu": {
+      "target": "求",
+      "status": "legacy_needs_individual_review"
+    },
+    "của": {
+      "target": "𧵑",
+      "status": "legacy_needs_individual_review"
+    },
+    "cứu": {
+      "target": "救",
+      "status": "legacy_needs_individual_review"
+    },
+    "cửa": {
+      "target": "𫔳",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𫔳",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "door",
+        "reference_occurrences": 26,
+        "example_quoc_ngu": "Sán quanh ngoài cửa kém gì yến anh."
+      }
+    },
+    "dài": {
+      "target": "𨱽",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𨱽",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "long",
+        "reference_occurrences": 44,
+        "example_quoc_ngu": "Sầu tuôn đứt nối, châu sa vắn dài"
+      }
+    },
+    "dám": {
+      "target": "敢",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "敢",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "dare",
+        "reference_occurrences": 26,
+        "example_quoc_ngu": "“Trẻ con đã biết đâu mà dám thưa!”"
+      }
+    },
+    "dưới": {
+      "target": "𤲂",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𤲂",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "below",
+        "reference_occurrences": 31,
+        "example_quoc_ngu": "Hoạ là người dưới suối vàng biết cho"
+      }
+    },
+    "dường": {
+      "target": "羕",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "羕",
+        "source": "https://hvdic.thivien.net/nom/d%C6%B0%E1%BB%9Dng",
+        "sense": "seeming; dường như"
+      }
+    },
+    "dạy": {
+      "target": "𠰺",
+      "status": "legacy_needs_individual_review"
+    },
+    "dặm": {
+      "target": "𨤵",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𨤵",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "distance, mile",
+        "reference_occurrences": 25,
+        "example_quoc_ngu": "Bóng chiều đã ngả, dặm về còn xa\"."
+      }
+    },
+    "dừng": {
+      "target": "停",
+      "status": "legacy_needs_individual_review"
+    },
+    "ghép": {
+      "target": "夾",
+      "status": "legacy_needs_individual_review"
+    },
+    "giá": {
+      "target": "價",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "價",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "price, value",
+        "reference_occurrences": 23,
+        "example_quoc_ngu": "Giá đành tú khẩu cẩm tâm khác thường"
+      }
+    },
+    "giải": {
+      "target": "解",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "解",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "untie, solve, explain",
+        "reference_occurrences": 13,
+        "example_quoc_ngu": "Thì treo giải nhất chi nhường cho ai\"."
+      }
+    },
+    "giết": {
+      "target": "折",
+      "status": "legacy_needs_individual_review"
+    },
+    "giống": {
+      "target": "𥠭",
+      "status": "legacy_needs_individual_review"
+    },
+    "giới": {
+      "target": "界",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "界",
+        "source": "https://hvdic.thivien.net/whv/%E7%95%8C",
+        "sense": "boundary, realm",
+        "reference_occurrences": 0
+      }
+    },
+    "giữa": {
+      "target": "𡧲",
+      "status": "legacy_needs_individual_review"
+    },
+    "gái": {
+      "target": "𡛔",
+      "status": "legacy_needs_individual_review"
+    },
+    "gì": {
+      "target": "之",
+      "status": "legacy_needs_individual_review"
+    },
+    "gạt": {
+      "target": "拔",
+      "status": "legacy_needs_individual_review"
+    },
+    "gầm": {
+      "target": "㖗",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "㖗",
+        "source": "https://hvdic.thivien.net/nom/g%E1%BA%A7m",
+        "sense": "roar"
+      }
+    },
+    "gừ": {
+      "target": "㖵",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "㖵",
+        "source": "https://hvdic.thivien.net/nom/g%E1%BB%AB",
+        "sense": "growl; gầm gừ"
+      }
+    },
+    "hay": {
+      "target": "咍",
+      "status": "legacy_needs_individual_review"
+    },
+    "hoàn": {
+      "target": "完",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "完",
+        "source": "https://hvdic.thivien.net/whv/%E5%AE%8C",
+        "sense": "complete; return uses 還",
+        "reference_occurrences": 0
+      }
+    },
+    "hoặc": {
+      "target": "或",
+      "status": "legacy_needs_individual_review"
+    },
+    "hàng": {
+      "target": "行",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "行",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "row; merchandise or trade; not surrender",
+        "reference_occurrences": 24,
+        "example_quoc_ngu": "Một lời trân trọng châu sa mấy hàng"
+      }
+    },
+    "hành": {
+      "target": "行",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "行",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "act, go; not onion",
+        "reference_occurrences": 17,
+        "example_quoc_ngu": "Chị em sắm sửa bộ hành chơi xuân"
+      }
+    },
+    "hình": {
+      "target": "形",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "形",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "shape, form; penalty uses 刑",
+        "reference_occurrences": 13,
+        "example_quoc_ngu": "Ngắm ra cho kỹ như hình con buôn"
+      }
+    },
+    "hóa": {
+      "target": "化",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "化",
+        "source": "https://vi.wikisource.org/w/index.php?title=Chinh_phụ_ngâm_(Đoàn_Thị_Điểm_dịch)&oldid=206698",
+        "sense": "transform",
+        "reference_occurrences": 1,
+        "example_quoc_ngu": "Lòng này hóa đá cũng nên,"
+      }
+    },
+    "hùng": {
+      "target": "雄",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "雄",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "heroic, male; 䧺 is attested variant",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Dặm rừng bước thấp bước cao hãi hùng"
+      },
+      "policy_decisions": [
+        {
+          "id": "hung-heroic",
+          "sense": "heroic, powerful, male",
+          "preferred": "雄",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
+    },
+    "hơn": {
+      "target": "欣",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "欣",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "more than",
+        "reference_occurrences": 26,
+        "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+      }
+    },
+    "hết": {
+      "target": "歇",
+      "status": "legacy_needs_individual_review"
+    },
+    "hỏi": {
+      "target": "𠳨",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠳨",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "ask",
+        "reference_occurrences": 87,
+        "example_quoc_ngu": "Rước mừng đón hỏi dò la"
+      }
+    },
+    "hồng": {
+      "target": "紅",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "紅",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "red, pink",
+        "reference_occurrences": 112,
+        "example_quoc_ngu": "Trời xanh quen với má hồng đánh ghen"
+      }
+    },
+    "hội": {
+      "target": "會",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "會",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "association, meeting",
+        "reference_occurrences": 13,
+        "example_quoc_ngu": "Lễ là Tảo mộ, hội là Đạp thanh"
+      }
+    },
+    "hụt": {
+      "target": "紇",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "紇",
+        "source": "https://nomnaviet.com/word/h%E1%BB%A5t",
+        "sense": "miss or fall short; Trần Văn Kiệm records bắn hụt"
+      }
+    },
+    "khoảng": {
+      "target": "曠",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "曠",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "interval, range",
+        "reference_occurrences": 5,
+        "example_quoc_ngu": "Khoảng trên dừng bút thảo và bốn câu"
+      }
+    },
+    "không": {
+      "target": "空",
+      "status": "legacy_needs_individual_review"
+    },
+    "khắc": {
+      "target": "刻",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "刻",
+        "source": "https://hvdic.thivien.net/nom/kh%E1%BA%AFc",
+        "sense": "moment/time unit"
+      }
+    },
+    "khẳng": {
+      "target": "肯",
+      "status": "legacy_needs_individual_review"
+    },
+    "kinh": {
+      "target": "經",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "經",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "classic, through; 驚 fright and 京 capital differ",
+        "reference_occurrences": 10,
+        "example_quoc_ngu": "Cho nàng ra đó giữ chùa chép kinh”."
+      }
+    },
+    "kiểm": {
+      "target": "檢",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "檢",
+        "source": "https://hvdic.thivien.net/hv/ki%E1%BB%83m%20l%C3%A2m",
+        "sense": "inspect, check",
+        "reference_occurrences": 0
+      }
+    },
+    "lao": {
+      "target": "勞",
+      "status": "legacy_needs_individual_review"
+    },
+    "liều": {
+      "target": "料",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "料",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "risk, venture",
+        "reference_occurrences": 50,
+        "example_quoc_ngu": "Trần trần một phận ấp cây đã liều"
+      }
+    },
+    "liễu": {
+      "target": "柳",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "柳",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "willow",
+        "reference_occurrences": 49,
+        "example_quoc_ngu": "Hoa ghen thua thắm, liễu hờn kém xanh"
+      }
+    },
+    "luồn": {
+      "target": "踚",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "踚",
+        "source": "https://hvdic.thivien.net/nom/lu%E1%BB%93n",
+        "sense": "slip through; historical use for weaving through vegetation"
+      }
+    },
+    "là": {
+      "target": "𱺵",
+      "status": "legacy_needs_individual_review"
+    },
+    "lánh": {
+      "target": "伶",
+      "status": "legacy_needs_individual_review"
+    },
+    "lý": {
+      "target": "理",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "理",
+        "source": "https://hvdic.thivien.net/whv/%E7%90%86",
+        "sense": "reason, principle, management; not surname or distance",
+        "reference_occurrences": 0
+      }
+    },
+    "lăn": {
+      "target": "撛",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "撛",
+        "source": "https://hvdic.thivien.net/nom/l%C4%83n",
+        "sense": "roll; lăn lóc"
+      }
+    },
+    "lại": {
+      "target": "吏",
+      "status": "legacy_needs_individual_review"
+    },
+    "lần": {
+      "target": "吝",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "吝",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "occasion, time or occurrence",
+        "reference_occurrences": 83,
+        "example_quoc_ngu": "Cảo thơm lần giở trước đèn"
+      }
+    },
+    "lặng": {
+      "target": "朗",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "朗",
+        "source": "https://hvdic.thivien.net/nom/l%E1%BA%B7ng",
+        "sense": "silent; historical attestation"
+      }
+    },
+    "lộn": {
+      "target": "遁",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "遁",
+        "source": "https://hvdic.thivien.net/nom/l%E1%BB%99n",
+        "sense": "turn over / spin; lộn vòng"
+      }
+    },
+    "lớn": {
+      "target": "𢀲",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𢀲",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "large, grow",
+        "reference_occurrences": 9,
+        "example_quoc_ngu": "Ăn chi cao lớn đẫy đà làm sao"
+      }
+    },
+    "lời": {
+      "target": "𠳒",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠳒",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "words, utterance",
+        "reference_occurrences": 326,
+        "example_quoc_ngu": "Lời rằng bạc mệnh cũng là lời chung"
+      }
+    },
+    "lục": {
+      "target": "磟",
+      "status": "legacy_needs_individual_review"
+    },
+    "muốn": {
+      "target": "悶",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "悶",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "want",
+        "reference_occurrences": 8,
+        "example_quoc_ngu": "Tiếng oan đã muốn vạch trời kêu lên"
+      }
+    },
+    "máu": {
+      "target": "𧖱",
+      "status": "legacy_needs_individual_review"
+    },
+    "máy": {
+      "target": "𣛠",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𣛠",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "machine",
+        "reference_occurrences": 1,
+        "example_quoc_ngu": "“Phải cung rày đã sợ bàn máy cung."
+      }
+    },
+    "mình": {
+      "target": "命",
+      "status": "legacy_needs_individual_review"
+    },
+    "mười": {
+      "target": "𨑮",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𨑮",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "ten",
+        "reference_occurrences": 54,
+        "example_quoc_ngu": "Một người một vẻ, mười phân vẹn mười"
+      }
+    },
+    "mạng": {
+      "target": "命",
+      "status": "legacy_needs_individual_review"
+    },
+    "mất": {
+      "target": "𠅎",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠅎",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "lose",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Rằng: “Quen mất nết đi rồi"
+      }
+    },
+    "mấy": {
+      "target": "某",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "某",
+        "source": "https://hvdic.thivien.net/nom/m%E1%BA%A5y",
+        "sense": "several / how many"
+      }
+    },
+    "mọi": {
+      "target": "每",
+      "status": "legacy_needs_individual_review",
+      "original_note": "每: all/every; dictionary attests this sense."
+    },
+    "một": {
+      "target": "𠬠",
+      "status": "legacy_needs_individual_review"
+    },
+    "mới": {
+      "target": "買",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "買",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "new; recently",
+        "reference_occurrences": 235,
+        "example_quoc_ngu": "Vương Quan mới dẫn gần xa"
+      }
+    },
+    "ngoài": {
+      "target": "外",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "外",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "outside",
+        "reference_occurrences": 95,
+        "example_quoc_ngu": "Thiều quang chín chục đã ngoài sáu mươi"
+      }
+    },
+    "ngày": {
+      "target": "𣈜",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𣈜",
+        "source": "https://hvdic.thivien.net/nom/ng%C3%A0y",
+        "sense": "day; historical attestation"
+      }
+    },
+    "người": {
+      "target": "𠊛",
+      "status": "legacy_needs_individual_review"
+    },
+    "ngắn": {
+      "target": "短",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "短",
+        "source": "https://hvdic.thivien.net/nom/ng%E1%BA%AFn",
+        "sense": "short"
+      }
+    },
+    "ngồi": {
+      "target": "𡎢",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𡎢",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "sit",
+        "reference_occurrences": 21,
+        "example_quoc_ngu": "Sụp ngồi và cáo trước mồ bước ra."
+      }
+    },
+    "ngờ": {
+      "target": "疑",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "疑",
+        "source": "https://hvdic.thivien.net/nom/ng%E1%BB%9D",
+        "sense": "suspect, doubt"
+      }
+    },
+    "ngực": {
+      "target": "臆",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "臆",
+        "source": "https://hvdic.thivien.net/nom/ng%E1%BB%B1c",
+        "sense": "chest; Nôm semantic reading"
+      }
+    },
+    "nhiều": {
+      "target": "𡗉",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𡗉",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "many, much",
+        "reference_occurrences": 44,
+        "example_quoc_ngu": "Ở trong dường có hương bay ít nhiều"
+      }
+    },
+    "nhà": {
+      "target": "茹",
+      "status": "legacy_needs_individual_review"
+    },
+    "nhé": {
+      "target": "唲",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "唲",
+        "source": "https://nomnaviet.com/word/nh%C3%A9",
+        "sense": "sentence-final urging or softening particle; Trần Văn Kiệm"
+      }
+    },
+    "nhìn": {
+      "target": "𥈱",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𥈱",
+        "source": "https://hvdic.thivien.net/nom/nh%C3%ACn",
+        "sense": "look; Tự Đức thánh chế tự học giải nghĩa ca"
+      }
+    },
+    "như": {
+      "target": "如",
+      "status": "legacy_needs_individual_review"
+    },
+    "nhất": {
+      "target": "一",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "一",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "one, first, most",
+        "reference_occurrences": 5,
+        "example_quoc_ngu": "Thì treo giải nhất chi nhường cho ai\"."
+      }
+    },
+    "những": {
+      "target": "仍",
+      "status": "legacy_needs_individual_review"
+    },
+    "nàng": {
+      "target": "娘",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "娘",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "woman; she, especially in literary text",
+        "reference_occurrences": 401,
+        "example_quoc_ngu": "Đạm Tiên nàng ấy xưa là ca nhi"
+      }
+    },
+    "này": {
+      "target": "呢",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "呢",
+        "source": "https://hvdic.thivien.net/nom/n%C3%A0y",
+        "sense": "demonstrative, this"
+      },
+      "policy_decisions": [
+        {
+          "id": "nay-this",
+          "sense": "proximal demonstrative",
+          "preferred": "尼",
+          "current_accepted": true,
+          "current_preferred": false
+        }
+      ]
+    },
+    "nói": {
+      "target": "呐",
+      "status": "legacy_needs_individual_review"
+    },
+    "nước": {
+      "target": "渃",
+      "status": "legacy_needs_individual_review"
+    },
+    "nửa": {
+      "target": "姅",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "姅",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "half",
+        "reference_occurrences": 61,
+        "example_quoc_ngu": "Dầu dầu ngọn cỏ nửa vàng nửa xanh"
+      }
+    },
+    "nữ": {
+      "target": "女",
+      "status": "legacy_needs_individual_review"
+    },
+    "oai": {
+      "target": "威",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "威",
+        "source": "https://hvdic.thivien.net/nom/oai",
+        "sense": "majesty; ra oai"
+      }
+    },
+    "phòng": {
+      "target": "房",
+      "status": "legacy_needs_individual_review",
+      "original_note": "房: room/office sense; prevention sense must use 防 in appropriate expressions."
+    },
+    "phạm": {
+      "target": "犯",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "犯",
+        "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+        "sense": "violate or offend; offender sense; distinguish 範 for scope/model"
+      }
+    },
+    "phần": {
+      "target": "分",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "分",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "part, portion",
+        "reference_occurrences": 26,
+        "example_quoc_ngu": "So bề tài sắc lại là phần hơn"
+      }
+    },
+    "phận": {
+      "target": "分",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "分",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "lot, status, portion",
+        "reference_occurrences": 94,
+        "example_quoc_ngu": "Đau đớn thay phận đàn bà"
+      }
+    },
+    "phắt": {
+      "target": "拂",
+      "status": "legacy_needs_individual_review"
+    },
+    "quyền": {
+      "target": "權",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "權",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "right, authority",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Trong khi ngộ biến tòng quyền biết sao"
+      }
+    },
+    "quái": {
+      "target": "怪",
+      "status": "legacy_needs_individual_review"
+    },
+    "quán": {
+      "target": "館",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "館",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "establishment",
+        "reference_occurrences": 2,
+        "example_quoc_ngu": "Nhẫn từ quán khách lân la"
+      }
+    },
+    "rút": {
+      "target": "𢯰",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𢯰",
+        "source": "https://hvdic.thivien.net/nom/r%C3%BAt",
+        "sense": "draw out; rút gươm"
+      }
+    },
+    "rất": {
+      "target": "慄",
+      "status": "legacy_needs_individual_review"
+    },
+    "rằng": {
+      "target": "浪",
+      "status": "legacy_needs_individual_review"
+    },
+    "rồi": {
+      "target": "耒",
+      "status": "legacy_needs_individual_review"
+    },
+    "soát": {
+      "target": "刷",
+      "status": "legacy_needs_individual_review"
+    },
+    "suýt": {
+      "target": "𠲣",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𠲣",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+        "sense": "nearly, on the point of an unwanted event; Nguyễn Quang Hồng"
+      }
+    },
+    "sáng": {
+      "target": "𤎜",
+      "status": "legacy_needs_individual_review"
+    },
+    "sát": {
+      "target": "察",
+      "status": "legacy_needs_individual_review"
+    },
+    "sót": {
+      "target": "率",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "率",
+        "source": "https://hvdic.thivien.net/nom/s%C3%B3t",
+        "sense": "omit, leave out; historically attested"
+      }
+    },
+    "súng": {
+      "target": "銃",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "銃",
+        "source": "https://hvdic.thivien.net/nom/s%C3%BAng",
+        "sense": "firearm; distinguish flower sense"
+      }
+    },
+    "sầu": {
+      "target": "愁",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "愁",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "sorrow",
+        "reference_occurrences": 60,
+        "example_quoc_ngu": "Sầu tuôn đứt nối, châu sa vắn dài"
+      }
+    },
+    "sẵn": {
+      "target": "産",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "産",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "ready, available",
+        "reference_occurrences": 49,
+        "example_quoc_ngu": "Thông minh vốn sẵn tư trời"
+      }
+    },
+    "sống": {
+      "target": "生",
+      "status": "legacy_needs_individual_review"
+    },
+    "sợ": {
+      "target": "怍",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "怍",
+        "source": "https://hvdic.thivien.net/nom/s%E1%BB%A3",
+        "sense": "fear; Kim Vân Kiều tân truyện"
+      }
+    },
+    "sừng": {
+      "target": "𧤁",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𧤁",
+        "source": "https://hvdic.thivien.net/nom/s%E1%BB%ABng",
+        "sense": "animal horn"
+      }
+    },
+    "tan": {
+      "target": "散",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "散",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "disperse",
+        "reference_occurrences": 57,
+        "example_quoc_ngu": "Tan sương đã thấy bóng người"
+      }
+    },
+    "theo": {
+      "target": "遶",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "遶",
+        "source": "https://hvdic.thivien.net/nom/theo",
+        "sense": "follow"
+      }
+    },
+    "thiếp": {
+      "target": "妾",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "妾",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "literary first-person address; not card",
+        "reference_occurrences": 52,
+        "example_quoc_ngu": "Hãy cho để thiếp bán mình chuộc cha"
+      }
+    },
+    "thành": {
+      "target": "成",
+      "status": "legacy_needs_individual_review"
+    },
+    "thường": {
+      "target": "常",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "常",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "ordinary, frequent",
+        "reference_occurrences": 44,
+        "example_quoc_ngu": "Gia tư nghỉ cũng thường thường bậc trung"
+      }
+    },
+    "thấy": {
+      "target": "𧡊",
+      "status": "legacy_needs_individual_review"
+    },
+    "thật": {
+      "target": "實",
+      "status": "legacy_needs_individual_review",
+      "original_note": "實: real/true, traditional form."
+    },
+    "thực": {
+      "target": "實",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "實",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+        "sense": "real, actual; food uses 食",
+        "reference_occurrences": 1,
+        "example_quoc_ngu": "Giác Duyên thực ý lo lường,"
+      }
+    },
+    "tiếng": {
+      "target": "㗂",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "㗂",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "sound, voice, language",
+        "reference_occurrences": 121,
+        "example_quoc_ngu": "Xa nghe cũng nức tiếng nàng tìm chơi"
+      }
+    },
+    "tiền": {
+      "target": "錢",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "錢",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "money; temporal prefix uses 前",
+        "reference_occurrences": 15,
+        "example_quoc_ngu": "Thoi vàng vó rắc tro tiền giấy bay"
+      }
+    },
+    "toàn": {
+      "target": "全",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "全",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "whole",
+        "reference_occurrences": 1,
+        "example_quoc_ngu": "Bể sâu sóng cả có toàn được vay"
+      }
+    },
+    "trong": {
+      "target": "𥪝",
+      "status": "legacy_needs_individual_review"
+    },
+    "truyện": {
+      "target": "傳",
+      "status": "legacy_needs_individual_review"
+    },
+    "tránh": {
+      "target": "另",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "另",
+        "source": "https://nomnaviet.com/word/tr%C3%A1nh",
+        "sense": "avoid, evade"
+      }
+    },
+    "trình": {
+      "target": "程",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "程",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "course, process; submit uses 呈",
+        "reference_occurrences": 4,
+        "example_quoc_ngu": "Công trình kể biết mấy mươi"
+      }
+    },
+    "trôi": {
+      "target": "㵢",
+      "status": "legacy_needs_individual_review"
+    },
+    "trước": {
+      "target": "略",
+      "status": "legacy_needs_individual_review"
+    },
+    "trường": {
+      "target": "場",
+      "status": "legacy_needs_individual_review"
+    },
+    "trần": {
+      "target": "塵",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "塵",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "dust, mortal world; surname 陳",
+        "reference_occurrences": 39,
+        "example_quoc_ngu": "Trong trần mấy mặt làng chơi"
+      }
+    },
+    "trời": {
+      "target": "𡗶",
+      "status": "legacy_needs_individual_review"
+    },
+    "trực": {
+      "target": "直",
+      "status": "legacy_needs_individual_review"
+    },
+    "tuổi": {
+      "target": "歲",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "歲",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "age, years",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Từ phen đá biết tuổi vàng"
+      }
+    },
+    "tài": {
+      "target": "才",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "才",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "talent; wealth uses 財",
+        "reference_occurrences": 68,
+        "example_quoc_ngu": "Chữ tài chữ mệnh khéo là ghét nhau"
+      }
+    },
+    "tác": {
+      "target": "作",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "作",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "make, act",
+        "reference_occurrences": 6,
+        "example_quoc_ngu": "Giờ sao tan tác như hoa giữa đường"
+      }
+    },
+    "tìm": {
+      "target": "尋",
+      "status": "legacy_needs_individual_review"
+    },
+    "tích": {
+      "target": "跡",
+      "status": "legacy_needs_individual_review"
+    },
+    "tính": {
+      "target": "性",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "性",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "nature, disposition; arithmetic and intention unresolved",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Văn chương nết đất, thông minh tính trời"
+      }
+    },
+    "tôi": {
+      "target": "碎",
+      "status": "legacy_needs_individual_review"
+    },
+    "tường": {
+      "target": "墻",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "墻",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "wall; know in detail uses 詳",
+        "reference_occurrences": 39,
+        "example_quoc_ngu": "Tường đông ong bướm đi về mặc ai"
+      }
+    },
+    "tảng": {
+      "target": "磉",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "磉",
+        "source": "https://hvdic.thivien.net/nom/t%E1%BA%A3ng",
+        "sense": "large stone; đá tảng"
+      }
+    },
+    "tập": {
+      "target": "習",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "習",
+        "source": "https://hvdic.thivien.net/whv/%E7%BF%92",
+        "sense": "practice; collection uses 集",
+        "reference_occurrences": 0
+      }
+    },
+    "tỉnh": {
+      "target": "醒",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "醒",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "awake; province uses 省",
+        "reference_occurrences": 34,
+        "example_quoc_ngu": "Chập chờn cơn tỉnh cơn mê"
+      }
+    },
+    "tỏa": {
+      "target": "鎖",
+      "status": "legacy_needs_individual_review"
+    },
+    "tốc": {
+      "target": "速",
+      "status": "legacy_needs_individual_review"
+    },
+    "tối": {
+      "target": "𣋁",
+      "status": "legacy_needs_individual_review"
+    },
+    "từng": {
+      "target": "層",
+      "status": "legacy_needs_individual_review"
+    },
+    "việc": {
+      "target": "役",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "役",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "work, task",
+        "reference_occurrences": 10,
+        "example_quoc_ngu": "Từ rằng việc ấy để cho mặc nàng"
+      }
+    },
+    "viện": {
+      "target": "院",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "院",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "institution",
+        "reference_occurrences": 10,
+        "example_quoc_ngu": "Chàng về viện sách nàng dời lầu trang"
+      }
+    },
+    "việt": {
+      "target": "越",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "越",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "Vietnam, surpass",
+        "reference_occurrences": 12,
+        "example_quoc_ngu": "Là nhà Ngô Việt thương gia"
+      }
+    },
+    "và": {
+      "target": "吧",
+      "status": "legacy_needs_individual_review"
+    },
+    "vì": {
+      "target": "爲",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "爲",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "because; for",
+        "reference_occurrences": 55,
+        "example_quoc_ngu": "Vì hoa nên phải đánh đường tìm hoa"
+      },
+      "policy_decisions": [
+        {
+          "id": "vi-because",
+          "sense": "cause, reason, purpose",
+          "preferred": "爲",
+          "current_accepted": true,
+          "current_preferred": true
+        }
+      ]
+    },
+    "vẫn": {
+      "target": "吻",
+      "status": "legacy_needs_individual_review"
+    },
+    "vật": {
+      "target": "物",
+      "status": "legacy_needs_individual_review"
+    },
+    "vừa": {
+      "target": "𣃣",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𣃣",
+        "source": "https://hvdic.thivien.net/nom/v%E1%BB%ABa",
+        "sense": "just; simultaneous action; attested in vừa bước vừa nhìn"
+      }
+    },
+    "vực": {
+      "target": "域",
+      "status": "legacy_needs_individual_review"
+    },
+    "xuân": {
+      "target": "春",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "春",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "spring",
+        "reference_occurrences": 111,
+        "example_quoc_ngu": "Làn thu thuỷ, nét xuân sơn"
+      }
+    },
+    "xuống": {
+      "target": "𫴋",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𫴋",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "descend, down",
+        "reference_occurrences": 39,
+        "example_quoc_ngu": "Khéo thay thác xuống làm ma không chồng"
+      }
+    },
+    "xót": {
+      "target": "㤕",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "㤕",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "pity, feel pain",
+        "reference_occurrences": 61,
+        "example_quoc_ngu": "Nặng lòng xót liễu vì hoa"
+      }
+    },
+    "án": {
+      "target": "案",
+      "status": "legacy_needs_individual_review"
+    },
+    "điều": {
+      "target": "調",
+      "status": "legacy_needs_individual_review"
+    },
+    "điểm": {
+      "target": "點",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "點",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "point",
+        "reference_occurrences": 17,
+        "example_quoc_ngu": "Cành lê trắng điểm một vài bông hoa"
+      }
+    },
+    "đoạn": {
+      "target": "段",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "段",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "section; sever uses 斷",
+        "reference_occurrences": 6,
+        "example_quoc_ngu": "Ôm lòng đòi đoạn xa gần"
+      }
+    },
+    "đuổi": {
+      "target": "𨘗",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𨘗",
+        "source": "https://hvdic.thivien.net/nom/%C4%91u%E1%BB%95i",
+        "sense": "pursue / chase"
+      }
+    },
+    "đà": {
+      "target": "它",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "它",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "archaic aspect particle; not surname or place",
+        "reference_occurrences": 60,
+        "example_quoc_ngu": "Khách đà xuống ngựa tới nơi tự tình"
+      }
+    },
+    "đàn": {
+      "target": "彈",
+      "status": "legacy_needs_individual_review",
+      "original_note": "彈: traditional variant of 弹, attested in the sense of a class/group in đàn ông; provisional outside compounds."
+    },
+    "đành": {
+      "target": "仃",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "仃",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "resign oneself",
+        "reference_occurrences": 28,
+        "example_quoc_ngu": "Sắc đành đòi một, tài đành hoạ hai"
+      }
+    },
+    "đào": {
+      "target": "桃",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "桃",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "peach; training uses 陶, digging 掏",
+        "reference_occurrences": 67,
+        "example_quoc_ngu": "Đào nguyên lạc lối đâu mà đến đây"
+      }
+    },
+    "đáng": {
+      "target": "當",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "當",
+        "source": "https://hvdic.thivien.net/nom/%C4%91%C3%A1ng",
+        "sense": "deserving / worth"
+      }
+    },
+    "đã": {
+      "target": "㐌",
+      "status": "legacy_needs_individual_review"
+    },
+    "đình": {
+      "target": "庭",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "庭",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "family, courtyard; not pavilion 亭 or court 廷",
+        "reference_occurrences": 13,
+        "example_quoc_ngu": "Dâu con trong đạo gia đình"
+      }
+    },
+    "đòi": {
+      "target": "𠾕",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠾕",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "demand",
+        "reference_occurrences": 22,
+        "example_quoc_ngu": "Sắc đành đòi một, tài đành hoạ hai"
+      }
+    },
+    "đùa": {
+      "target": "嘟",
+      "status": "legacy_needs_individual_review",
+      "original_note": "嘟: joking/playful sense in Hồ Lê; not the pushing/scooping sense 摳."
+    },
+    "đường": {
+      "target": "塘",
+      "status": "legacy_needs_individual_review"
+    },
+    "được": {
+      "target": "特",
+      "status": "legacy_needs_individual_review"
+    },
+    "đại": {
+      "target": "大",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "大",
+        "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+        "sense": "large; also the adverbial reading in làm đại in CHNC; distinguish 代 for era/substitution"
+      }
+    },
+    "đạn": {
+      "target": "彈",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "彈",
+        "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n",
+        "sense": "projectile"
+      }
+    },
+    "đạp": {
+      "target": "踏",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "踏",
+        "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1p",
+        "sense": "tread, trample"
+      }
+    },
+    "đất": {
+      "target": "坦",
+      "status": "legacy_needs_individual_review"
+    },
+    "đấu": {
+      "target": "鬥",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "鬥",
+        "source": "https://hvdic.thivien.net/whv/%E9%AC%A5",
+        "sense": "fight; measure uses 斗",
+        "reference_occurrences": 0
+      }
+    },
+    "đầu": {
+      "target": "頭",
+      "status": "legacy_needs_individual_review"
+    },
+    "đầy": {
+      "target": "𣹓",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𣹓",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "full",
+        "reference_occurrences": 25,
+        "example_quoc_ngu": "Khuôn trăng đầy đặn, nét ngài nở nang"
+      }
+    },
+    "đến": {
+      "target": "旦",
+      "status": "legacy_needs_individual_review"
+    },
+    "đều": {
+      "target": "調",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "調",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "all, evenly",
+        "reference_occurrences": 11,
+        "example_quoc_ngu": "Mặt nhìn ai nấy đều kinh"
+      }
+    },
+    "đồn": {
+      "target": "屯",
+      "status": "legacy_needs_individual_review"
+    },
+    "đồng": {
+      "target": "同",
+      "status": "legacy_needs_individual_review"
+    },
+    "đổi": {
+      "target": "𢬭",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𢬭",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "change, exchange",
+        "reference_occurrences": 20,
+        "example_quoc_ngu": "Với cành thoa ấy tức thì đổi trao"
+      }
+    },
+    "đứa": {
+      "target": "𠀲",
+      "status": "prior_historical_attestation",
+      "original_evidence": {
+        "target": "𠀲",
+        "source": "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Kiều_Oánh_Mậu_1902)",
+        "sense": "child, person classifier",
+        "reference_occurrences": 7,
+        "example_quoc_ngu": "Vẫn là một đứa phong tình đã quen"
+      }
+    },
+    "đứng": {
+      "target": "𥪸",
+      "status": "prior_dictionary_or_source_recorded",
+      "original_evidence": {
+        "target": "𥪸",
+        "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BB%A9ng",
+        "sense": "stand; historical attestation"
+      }
+    },
+    "ấy": {
+      "target": "倚",
+      "status": "legacy_needs_individual_review"
+    }
+  },
+  "compounds": {
+    "anh hùng": {
+      "target": "英雄",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "英雄",
+        "source": "https://hvdic.thivien.net/whv/%E8%8B%B1%E9%9B%84",
+        "sense": "hero"
+      }
+    },
+    "buổi sáng": {
+      "target": "𣇜𤎜",
+      "status": "legacy_needs_individual_review"
+    },
+    "bài viết": {
+      "target": "排曰",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "排曰",
+        "sources": [
+          "https://hvdic.thivien.net/nom/b%C3%A0i",
+          "https://hvdic.thivien.net/nom/vi%E1%BA%BFt"
+        ],
+        "sense": "written article; component-based modern composition"
+      }
+    },
+    "bài vị": {
+      "target": "牌位",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "牌位",
+        "source": "https://hvdic.thivien.net/hv/b%C3%A0i%20v%E1%BB%8B",
+        "sense": "ancestral or memorial tablet; not 排"
+      }
+    },
+    "bán hàng": {
+      "target": "𧸝行",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "𧸝行",
+        "sources": [
+          "https://hvdic.thivien.net/wnom/%F0%A7%B8%9D",
+          "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)"
+        ],
+        "sense": "sell goods"
+      }
+    },
+    "bán kính": {
+      "target": "半徑",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "半徑",
+        "source": "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%BE%91",
+        "sense": "radius"
+      }
+    },
+    "bán đảo": {
+      "target": "半島",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "半島",
+        "source": "https://hvdic.thivien.net/whv/%E5%8D%8A%E5%B3%B6",
+        "sense": "peninsula"
+      }
+    },
+    "bình luận": {
+      "target": "評論",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "評論",
+        "source": "https://hvdic.thivien.net/whv/%E8%A9%95%E8%AB%96",
+        "sense": "commentary"
+      }
+    },
+    "bình phong": {
+      "target": "屏風",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "屏風",
+        "source": "https://hvdic.thivien.net/whv/%E5%B1%8F%E9%A2%A8",
+        "sense": "folding screen"
+      }
+    },
+    "bình thường": {
+      "target": "平常",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "平常",
+        "source": "https://hvdic.thivien.net/hv/b%C3%ACnh%20th%C6%B0%E1%BB%9Dng",
+        "sense": "normal, ordinary"
+      }
+    },
+    "bình đẳng": {
+      "target": "平等",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "平等",
+        "source": "https://hvdic.thivien.net/hv/b%C3%ACnh%20%C4%91%E1%BA%B3ng",
+        "sense": "equality"
+      }
+    },
+    "bảo hiểm": {
+      "target": "保險",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "保險",
+        "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E9%9A%AA",
+        "sense": "insurance"
+      }
+    },
+    "bảo hộ": {
+      "target": "保護",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "保護",
+        "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%AD%B7",
+        "sense": "protect"
+      }
+    },
+    "bảo tồn": {
+      "target": "保存",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "保存",
+        "source": "https://hvdic.thivien.net/hv/b%E1%BA%A3o%20t%E1%BB%93n",
+        "sense": "preserve; confirmed existing rule"
+      }
+    },
+    "bảo vật": {
+      "target": "寶物",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "寶物",
+        "source": "https://hvdic.thivien.net/hv/b%E1%BA%A3o%20v%E1%BA%ADt",
+        "sense": "treasure"
+      }
+    },
+    "bảo vệ": {
+      "target": "保衛",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "保衛",
+        "source": "https://hvdic.thivien.net/whv/%E4%BF%9D%E8%A1%9B",
+        "sense": "protect, defend"
+      }
+    },
+    "bắn hụt": {
+      "target": "𡭉紇",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "𡭉紇",
+        "sources": [
+          "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+          "https://nomnaviet.com/word/h%E1%BB%A5t"
+        ],
+        "sense": "miss a shot; assembled from attested component readings"
+      }
+    },
+    "bắn súng": {
+      "target": "𡭉銃",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "𡭉銃",
+        "sources": [
+          "https://hvdic.thivien.net/nom/b%E1%BA%AFn",
+          "https://hvdic.thivien.net/nom/s%C3%BAng"
+        ],
+        "sense": "shoot; composed from historically supported characters"
+      }
+    },
+    "cao tốc": {
+      "target": "高速",
+      "status": "legacy_needs_individual_review"
+    },
+    "chuẩn bị": {
+      "target": "準備",
+      "status": "legacy_needs_individual_review"
+    },
+    "chào mọi người": {
+      "target": "嘲每𠊛",
+      "status": "legacy_needs_individual_review"
+    },
+    "chính xác": {
+      "target": "正確",
+      "status": "legacy_needs_individual_review"
+    },
+    "chương trình": {
+      "target": "章程",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "章程",
+        "source": "https://hvdic.thivien.net/whv/%E7%AB%A0%E7%A8%8B",
+        "sense": "program, plan"
+      }
+    },
+    "cung cấp": {
+      "target": "供給",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "供給",
+        "source": "https://hvdic.thivien.net/whv/%E4%BE%9B%E7%B5%A6",
+        "sense": "supply"
+      }
+    },
+    "các bạn": {
+      "target": "各伴",
+      "status": "legacy_needs_individual_review"
+    },
+    "cái sừng": {
+      "target": "丐𧤁",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "丐𧤁",
+        "sources": [
+          "https://hvdic.thivien.net/nom/s%E1%BB%ABng",
+          "https://hvdic.thivien.net/nom/c%C3%A1i"
+        ],
+        "sense": "horn; dictionary example for sừng"
+      }
+    },
+    "công cộng": {
+      "target": "公共",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "公共",
+        "source": "https://hvdic.thivien.net/hv/c%C3%B4ng%20c%E1%BB%99ng",
+        "sense": "public/common; preserve contrast with attack sense"
+      }
+    },
+    "công kích": {
+      "target": "攻擊",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "攻擊",
+        "source": "https://hvdic.thivien.net/hv/c%C3%B4ng%20k%C3%ADch",
+        "sense": "attack"
+      }
+    },
+    "công trình": {
+      "target": "工程",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "工程",
+        "source": "https://hvdic.thivien.net/whv/%E5%B7%A5%E7%A8%8B",
+        "sense": "construction, work"
+      }
+    },
+    "cơ quan": {
+      "target": "機關",
+      "status": "legacy_needs_individual_review"
+    },
+    "cảnh sát": {
+      "target": "警察",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "警察",
+        "source": "https://hvdic.thivien.net/hv/c%E1%BA%A3nh%20s%C3%A1t",
+        "sense": "police; confirmed existing rule"
+      }
+    },
+    "cảnh sát bang": {
+      "target": "警察邦",
+      "status": "legacy_needs_individual_review"
+    },
+    "cảnh sát trưởng": {
+      "target": "警察長",
+      "status": "legacy_needs_individual_review"
+    },
+    "cảnh sát viên": {
+      "target": "警察員",
+      "status": "legacy_needs_individual_review"
+    },
+    "cấp cứu": {
+      "target": "急救",
+      "status": "legacy_needs_individual_review"
+    },
+    "cầu cứu": {
+      "target": "求救",
+      "status": "legacy_needs_individual_review"
+    },
+    "cổ tích": {
+      "target": "古跡",
+      "status": "legacy_needs_individual_review"
+    },
+    "cổ đại": {
+      "target": "古代",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "古代",
+        "source": "https://hvdic.thivien.net/hv/c%E1%BB%95%20%C4%91%E1%BA%A1i",
+        "sense": "ancient times; 代 era"
+      }
+    },
+    "dường như": {
+      "target": "羕如",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "羕如",
+        "sources": [
+          "https://hvdic.thivien.net/nom/d%C6%B0%E1%BB%9Dng",
+          "https://hvdic.thivien.net/nom/nh%C6%B0"
+        ],
+        "sense": "seemingly; entry for 羕 explicitly includes dường như"
+      }
+    },
+    "dừng lại": {
+      "target": "停吏",
+      "status": "legacy_needs_individual_review"
+    },
+    "ghép thành": {
+      "target": "夾成",
+      "status": "legacy_needs_individual_review"
+    },
+    "gia đình": {
+      "target": "家庭",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "家庭",
+        "source": "https://hvdic.thivien.net/hv/gia%20%C4%91%C3%ACnh",
+        "sense": "family"
+      }
+    },
+    "giai đoạn": {
+      "target": "階段",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "階段",
+        "source": "https://hvdic.thivien.net/whv/%E9%9A%8E%E6%AE%B5",
+        "sense": "stage, phase"
+      }
+    },
+    "giải quyết": {
+      "target": "解決",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "解決",
+        "source": "https://hvdic.thivien.net/hv/gi%E1%BA%A3i%20quy%E1%BA%BFt",
+        "sense": "resolve"
+      }
+    },
+    "gạt phắt": {
+      "target": "拔拂",
+      "status": "legacy_needs_individual_review"
+    },
+    "gầm gừ": {
+      "target": "㖗㖵",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "㖗㖵",
+        "sources": [
+          "https://hvdic.thivien.net/nom/g%E1%BA%A7m",
+          "https://hvdic.thivien.net/nom/g%E1%BB%AB"
+        ],
+        "sense": "growl; dictionary example for gừ"
+      }
+    },
+    "hi vọng": {
+      "target": "希望",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "希望",
+        "source": "https://hvdic.thivien.net/hv/hy%20v%E1%BB%8Dng",
+        "sense": "hope; alternate spelling"
+      }
+    },
+    "hiện trường": {
+      "target": "現場",
+      "status": "legacy_needs_individual_review"
+    },
+    "hoa súng": {
+      "target": "花茺",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "花茺",
+        "sources": [
+          "https://hvdic.thivien.net/nom/s%C3%BAng",
+          "https://hvdic.thivien.net/hv/hoa"
+        ],
+        "sense": "water lily; protect flower sense against firearm default"
+      }
+    },
+    "hoa đào": {
+      "target": "花桃",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "花桃",
+        "sources": [
+          "https://vi.wikisource.org/wiki/Truyện_Kiều_(bản_Duy_Minh_Thị_1872)",
+          "https://hvdic.thivien.net/whv/%E8%8A%B1"
+        ],
+        "sense": "peach blossom"
+      }
+    },
+    "hy vọng": {
+      "target": "希望",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "希望",
+        "source": "https://hvdic.thivien.net/hv/hy%20v%E1%BB%8Dng",
+        "sense": "hope"
+      }
+    },
+    "hình thức": {
+      "target": "形式",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "形式",
+        "source": "https://hvdic.thivien.net/whv/%E5%BD%A2%E5%BC%8F",
+        "sense": "form"
+      }
+    },
+    "học sinh": {
+      "target": "學生",
+      "status": "legacy_needs_individual_review"
+    },
+    "khu vực": {
+      "target": "區域",
+      "status": "legacy_needs_individual_review"
+    },
+    "khẳng định": {
+      "target": "肯定",
+      "status": "legacy_needs_individual_review"
+    },
+    "kinh doanh": {
+      "target": "經營",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "經營",
+        "source": "https://hvdic.thivien.net/hv/kinh%20doanh",
+        "sense": "business activity"
+      }
+    },
+    "kinh nghiệm": {
+      "target": "經驗",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "經驗",
+        "source": "https://hvdic.thivien.net/whv/%E7%B6%93%E9%A9%97",
+        "sense": "experience"
+      }
+    },
+    "kinh tế": {
+      "target": "經濟",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "經濟",
+        "source": "https://hvdic.thivien.net/wpy/%E7%B6%93%E6%BF%9F",
+        "sense": "economy"
+      }
+    },
+    "kiểm lâm": {
+      "target": "檢林",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "檢林",
+        "source": "https://hvdic.thivien.net/hv/ki%E1%BB%83m%20l%C3%A2m",
+        "sense": "forest inspection / ranger"
+      }
+    },
+    "kì lân": {
+      "target": "麒麟",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "麒麟",
+        "source": "https://hvdic.thivien.net/whv/%E9%BA%92%E9%BA%9F",
+        "sense": "mythical creature; alternate Quốc Ngữ spelling"
+      }
+    },
+    "kì quái": {
+      "target": "奇怪",
+      "status": "legacy_needs_individual_review"
+    },
+    "kỳ lân": {
+      "target": "麒麟",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "麒麟",
+        "source": "https://hvdic.thivien.net/whv/%E9%BA%92%E9%BA%9F",
+        "sense": "mythical creature; confirmed existing rule"
+      }
+    },
+    "kỳ quái": {
+      "target": "奇怪",
+      "status": "legacy_needs_individual_review"
+    },
+    "liên lạc": {
+      "target": "聯絡",
+      "status": "legacy_needs_individual_review"
+    },
+    "làm đại": {
+      "target": "𫜵大",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "𫜵大",
+        "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+        "sense": "do casually or without care; CHNC standardized compound"
+      }
+    },
+    "lập tức": {
+      "target": "立即",
+      "status": "legacy_needs_individual_review"
+    },
+    "lục soát": {
+      "target": "磟刷",
+      "status": "legacy_needs_individual_review"
+    },
+    "mọi người": {
+      "target": "每𠊛",
+      "status": "legacy_needs_individual_review"
+    },
+    "một con": {
+      "target": "𠬠𡥵",
+      "status": "legacy_needs_individual_review"
+    },
+    "một người": {
+      "target": "𠬠𠊛",
+      "status": "legacy_needs_individual_review"
+    },
+    "nhiệm vụ": {
+      "target": "任務",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "任務",
+        "source": "https://hvdic.thivien.net/hv/nhi%E1%BB%87m%20v%E1%BB%A5",
+        "sense": "duty"
+      }
+    },
+    "nhân viên": {
+      "target": "人員",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "人員",
+        "source": "https://hvdic.thivien.net/hv/nh%C3%A2n%20vi%C3%AAn",
+        "sense": "personnel; confirmed existing rule"
+      }
+    },
+    "nói đùa": {
+      "target": "呐嘟",
+      "status": "legacy_needs_individual_review"
+    },
+    "phong tỏa": {
+      "target": "封鎖",
+      "status": "legacy_needs_individual_review"
+    },
+    "phát hiện": {
+      "target": "發現",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "發現",
+        "source": "https://hvdic.thivien.net/hv/ph%C3%A1t%20hi%E1%BB%87n",
+        "sense": "discover; confirmed existing rule"
+      }
+    },
+    "phòng cảnh sát": {
+      "target": "房警察",
+      "status": "legacy_needs_individual_review"
+    },
+    "phạm vi": {
+      "target": "範圍",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "範圍",
+        "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+        "sense": "extent or scope; not 犯"
+      }
+    },
+    "phụ mẫu": {
+      "target": "父母",
+      "status": "legacy_needs_individual_review"
+    },
+    "phụ nữ": {
+      "target": "婦女",
+      "status": "legacy_needs_individual_review"
+    },
+    "phụ trách": {
+      "target": "負責",
+      "status": "legacy_needs_individual_review"
+    },
+    "quyết định": {
+      "target": "決定",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "決定",
+        "source": "https://hvdic.thivien.net/hv/quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh",
+        "sense": "decision"
+      }
+    },
+    "quá trình": {
+      "target": "過程",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "過程",
+        "source": "https://hvdic.thivien.net/whv/%E9%81%8E%E7%A8%8B",
+        "sense": "process"
+      }
+    },
+    "quốc gia": {
+      "target": "國家",
+      "status": "legacy_needs_individual_review"
+    },
+    "sai sót": {
+      "target": "差率",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "差率",
+        "sources": [
+          "https://hvdic.thivien.net/nom/sai",
+          "https://hvdic.thivien.net/nom/s%C3%B3t"
+        ],
+        "sense": "error or omission, component-based modern composition"
+      }
+    },
+    "suýt chết": {
+      "target": "𠲣𣩂",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "𠲣𣩂",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+        "sense": "nearly die; historical dictionary example"
+      }
+    },
+    "suýt nữa": {
+      "target": "𠲣女",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "𠲣女",
+        "source": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%B2%A3&radicalNum=30&strokeCt=6&uiLang=en",
+        "sense": "almost; historical dictionary example"
+      }
+    },
+    "súng ngắn": {
+      "target": "銃短",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "銃短",
+        "sources": [
+          "https://hvdic.thivien.net/nom/s%C3%BAng",
+          "https://hvdic.thivien.net/nom/ng%E1%BA%AFn"
+        ],
+        "sense": "handgun; modern composition of documented readings"
+      }
+    },
+    "sự thật": {
+      "target": "事實",
+      "status": "legacy_needs_individual_review"
+    },
+    "thiên nhiên": {
+      "target": "天然",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "天然",
+        "source": "https://hvdic.thivien.net/hv/thi%C3%AAn%20nhi%C3%AAn",
+        "sense": "nature; confirmed existing rule"
+      }
+    },
+    "thái bình": {
+      "target": "太平",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "太平",
+        "source": "https://hvdic.thivien.net/whv/%E5%A4%AA%E5%B9%B3",
+        "sense": "peace"
+      }
+    },
+    "thái độ": {
+      "target": "態度",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "態度",
+        "source": "https://hvdic.thivien.net/whv/%E6%85%8B%E5%BA%A6",
+        "sense": "attitude"
+      }
+    },
+    "thập niên": {
+      "target": "十年",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "十年",
+        "source": "https://thuvienhactrang.vn/uploads/T%C3%A0i%20li%E1%BB%87u/T%C3%A0i%20li%E1%BB%87u%20kh%C3%A1c/Van%20Uyen%2015-16.pdf#page=81",
+        "sense": "decade; explicitly glossed in Huệ Khải, Văn Uyển 15–16"
+      }
+    },
+    "thủ phạm": {
+      "target": "首犯",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "首犯",
+        "source": "https://hvdic.thivien.net/hv/th%E1%BB%A7%20ph%E1%BA%A1m",
+        "sense": "culprit, principal offender"
+      }
+    },
+    "thực hiện": {
+      "target": "實現",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "實現",
+        "source": "https://hvdic.thivien.net/whv/%E5%AF%A6%E7%8F%BE",
+        "sense": "implement"
+      }
+    },
+    "thực phẩm": {
+      "target": "食品",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "食品",
+        "source": "https://hvdic.thivien.net/whv/%E9%A3%9F%E5%93%81",
+        "sense": "food products"
+      }
+    },
+    "thực tế": {
+      "target": "實際",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "實際",
+        "source": "https://hvdic.thivien.net/hv/th%E1%BB%B1c%20t%E1%BA%BF",
+        "sense": "reality"
+      }
+    },
+    "tiến công": {
+      "target": "進攻",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "進攻",
+        "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+        "sense": "attack, advance"
+      }
+    },
+    "tiếp tục": {
+      "target": "接續",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "接續",
+        "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFp%20t%E1%BB%A5c",
+        "sense": "continue"
+      }
+    },
+    "tiền bối": {
+      "target": "前輩",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "前輩",
+        "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E8%BC%A9",
+        "sense": "senior or predecessor"
+      }
+    },
+    "tiền nhân": {
+      "target": "前人",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "前人",
+        "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E4%BA%BA",
+        "sense": "predecessor"
+      }
+    },
+    "tiền sử": {
+      "target": "前史",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "前史",
+        "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E5%8F%B2",
+        "sense": "prehistory"
+      }
+    },
+    "tiền đề": {
+      "target": "前提",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "前提",
+        "source": "https://hvdic.thivien.net/whv/%E5%89%8D%E6%8F%90",
+        "sense": "premise"
+      }
+    },
+    "truyện cổ tích": {
+      "target": "傳古跡",
+      "status": "legacy_needs_individual_review"
+    },
+    "tránh xa": {
+      "target": "另車",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "另車",
+        "sources": [
+          "https://nomnaviet.com/word/tr%C3%A1nh",
+          "https://hvdic.thivien.net/nom/xa"
+        ],
+        "sense": "stay away; 車 is attested for xa meaning far, not just vehicle"
+      }
+    },
+    "trình độ": {
+      "target": "程度",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "程度",
+        "source": "https://hvdic.thivien.net/hv/tr%C3%ACnh%20%C4%91%E1%BB%99",
+        "sense": "level, degree"
+      }
+    },
+    "trường hợp": {
+      "target": "場合",
+      "status": "legacy_needs_individual_review"
+    },
+    "tài chính": {
+      "target": "財政",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "財政",
+        "source": "https://hvdic.thivien.net/whv/%E8%B2%A1%E6%94%BF",
+        "sense": "finance"
+      }
+    },
+    "tài sản": {
+      "target": "財產",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "財產",
+        "source": "https://hvdic.thivien.net/whv/%E8%B2%A1%E7%94%A2",
+        "sense": "assets"
+      }
+    },
+    "tính chất": {
+      "target": "性質",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "性質",
+        "source": "https://hvdic.thivien.net/whv/%E6%80%A7%E8%B3%AA",
+        "sense": "property, nature"
+      }
+    },
+    "tính tình": {
+      "target": "性情",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "性情",
+        "source": "https://hvdic.thivien.net/hv/t%C3%ADnh%20t%C3%ACnh",
+        "sense": "temperament"
+      }
+    },
+    "tôi là": {
+      "target": "碎𱺵",
+      "status": "legacy_needs_individual_review"
+    },
+    "tương tự": {
+      "target": "相似",
+      "status": "legacy_needs_individual_review"
+    },
+    "tấn công": {
+      "target": "進攻",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "進攻",
+        "source": "https://hvdic.thivien.net/hv/ti%E1%BA%BFn%20c%C3%B4ng",
+        "sense": "attack; dictionary explicitly records the variant reading tấn công"
+      }
+    },
+    "tấn táng": {
+      "target": "殯葬",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "殯葬",
+        "source": "https://www.hanzi.live/hanvi/li%E1%BB%87m",
+        "sense": "funeral/burial sense; preserve contrast with tấn công"
+      }
+    },
+    "tỉnh thành": {
+      "target": "省城",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "省城",
+        "source": "https://hvdic.thivien.net/whv/%E7%9C%81%E5%9F%8E",
+        "sense": "provincial city"
+      }
+    },
+    "tổ chức": {
+      "target": "組織",
+      "status": "legacy_needs_individual_review"
+    },
+    "tội phạm": {
+      "target": "罪犯",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "罪犯",
+        "source": "https://nomnaviet.com/word/ph%E1%BA%A1m",
+        "sense": "offender/crime"
+      }
+    },
+    "vi phạm": {
+      "target": "違犯",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "違犯",
+        "source": "https://hvdic.thivien.net/hv/vi%20ph%E1%BA%A1m",
+        "sense": "violate"
+      }
+    },
+    "viên đạn": {
+      "target": "員彈",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "員彈",
+        "sources": [
+          "https://hvdic.thivien.net/hv/vi%C3%AAn",
+          "https://hvdic.thivien.net/nom/%C4%91%E1%BA%A1n"
+        ],
+        "sense": "bullet; modern composition"
+      }
+    },
+    "việt nam": {
+      "target": "越南",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "越南",
+        "source": "https://hvdic.thivien.net/hv/vi%E1%BB%87t%20nam",
+        "sense": "Vietnam"
+      }
+    },
+    "văn phòng": {
+      "target": "文房",
+      "status": "legacy_needs_individual_review"
+    },
+    "xâm phạm": {
+      "target": "侵犯",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "侵犯",
+        "source": "https://hvdic.thivien.net/hv/x%C3%A2m%20ph%E1%BA%A1m",
+        "sense": "infringe"
+      }
+    },
+    "án mạng": {
+      "target": "案命",
+      "status": "legacy_needs_individual_review"
+    },
+    "điều tra": {
+      "target": "調查",
+      "status": "legacy_needs_individual_review"
+    },
+    "đoạn trường": {
+      "target": "斷腸",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "斷腸",
+        "source": "https://hvdic.thivien.net/hv/%C4%91o%E1%BA%A1n%20tr%C6%B0%E1%BB%9Dng",
+        "sense": "heart-rending grief"
+      }
+    },
+    "đàn ông": {
+      "target": "彈翁",
+      "status": "legacy_needs_individual_review"
+    },
+    "đào tạo": {
+      "target": "陶造",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "陶造",
+        "source": "https://hvdic.thivien.net/whv/%E9%99%B6%E9%80%A0",
+        "sense": "train, educate"
+      }
+    },
+    "đâm hụt": {
+      "target": "𠜭紇",
+      "status": "provisional_composition",
+      "original_evidence": {
+        "target": "𠜭紇",
+        "sources": [
+          "https://hvdic.thivien.net/nom/%C4%91%C3%A2m",
+          "https://nomnaviet.com/word/h%E1%BB%A5t"
+        ],
+        "sense": "miss while stabbing or thrusting; composed from documented readings"
+      }
+    },
+    "đã từng": {
+      "target": "㐌曾",
+      "status": "legacy_needs_individual_review"
+    },
+    "đường cao tốc": {
+      "target": "塘高速",
+      "status": "legacy_needs_individual_review"
+    },
+    "đường đất": {
+      "target": "塘坦",
+      "status": "legacy_needs_individual_review"
+    },
+    "đại diện": {
+      "target": "代面",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "代面",
+        "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BA%A1i%20di%E1%BB%87n",
+        "sense": "represent, act on behalf of"
+      }
+    },
+    "đại học": {
+      "target": "大學",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "大學",
+        "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+        "sense": "university; CHNC standardized compound"
+      }
+    },
+    "đại khái": {
+      "target": "大概",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "大概",
+        "source": "https://www.hannom-rcv.org/Lookup-CHNC.html?uiLang=vi",
+        "sense": "roughly, in general; CHNC standardized compound"
+      }
+    },
+    "đầu hàng": {
+      "target": "投降",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "投降",
+        "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BA%A7u%20h%C3%A0ng",
+        "sense": "surrender"
+      }
+    },
+    "đề bài": {
+      "target": "題排",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "題排",
+        "source": "https://hvdic.thivien.net/nom/b%C3%A0i",
+        "sense": "topic of a composition/exercise; cited historical usage"
+      }
+    },
+    "địa phương": {
+      "target": "地方",
+      "status": "legacy_needs_individual_review"
+    },
+    "đồng nghiệp": {
+      "target": "同業",
+      "status": "legacy_needs_individual_review"
+    },
+    "động vật": {
+      "target": "動物",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "動物",
+        "source": "https://hvdic.thivien.net/hv/%C4%91%E1%BB%99ng%20v%E1%BA%ADt",
+        "sense": "animal; confirmed existing rule"
+      }
+    },
+    "đứng lặng": {
+      "target": "𥪸朗",
+      "status": "prior_whole_phrase_evidence_recorded",
+      "original_evidence": {
+        "target": "𥪸朗",
+        "source": "https://hvdic.thivien.net/nom/%C4%91%E1%BB%A9ng",
+        "sense": "stand silently; exact character sequence attested in Kim Vân Kiều tân truyện"
+      }
+    }
+  },
+  "summary": {
+    "defaults": {
+      "legacy_needs_individual_review": 101,
+      "prior_dictionary_or_source_recorded": 49,
+      "prior_historical_attestation": 87
+    },
+    "compounds": {
+      "legacy_needs_individual_review": 50,
+      "prior_whole_phrase_evidence_recorded": 76,
+      "provisional_composition": 14
+    }
+  }
+}

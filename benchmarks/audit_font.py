@@ -3,6 +3,7 @@
 import argparse, collections as C, ctypes as ct, ctypes.util, hashlib, json, re, unicodedata as ud
 from pathlib import Path
 from fontTools.ttLib import TTFont
+from orthography import Orthography, DEFAULT_REGISTRY, REFERENCE_LABELS
 
 def nfc(s): return ud.normalize("NFC",s)
 def han(c): return ud.name(c,"").startswith(("CJK UNIFIED IDEOGRAPH","CJK COMPATIBILITY IDEOGRAPH"))
@@ -89,13 +90,16 @@ def main():
     p.add_argument("--rules",type=Path,required=True)
     p.add_argument("--input",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--orthography",type=Path,default=DEFAULT_REGISTRY)
     a=p.parse_args()
+    policy=Orthography(a.orthography)
     sh=Shaper(a.font)
     data=json.loads(a.rules.read_text()); rules=data["rules"]
     assert sh.words("tôi là người")[0][1] and rules["tôi"] in sh.words("tôi là người")[0][1]
     assert sh.words("thủ phạm")[0][1]==("首",)
     assert sh.words("Cedar Grove")[0][1]==()
     res={"input_sha256":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(a.input.iterdir()) if f.is_file()},"font":sh.name,"font_sha256":hashlib.sha256(a.font.read_bytes()).hexdigest(),"harfbuzz":sh.version,"modern":{},"historical":{}}
+    res["orthography"]={"version":policy.version,"sha256":policy.sha256,"context_review":policy.review_contexts(sh)}
     # Count actual rendered Han glyphs by token, not lookup-table membership.
     modern_missing=C.Counter();modern_changed=C.Counter();modern_total=C.Counter();modern_seen=set()
     for f in sorted(a.input.glob("*.txt")):
@@ -130,9 +134,9 @@ def main():
         for r,qn,words,expected in valid:
             for i,ch in enumerate(expected):
                 if han(ch):alternate[(name,words,i)].add(ch)
-    hist_total=C.Counter();all_mismatches=C.Counter();all_context=C.Counter();all_hist_missing=C.Counter()
+    hist_total=C.Counter();all_mismatches=C.Counter();all_context=C.Counter();all_hist_missing=C.Counter();all_policy_variants=C.Counter();all_policy_review=C.Counter()
     for name,(rows,valid,skips) in sets.items():
-        c=C.Counter(rows=len(rows),aligned_rows=len(valid));mismatch=C.Counter();variants=C.Counter();word_counts=C.Counter();context=C.Counter();hist_missing=C.Counter()
+        c=C.Counter(rows=len(rows),aligned_rows=len(valid));mismatch=C.Counter();variants=C.Counter();word_counts=C.Counter();context=C.Counter();hist_missing=C.Counter();policy_variants=C.Counter();policy_review=C.Counter();policy_counts=C.Counter({k:0 for k in REFERENCE_LABELS})
         for r,qn,words,expected in valid:
             shaped=sh.words(qn)
             assert tuple(w for w,g,ids in shaped)==words
@@ -148,6 +152,10 @@ def main():
                 if exact:c["exact"]+=1
                 alt=set().union(*(alternate.get((other,words,i),set()) for other in sets if other!=name and other.split("-")[0]==name.split("-")[0]))
                 altmatch=bool(alt.intersection(g))
+                label,group=policy.classify_reference(words,i,ref,g,alt)
+                policy_counts[label]+=1
+                if label=="documented_variant":policy_variants[(group,w,g[0],ref)]+=1
+                elif label=="unresolved_disagreement":policy_review[(w,g[0],ref)]+=1
                 if exact or altmatch:c["exact_or_other_edition"]+=1
                 if altmatch and not exact:
                     c["other_edition_only"]+=1;variants[(w,g[0],ref)]+=1
@@ -165,9 +173,15 @@ def main():
                     context[(w,rules[w],g[0],ref)]+=1
                 checked.append(exact)
             if checked and all(checked) and len(checked)==len(expected):c["entire_line_exact"]+=1
+        assert sum(policy_counts.values())==c["scored"]
+        assert policy_counts["exact_reference"]==c["exact"]
+        assert policy_counts["unconverted"]==c["unrendered_scored"]
+        for label,count in policy_counts.items():c["policy_"+label]=count
+        c["policy_exact_or_documented_variant"]=policy_counts["exact_reference"]+policy_counts["documented_variant"]
         hist_total.update(c);all_mismatches.update(mismatch);all_context.update(context);all_hist_missing.update(hist_missing)
-        res["historical"][name]={"counts":report_counts(c),"skip_reasons":report_counts(skips),"missing_top":hist_missing.most_common(100),"mismatch_top":[[*k,v] for k,v in mismatch.most_common(100)],"alternate_only_top":[[*k,v] for k,v in variants.most_common(30)],"context_changes_top":[[*k,v] for k,v in context.most_common(50)]}
-    res["historical_total"]={"counts":report_counts(hist_total),"missing_top":all_hist_missing.most_common(100),"mismatch_top":[[*k,v] for k,v in all_mismatches.most_common(150)],"context_changes_top":[[*k,v] for k,v in all_context.most_common(80)]}
+        all_policy_variants.update(policy_variants);all_policy_review.update(policy_review)
+        res["historical"][name]={"documented_variant_top":[[*k,v] for k,v in policy_variants.most_common(100)],"unresolved_disagreement_top":[[*k,v] for k,v in policy_review.most_common(100)],"counts":report_counts(c),"skip_reasons":report_counts(skips),"missing_top":hist_missing.most_common(100),"mismatch_top":[[*k,v] for k,v in mismatch.most_common(100)],"alternate_only_top":[[*k,v] for k,v in variants.most_common(30)],"context_changes_top":[[*k,v] for k,v in context.most_common(50)]}
+    res["historical_total"]={"documented_variant_top":[[*k,v] for k,v in all_policy_variants.most_common(150)],"unresolved_disagreement_top":[[*k,v] for k,v in all_policy_review.most_common(150)],"counts":report_counts(hist_total),"missing_top":all_hist_missing.most_common(100),"mismatch_top":[[*k,v] for k,v in all_mismatches.most_common(150)],"context_changes_top":[[*k,v] for k,v in all_context.most_common(80)]}
     a.output.write_text(json.dumps(res,ensure_ascii=False,indent=2)+"\n")
     for group in ("modern","historical"):
         for name,val in res[group].items():print(name,val["counts"],val.get("skip_reasons",""))
